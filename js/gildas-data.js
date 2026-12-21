@@ -41,6 +41,12 @@
   let D = null;            // {format, version, tables:{…}, seq:{…}}
   let TEXTE_DISQUE = null;   // contenu exact de gsaisie.json tel qu'écrit ou lu en dernier (valable tant que sa date de modification n'a pas changé)
   let DIR = null, FH = null, LASTMOD = 0, SAUV_FAITE = false, DERNIER_ENREG = null, MEMOIRE = false, NB_ECR = 0;
+  // v6.10 – aides de mise à jour : chemins autorisés (fichiers de l'application seulement), empreinte SHA-256, lecture dans le dossier
+  const majCheminOk = c => typeof c === 'string' && c.length < 200 && !c.startsWith('/') && !c.includes('\\') && !/(^|\/)\.\.?(\/|$)/.test(c)
+    && /^(index\.html|aide\.html|README\.md|LICENSE|BIBLIOGRAPHIE\.md|VERIFICATION\.md|base-neuve\.json|version\.json|(js|fonts|img|modeles-a-importer|organisation|outils)\/.+)$/.test(c)
+    && !/^(image|sauvegardes|BDKSAVEME)\//.test(c);
+  const majSha = async buf => [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map(b => b.toString(16).padStart(2, '0')).join('');
+  const majLire = async chemin => { try { const parts = chemin.split('/'); let d = DIR; for (const x of parts.slice(0, -1)) d = await d.getDirectoryHandle(x); return await (await (await d.getFileHandle(parts[parts.length - 1])).getFile()).arrayBuffer(); } catch (e) { return null; } };
   let changed = false;
   const LOG = (niveau, msg) => { try { root.GD && root.GD.onLog && root.GD.onLog(niveau, msg); } catch (e) { /* le journal ne doit jamais bloquer une écriture */ } };
 
@@ -1274,6 +1280,40 @@
     sauvegardeComplete(dest, prefixe) {
       const run = () => faireSauvegardeComplete(dest, prefixe);
       const p = queue.then(run, run); queue = p.catch(() => {}); return p;
+    },
+    /** v6.10 : mise à jour des FICHIERS DE L'APPLICATION uniquement (jamais gsaisie.json, image/, sauvegardes/). majPlan compare les empreintes du dossier à celles de version.json ; majInstaller télécharge, vérifie, puis écrit. */
+    async majPlan(manifest) {
+      if (!DIR || MEMOIRE) throw new Error("Aucun dossier ouvert : ouvrez d'abord le dossier KinéKlic");
+      const aFaire = [];
+      for (const [chemin, empreinte] of Object.entries(manifest || {})) {
+        if (!majCheminOk(chemin)) continue;
+        const loc = await majLire(chemin);
+        if (loc === null || await majSha(loc) !== empreinte) aFaire.push(chemin);
+      }
+      return aFaire;
+    },
+    async majInstaller(base, manifest, liste, progres) {
+      if (!DIR || MEMOIRE) throw new Error("Aucun dossier ouvert");
+      const prets = [], absents = [], ignores = [];
+      let n = 0;
+      for (const chemin of liste) {
+        if (!majCheminOk(chemin) || !manifest[chemin]) { ignores.push(chemin); continue; }
+        if (progres) progres(++n, liste.length, chemin);
+        const r = await fetch(base + chemin.split('/').map(encodeURIComponent).join('/'), {cache: 'no-store'});
+        if (r.status === 404) { absents.push(chemin); continue; }
+        if (!r.ok) throw new Error(`Téléchargement impossible (${chemin} : HTTP ${r.status}) : rien n'a été modifié`);
+        const buf = await r.arrayBuffer();
+        if (await majSha(buf) !== manifest[chemin]) { ignores.push(chemin); continue; }   // empreinte différente de version.json : fichier non écrit
+        prets.push([chemin, buf]);
+      }
+      prets.sort((a, b) => (a[0] === 'index.html') - (b[0] === 'index.html'));   // la page d'accueil en dernier : si une écriture échoue, l'ancienne page reste utilisable
+      for (const [chemin, buf] of prets) {
+        const parts = chemin.split('/'); let d = DIR;
+        for (const x of parts.slice(0, -1)) d = await d.getDirectoryHandle(x, {create: true});
+        const w = await (await d.getFileHandle(parts[parts.length - 1], {create: true})).createWritable(); await w.write(buf); await w.close();
+      }
+      LOG('info', `Mise à jour : ${prets.length} fichier(s) de l'application écrit(s)${absents.length ? ', ' + absents.length + ' absent(s) du dépôt' : ''}${ignores.length ? ', ' + ignores.length + ' ignoré(s)' : ''}`);
+      return {ecrits: prets.length, absents, ignores};
     },
     /** Tests prêts à importer fournis dans le dossier « modeles-a-importer » (FLACC, EMFG…), pour les proposer en un clic. Lecture seule. */
     async testsFournis() {

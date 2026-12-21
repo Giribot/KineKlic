@@ -150,7 +150,7 @@
 
 
   /* ---------- mise à jour : vérification facultative sur GitHub, jamais d'installation automatique ---------- */
-  const VERSION = '6.9';
+  const VERSION = '6.10';
   const URL_VERSION = 'https://raw.githubusercontent.com/Giribot/KineKlic/main/version.json';
   const URL_ZIP = 'https://github.com/Giribot/KineKlic/archive/refs/heads/main.zip', URL_DEPOT = 'https://github.com/Giribot/KineKlic';
   window.KK_VERSION = VERSION;
@@ -161,12 +161,30 @@
     try { const r = await fetch(URL_VERSION, {cache: 'no-store', signal: c.signal}); if (!r.ok) throw new Error('HTTP ' + r.status); const v = await r.json(); if (!v || !v.version) throw new Error('réponse inattendue'); return v; }
     finally { clearTimeout(tm); }
   }
+  const URL_BASE = 'https://raw.githubusercontent.com/Giribot/KineKlic/main/';
   function proposerMaj(v){
-    dialog('Mise à jour disponible : KinéKlic ' + v.version, `<p>Vous utilisez la version <b>${esc(VERSION)}</b>. La version <b>${esc(v.version)}</b>${v.date ? ' (' + esc(v.date) + ')' : ''} est disponible sur GitHub.</p>
+    const peut = !!(v.fichiers && typeof v.fichiers === 'object' && window.GD && GD.majPlan);
+    let fini = false;
+    dialog('Mise à jour disponible : KinéKlic ' + v.version, `<div id="majCorps"><p>Vous utilisez la version <b>${esc(VERSION)}</b>. La version <b>${esc(v.version)}</b>${v.date ? ' (' + esc(v.date) + ')' : ''} est disponible sur GitHub.</p>
       ${v.notes ? `<div class="card" style="white-space:pre-line;font-size:13px">${esc(v.notes)}</div>` : ''}
-      <p class="muted" style="font-size:13px"><b>Rien n'est installé automatiquement.</b> Si vous choisissez de télécharger : <b>1)</b> faites une sauvegarde complète (bouton « Données ») ; <b>2)</b> décompressez le ZIP ; <b>3)</b> remplacez <code>index.html</code>, <code>aide.html</code>, <code>js/</code>, <code>img/</code> et <code>modeles-a-importer/</code> par les nouveaux. <b>Ne touchez pas</b> à <code>gsaisie.json</code>, <code>sauvegardes/</code> ni <code>image/</code> (vos données).</p>
-      <div class="row"><button type="button" class="btn text" id="majIgnore">Ignorer cette version</button><a href="${URL_DEPOT}" target="_blank" rel="noopener" class="btn text">Voir les nouveautés sur GitHub</a></div>`,
-      async () => { window.open(URL_ZIP, '_blank', 'noopener'); }, 'Télécharger le ZIP');
+      ${peut ? `<p class="muted" style="font-size:13px"><b>Installer maintenant</b> : l'application fait d'abord une <b>sauvegarde complète</b>, télécharge uniquement les fichiers de l'application qui ont changé, vérifie leur empreinte, les écrit dans votre dossier, puis vous demande de recharger la page. <b>Vos données ne sont jamais touchées</b> (<code>gsaisie.json</code>, <code>image/</code>, <code>sauvegardes/</code>). Rien ne se passe sans votre clic.</p>`
+        : `<p class="muted" style="font-size:13px"><b>Rien n'est installé automatiquement.</b> Après une sauvegarde complète (bouton « Données »), décompressez le ZIP et remplacez <code>index.html</code>, <code>aide.html</code>, <code>js/</code>, <code>img/</code> et <code>modeles-a-importer/</code>, sans toucher à <code>gsaisie.json</code>, <code>sauvegardes/</code> ni <code>image/</code>.</p>`}
+      <div class="row"><button type="button" class="btn text" id="majIgnore">Ignorer cette version</button>${peut ? `<a href="${URL_ZIP}" target="_blank" rel="noopener" class="btn text">Télécharger le ZIP à la place</a>` : ''}<a href="${URL_DEPOT}" target="_blank" rel="noopener" class="btn text">Nouveautés sur GitHub</a></div></div>`,
+      async () => {
+        if (fini){ location.reload(); return false; }
+        if (!peut){ window.open(URL_ZIP, '_blank', 'noopener'); return; }
+        const corps = $('#majCorps'), dire = t => { corps.innerHTML = `<p>${t}</p>`; };
+        try {
+          dire('Sauvegarde complète en cours (données et photos)…'); await GD.sauvegardeComplete();
+          LS.set('gildas_derniere_sauv', new Date().toISOString()); try { if (typeof majAlerteSauv === 'function') majAlerteSauv(); } catch(e){}
+          dire('Comparaison des fichiers…'); const liste = await GD.majPlan(v.fichiers);
+          if (!liste.length){ dire('Tous les fichiers de l\'application sont déjà identiques à cette version. Rechargez la page (Ctrl+F5) si la version affichée n\'a pas changé.'); fini = true; $('#dlgOk').textContent = 'Recharger la page'; return false; }
+          const r = await GD.majInstaller(URL_BASE, v.fichiers, liste, (i, n, c) => dire(`Téléchargement ${i} / ${n} : <code>${esc(c)}</code>`));
+          const extra = [r.absents.length ? `${r.absents.length} fichier(s) introuvable(s) sur GitHub` : '', r.ignores.length ? `${r.ignores.length} fichier(s) non écrit(s) (empreinte différente)` : ''].filter(Boolean).join(' ; ');
+          dire(`<b>Mise à jour installée</b> : ${r.ecrits} fichier(s) écrit(s).${extra ? ' (' + extra + ')' : ''}<br>Cliquez sur « Recharger la page » pour utiliser la version ${esc(v.version)}. Vos données n'ont pas été modifiées.`);
+          fini = true; $('#dlgOk').textContent = 'Recharger la page'; return false;
+        } catch(e){ dire(`<b>La mise à jour n'a pas pu aller au bout.</b> ${esc(e.message || e)}<br>Vos données n'ont pas été modifiées ; une sauvegarde complète vient d'être faite. Vous pouvez réessayer, ou télécharger le ZIP.`); return false; }
+      }, peut ? 'Installer maintenant' : 'Télécharger le ZIP');
     const b = $('#majIgnore'); if (b) b.onclick = () => { LS.set('kk_maj_ignore', v.version); $('#dlg').close(); snack('Cette version ne sera plus proposée'); };
   }
   async function verifierMaj(manuel){

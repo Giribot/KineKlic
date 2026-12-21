@@ -532,7 +532,7 @@ Pour obtenir un fichier PDF : dans la fenêtre d'impression du navigateur, chois
 #### Sauvegardes et mises à jour
 
 - Un petit nombre de jours rouge à côté de l'icône « Données » indique l'ancienneté de la dernière sauvegarde complète (conseillée au moins une fois par semaine).
-- Fenêtre « Données » → **Mises à jour** : « Vérifier maintenant » consulte GitHub (un seul petit fichier, aucune donnée de patient) et, si une nouvelle version existe, **vous la propose sans rien installer** : vous choisissez de télécharger, de reporter ou d'ignorer cette version. La vérification automatique au démarrage est **désactivée par défaut**. Cela demande une connexion Internet et un dépôt public ; sinon un message l'indique, et l'application continue de fonctionner normalement hors ligne.
+- Fenêtre « Données » → **Mises à jour** : « Vérifier maintenant » consulte GitHub (un seul petit fichier, aucune donnée de patient). Si une nouvelle version existe, l'application la **propose** : **Installer maintenant** (sauvegarde complète automatique, téléchargement vérifié des seuls fichiers de l'application modifiés, **vos données ne sont jamais touchées**), télécharger le ZIP à la place, plus tard, ou ignorer cette version. Rien n'est installé sans votre clic. La vérification automatique au démarrage est désactivée par défaut.
 - Faites une **sauvegarde complète** avant toute mise à jour. Pour mettre à jour, remplacez `index.html`, `aide.html`, `js/`, `img/` et `modeles-a-importer/` en conservant `gsaisie.json`, `image/` et `sauvegardes/`.
 
 ## Utilisation (v6)
@@ -579,7 +579,7 @@ Variante : `mysql_vers_json.php?modeles=1` produit une base sans kiné ni patien
 - **Reprise** : « Reprendre où j'en étais » dans un bilan, « Reprendre le brouillon » sur la fiche patient, rubrique en cours surlignée.
 - **Catalogue** : favoris (étoile) affichés en premier.
 - **Thème** automatique / sombre / clair, **mode tactile**, **aide contextuelle** (F1).
-- **Mises à jour** : vérification facultative sur GitHub (fenêtre « Données »), qui propose la nouvelle version sans rien installer ; désactivée par défaut, nécessite un dépôt public.
+- **Mises à jour** (v6.10) : vérification facultative sur GitHub (fenêtre « Données »). Si une version plus récente existe, l'appli la propose : **Installer maintenant** (sauvegarde complète automatique, téléchargement vérifié des seuls fichiers modifiés, jamais vos données), télécharger le ZIP, plus tard, ou ignorer. Rien ne s'installe sans votre clic ; vérification automatique désactivée par défaut.
 - Rappel de sauvegarde : nombre de jours depuis la dernière sauvegarde complète à côté de l'icône « Données ».
 
 ## Nouveautés v6.5
