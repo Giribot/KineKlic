@@ -1,4 +1,29 @@
-# KinéKlic v6.5 – saisie de bilans kiné, version locale HTML + JSON (clé USB, Chrome)
+# KinéKlic – saisie de bilans de kinésithérapie, 100 % locale
+
+## À quoi sert KinéKlic ?
+**KinéKlic** est un logiciel libre et gratuit pour **saisir, suivre et imprimer des bilans de kinésithérapie**. Il tient dans un simple dossier (HTML + JavaScript), s'ouvre dans Chrome ou Edge et enregistre tout dans un fichier JSON : **pas de serveur, pas d'abonnement, pas de compte, pas de connexion Internet**. Les données de santé restent sur votre ordinateur ou votre clé USB.
+
+### Le but
+Remplacer les bilans papier, les tableurs et les documents Word recopiés à chaque patient par **un outil de saisie rapide, structuré et réutilisable**, que le kiné maîtrise entièrement : ses modèles, ses données, ses sauvegardes.
+
+### Comment ça marche
+1. **Le patient** : on crée une fiche (contexte, anamnèse, morphostatique…).
+2. **Le bilan** : on choisit un modèle dans le catalogue (bilan par articulation, testing musculaire complet, neurologie, périnéal, respiratoire, rachis, prévention, scores validés…). On coche, on mesure, on note ; chaque saisie est enregistrée immédiatement.
+3. **Le suivi** : on duplique ou on reprend un bilan précédent pour refaire les mesures, puis l'écran **Évolution** compare les valeurs dans le temps (tableaux et graphiques, avec la norme pour les angles).
+4. **Le compte rendu** : export **PDF** mis en page, avec schémas goniométriques, valeurs de référence, photos légendées et annexes détaillant chaque test.
+
+### Ce que ça apporte
+- **Confidentialité** : aucune donnée ne quitte le dossier ; rien n'est envoyé en ligne.
+- **Simplicité** : aucune installation, ni base de données ; on copie le dossier et on ouvre `index.html`.
+- **Gain de temps** : modèles prêts à l'emploi, mode express, reprise d'un bilan précédent, calculs automatiques des scores.
+- **Suivi objectivé** : mesures comparées d'un bilan à l'autre, avec graphiques et valeurs de référence.
+- **Personnalisable** : modèles modifiables, import de tests supplémentaires, références d'amplitudes ajustables.
+- **Sécurité des données** : copie quotidienne, copie tournante, sauvegarde complète en un clic et restauration guidée.
+- **Libre** : licence GPL v3, code lisible et modifiable.
+
+> Aide intégrée : ouvrez `aide.html` (mode d'emploi). KinéKlic est un outil d'aide à la saisie : il ne remplace ni le jugement clinique ni les obligations légales de conservation des dossiers.
+
+---
 
 ## Utilisation (v6)
 Plus de serveur : ni XAMPP, ni PHP, ni MySQL. Le site est un simple dossier, et les données sont dans un fichier JSON placé dans ce dossier.
