@@ -697,7 +697,7 @@ async function viewPatient(id){
         if (!$('#f_modele').value){ snack('Aucun modèle disponible pour cette profession'); return false; }
         let mid = $('#f_modele').value;
         if (mid.startsWith('sc:')){ const t = sc[+mid.slice(3)], m = await api('modele_depuis_groupes', {}, {nom: 'Tests – ' + t.titre.split(' – ')[0], groupes: [t.groupe], bilateral: Number(t.groupe.items.some(i => Number(i.bilateral))) ? 1 : 0, reutiliser: 0}); mid = m.id; }
-        if (mid.startsWith('cat:')){ const b = cat[+mid.slice(4)], m = await api('modele_depuis_groupes', {}, {nom: b.nom, groupes: b.groupes, bilateral: b.groupes.some(g => g.items.some(i => Number(i.bilateral))) ? 1 : 0, reutiliser: 1}); mid = m.id; }
+        else if (mid.startsWith('cat:')){ const b = cat[+mid.slice(4)], m = await api('modele_depuis_groupes', {}, {nom: b.nom, groupes: b.groupes, bilateral: b.groupes.some(g => g.items.some(i => Number(i.bilateral))) ? 1 : 0, reutiliser: 1}); mid = m.id; }
         const r = await api('formulaire_creer', {}, {patient_id:id, modele_id:mid, date_saisie:$('#f_date').value, type_bilan:$('#f_type').value, kine_id:$('#f_kine').value, titre:$('#f_titre').value});
         location.hash = '#/form/' + r.id; }, 'Créer');
     // modèles proposés : ceux de la profession du praticien choisi, ou sans profession (= tous)

@@ -28,6 +28,13 @@ b.btn{background:#e0f2f1;color:var(--p);border-radius:6px;padding:0 7px;font-wei
 table{border-collapse:collapse;width:100%;margin:.6em 0;font-size:15px}
 th,td{border:1px solid var(--l);padding:6px 10px;text-align:left;vertical-align:top}
 th{background:#eef6f4}
+figure{margin:14px 0;border:1px solid var(--l);border-radius:10px;padding:8px;background:#fbfdfc}
+figure img{display:block;max-width:100%;height:auto;border-radius:6px;cursor:zoom-in}
+figure img.big{max-width:none;cursor:zoom-out}figure.zoom{overflow:auto}
+figcaption ol.leg{counter-reset:n;list-style:none;padding:0;margin:10px 0 2px}
+ol.leg li{counter-increment:n;position:relative;padding-left:34px;margin:5px 0;font-size:14.5px}
+ol.leg li::before{content:counter(n);position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#e53935;color:#fff;font:700 13px/22px system-ui,sans-serif;text-align:center}
+@media print{figure{break-inside:avoid-page}}
 .hide{display:none}
 .legal{margin:28px 0 8px;padding:18px 24px;border-top:3px solid var(--p);background:var(--c);border-radius:12px;box-shadow:0 1px 4px #0002;font-size:14px;color:var(--m)}.legal h2{font-size:18px}.legal p{margin:.5em 0}.legal .auteurs{font-size:16px;color:var(--t)}
 @media(max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;max-height:none}}
@@ -48,6 +55,7 @@ th{background:#eef6f4}
 <li><b>Fois suivantes</b> : Chrome mémorise le dossier. Un clic sur <b class="btn">Ouvrir le dossier « KinéKlic »</b> suffit.</li>
 <li>Si la lettre de la clé change (E: devient F:) ou si vous changez de PC : <b class="btn">Choisir un autre dossier…</b> et resélectionnez KinéKlic.</li>
 </ol>
+<figure><img src="img/aide/demarrage.png" alt="Écran de démarrage de KinéKlic" loading="lazy"><figcaption><ol class="leg"><li>Cliquez ici, puis sélectionnez le dossier qui contient <code>index.html</code> et acceptez de « modifier les fichiers ».</li></ol></figcaption></figure>
 <div class="warn"><b>Un seul onglet à la fois.</b> N'utilisez pas la navigation privée, ne l'ouvrez pas dans deux fenêtres, et fermez Chrome avant de retirer la clé.</div>
 <div class="note">Aucune connexion Internet n'est nécessaire : les polices et les icônes sont dans le dossier.</div>
 </section>
@@ -59,10 +67,12 @@ th{background:#eef6f4}
 <tr><td><b>Catalogue</b></td><td>Bilans prêts à l'emploi et tests/scores à ajouter à un patient.</td></tr>
 <tr><td><b>Modèles</b></td><td>Vos modèles de formulaire : modifier, dupliquer, importer, références d'amplitudes.</td></tr>
 <tr><td><b>Praticiens</b></td><td>Les professionnels qui signent les bilans, leurs professions et numéros.</td></tr>
+<tr><td><b>Mode d'emploi</b></td><td>Ouvre cette aide dans un nouvel onglet.</td></tr>
 <tr><td>Icône <b>Données</b> (base de données)</td><td>Dossier utilisé, dernier enregistrement, sauvegardes, restauration.</td></tr>
 <tr><td>Icône <b>Journal</b> (reçu)</td><td>Tous les messages et erreurs de la session (pastille rouge = erreur non lue).</td></tr>
 <tr><td>Icône <b>?</b></td><td>Légende des icônes des items (type, bilatéral, vue Express, Auto'Eval).</td></tr>
 <tr><td>Champ <b>Clé du PDF ou nom du patient</b></td><td>Recherche rapide : tapez la clé imprimée sur un PDF pour retrouver le bilan.</td></tr>
+<figure><img src="img/aide/ecran.png" alt="Écran principal : barre du haut et liste des patients" loading="lazy"><figcaption><ol class="leg"><li><b>Patients</b> : liste, recherche et création des patients (page d'accueil).</li><li><b>Catalogue</b> : bilans et tests prêts à l'emploi.</li><li><b>Modèles</b> : vos modèles de formulaire.</li><li><b>Praticiens</b> : les professionnels qui signent les bilans.</li><li><b>Mode d'emploi</b> : ouvre cette aide dans un nouvel onglet.</li><li><b>Données</b> : dossier utilisé, sauvegardes, restauration (la pastille rouge rappelle de faire une sauvegarde complète).</li><li><b>Journal</b> des messages et des erreurs.</li><li><b>?</b> : légende des icônes.</li><li><b>Recherche rapide</b> : tapez la clé d'un PDF ou le nom d'un patient.</li><li><b>Recherche de patient</b> : nom, prénom, date de naissance, ville…</li><li><b>Nouveau patient</b>.</li></ol></figcaption></figure>
 </table>
 </section>
 
@@ -73,6 +83,7 @@ th{background:#eef6f4}
 <li>Renseignez le nom et le prénom, puis, si vous le souhaitez, la date de naissance (jj/mm/aaaa), sexe, adresse, téléphone, e-mail, n° de sécurité sociale, praticien référent et notes.</li>
 <li>Validez avec le bouton <b class="btn">Enregistrer</b> : le patient est écrit immédiatement dans <code>gsaisie.json</code>.</li>
 </ol>
+<figure><img src="img/aide/patient-nouveau.png" alt="Fenêtre « Nouveau patient »" loading="lazy"><figcaption><ol class="leg"><li>Le <b>nom</b> est obligatoire.</li><li>La <b>date de naissance</b> sert à calculer l'âge.</li><li>Le <b>praticien référent</b> est proposé par défaut pour les nouveaux bilans.</li><li><b>Notes</b> libres sur le patient.</li><li><b>Enregistrer</b> : le patient est écrit tout de suite dans le fichier.</li></ol></figcaption></figure>
 <h3>Retrouver un patient</h3>
 <ul>
 <li>Tapez dans la zone de recherche : nom, prénom, date de naissance, ville, n° de sécurité sociale.</li>
@@ -91,6 +102,7 @@ th{background:#eef6f4}
 <li><b class="btn">Évolution</b> : tableau comparatif de tous les bilans (voir §11).</li>
 <li><b class="btn">Catalogue de bilans</b> : ajoute un bilan ou un test à ce patient (voir §12).</li>
 </ul>
+<figure><img src="img/aide/fiche.png" alt="Fiche d'un patient" loading="lazy"><figcaption><ol class="leg"><li>Retour à la liste des patients.</li><li><b>Catalogue de bilans</b> : ajouter un bilan ou un test à ce patient.</li><li><b>Modifier</b> la fiche du patient.</li><li><b>Fiche contexte patient</b> (commune à tous les bilans) : Remplir ou Modifier.</li><li><b>Évolution</b> : comparer les bilans dans le temps.</li><li><b>Nouveau bilan</b>.</li><li>Un bilan : cliquez sur sa ligne pour l'ouvrir.</li><li><b>Dupliquer</b> ce bilan (les icônes suivantes servent à imprimer et à supprimer).</li></ol></figcaption></figure>
 </section>
 
 <section id="nouveau"><h2>5. Créer un bilan</h2>
@@ -101,6 +113,7 @@ th{background:#eef6f4}
 <ul><li><b>Repartir de zéro</b> : aucun item rempli (la fiche contexte reste commune).</li><li><b>Reprendre un bilan précédent</b> : toutes ses valeurs sont recopiées pour être modifiées ; l'original n'est pas touché.</li></ul></li>
 <li>Validez : le bilan s'ouvre en <b>brouillon</b>.</li>
 </ol>
+<figure><img src="img/aide/nouveau-bilan.png" alt="Fenêtre « Nouveau formulaire »" loading="lazy"><figcaption><ol class="leg"><li><b>Modèle</b> : d'abord « Mes bilans », puis tout le catalogue.</li><li><b>Date</b> de la consultation.</li><li><b>Type de bilan</b> : Initial, Intermédiaire, Final ou Autre.</li><li><b>Praticien</b> qui signe le bilan.</li><li><b>Créer</b> : le bilan s'ouvre, prêt à remplir.</li></ol></figcaption></figure>
 <div class="tip"><b>Dupliquer</b> (bouton en haut du bilan ou icône de la liste) crée une nouvelle consultation reprenant toutes les valeurs : textes, angles, choix, scores, côtés.</div>
 </section>
 
@@ -111,8 +124,10 @@ th{background:#eef6f4}
 <li><b>Rubriques</b> (en rouge) contenant des <b>groupes</b> (en bleu) qui contiennent les <b>items</b>. Cliquez sur un titre pour replier ou déplier ; <b class="btn">Tout déplier</b> / <b class="btn">Tout replier</b> agissent sur toute la page.</li>
 <li><b>Panneau de droite</b> : taux de remplissage (jauge et détail par rubrique, avec un lien vers chaque rubrique), case <b>Vue Express</b>, bouton <b class="btn">Enregistrer</b> et menu <b class="btn">Exporter</b>.</li>
 </ul>
+<figure><img src="img/aide/bilan.png" alt="Page d'un bilan" loading="lazy"><figcaption><ol class="leg"><li><b>En-tête</b> : date, type de bilan, praticien, titre et statut (Brouillon ou Terminé).</li><li><b>Structure</b> : modifier la structure de ce bilan seulement.</li><li><b>Mobilités par articulation</b> : choisir les articulations à mesurer.</li><li><b>Dupliquer</b> : nouvelle consultation reprenant les valeurs.</li><li><b>Tout déplier</b> / <b>Tout replier</b> : agit sur toutes les rubriques.</li><li>Une <b>rubrique</b> : cliquez sur son titre pour la déplier ou la replier (0 / 4 = items remplis sur items).</li><li><b>Taux de remplissage</b> du bilan.</li><li><b>Vue Express</b> : masque les items marqués « Masquer en vue Express ».</li><li><b>Enregistrer</b> (raccourci <kbd>Ctrl</kbd>+<kbd>S</kbd>).</li><li><b>Exporter</b> : PDF, CSV ou JSON.</li><li><b>Par chapitre</b> : avancement de chaque rubrique ; cliquez pour y aller.</li></ol></figcaption></figure>
 <h3>Côtés droit et gauche</h3>
 <p>Les items « bilatéraux » ont une colonne pour chaque côté. Vous pouvez choisir, pour une section, <b>Bilatéral, Droite, Gauche ou Néant</b> : les valeurs du côté masqué ne sont <i>jamais effacées</i> et reviennent si vous repassez en Bilatéral.</p>
+<figure><img src="img/aide/douleur.png" alt="Une rubrique dépliée : la douleur" loading="lazy"><figcaption><ol class="leg"><li><b>Latéralité de la section</b> : Gauche, Droite, Bilatéral ou Néant (les valeurs d'un côté masqué ne sont pas effacées).</li><li><b>Curseur</b> : ici, l'échelle EVA de 0 à 10.</li><li><b>Case de saisie</b> : tapez directement le chiffre.</li><li><b>Effacer</b> la valeur.</li><li><b>Icônes</b> du type d'item (survolez-les pour lire l'explication) : ici une règle EVA, saisie à gauche et à droite.</li><li>Chaque <b>côté</b> a sa propre colonne.</li></ol></figcaption></figure>
 <h3>Vue Express</h3>
 <p>Cochez <b>Vue Express</b> pour masquer les items marqués « Masquer en vue Express » : utile pour une consultation courte.</p>
 <h3>Notes et photos par rubrique</h3>
@@ -120,6 +135,7 @@ th{background:#eef6f4}
 <li>En bas de chaque rubrique, un cadre jaune <b>Notes</b> accueille les remarques non prévues. Il est imprimé sous la rubrique.</li>
 <li>Cadre <b>Photos</b> → <b class="btn">Ajouter une photo</b> (depuis le disque ou l'appareil photo). La photo est réduite automatiquement et rangée dans le dossier <code>image</code> ; on peut la tourner (↺ ↻), l'agrandir (clic) et modifier sa légende.</li>
 </ul>
+<figure><img src="img/aide/notes-photos.png" alt="Photos et notes d'une rubrique" loading="lazy"><figcaption><ol class="leg"><li>Cadre <b>Photos</b> de la rubrique.</li><li><b>Ajouter une photo</b> (depuis le disque ou l'appareil photo).</li><li>Cadre <b>Notes</b> : remarques libres, imprimées sous la rubrique.</li><li><b>Photo</b> : ajouter une photo depuis le cadre Notes.</li></ol></figcaption></figure>
 <h3>Enregistrer</h3>
 <ul>
 <li>Cliquez sur <b class="btn">Enregistrer</b> ou appuyez sur <kbd>Ctrl</kbd>+<kbd>S</kbd>. Un indicateur à côté du titre signale les modifications non enregistrées.</li>
@@ -143,6 +159,7 @@ th{background:#eef6f4}
 <tr><td>Questionnaire / Score</td><td>Une réponse par question, total calculé (voir §10).</td></tr>
 </table>
 <p>La <b>légende des icônes</b> (bouton <b>?</b> en haut) rappelle les icônes de chaque item : type, bilatéral, masqué en vue Express, Auto'Eval (rempli par le patient).</p>
+<figure><img src="img/aide/legende.png" alt="Légende des icônes (bouton ?)" loading="lazy"><figcaption><ol class="leg"><li>Le bouton <b>?</b> en haut de l'écran ouvre cette fenêtre : types d'items, options (bilatéral, vue Express, Auto'Eval).</li></ol></figcaption></figure>
 </section>
 
 <section id="angles"><h2>8. Mesurer des angles (goniomètre)</h2>
@@ -153,8 +170,10 @@ th{background:#eef6f4}
 <li>Le schéma est <b>inversé automatiquement</b> quand le côté saisi diffère du côté de l'image.</li>
 <li>Sous le schéma, l'amplitude de référence (norme de l'adulte sain) est rappelée ; elle est modifiable dans <b>Modèles → Références d'amplitudes</b>.</li>
 </ol>
+<figure><img src="img/aide/goniometre.png" alt="Mesure d'un angle avec le goniomètre" loading="lazy"><figcaption><ol class="leg"><li><b>Schéma</b> : bras bleu = position de départ, point rouge = axe de l'articulation, point vert = position atteinte (glissez-le).</li><li><b>Actif / Passif</b> : chaque mode a sa propre valeur.</li><li><b>Curseur et boutons − / +</b> (1° par clic).</li><li><b>Saisie directe</b> de l'angle en degrés.</li></ol></figcaption></figure>
 <h3>Mobilités par articulation</h3>
 <p>Dans un bilan, le bouton <b class="btn">Mobilités par articulation</b> ouvre la liste des articulations (épaule, coude, poignet, main, hanche, genou, cheville, rachis cervical, dorsal, lombaire). <b>Cochez</b> pour ajouter, <b>décochez</b> pour retirer de <i>ce bilan seulement</i> ; un champ déjà rempli n'est jamais supprimé sans votre accord.</p>
+<figure><img src="img/aide/mobilites-dialog.png" alt="Fenêtre « Mobilités par articulation »" loading="lazy"><figcaption><ol class="leg"><li>Cochez une articulation (ici l'épaule) : ses champs de mesure sont ajoutés au bilan.</li><li>… et le genou, par exemple.</li><li><b>Appliquer</b> : les rubriques apparaissent à la fin du bilan.</li></ol></figcaption></figure>
 </section>
 
 <section id="testing"><h2>9. Le testing musculaire</h2>
@@ -166,6 +185,7 @@ th{background:#eef6f4}
 <li>Le bilan est classé par région : <b>Membres supérieurs</b> (ceinture scapulaire, épaule, coude et avant-bras, poignet, main et doigts, pouce), <b>Membres inférieurs</b> (hanche, genou, cheville et pied), <b>Tronc</b>, <b>Tête et cou</b>, <b>Périnée</b>.</li>
 <li>Sous chaque muscle, la rubrique <b>Description</b> (à déplier) rappelle l'anatomie, la cinésiologie, la réalisation du test, la position en gravité éliminée et la cotation.</li>
 </ol>
+<figure><img src="img/aide/testing.png" alt="Testing musculaire d'un muscle" loading="lazy"><figcaption><ol class="leg"><li><b>Latéralité</b> de la section.</li><li><b>Cotation de 0 à 5</b> : un clic par côté.</li><li><b>Description</b> : à déplier pour lire l'anatomie, la réalisation du test et la cotation.</li></ol></figcaption></figure>
 <div class="note">Le plancher pelvien se cote avec l'échelle d'Oxford modifiée. Pour les muscles respiratoires, la cotation est indicative (privilégier PImax / PEmax).</div>
 </section>
 
@@ -177,6 +197,7 @@ th{background:#eef6f4}
 <li>L'interprétation (par exemple « score &gt; 6 : texte ») s'affiche automatiquement selon le résultat.</li>
 <li>Dans le PDF, le corps du bilan donne le résultat et l'interprétation ; le détail complet est en <b>Annexes</b>.</li>
 </ul>
+<figure><img src="img/aide/score.png" alt="Un score (indice de Barthel)" loading="lazy"><figcaption><ol class="leg"><li>L'icône <b>Σ</b> indique un questionnaire ou un score.</li><li><b>Description</b> : consignes, interprétation et source.</li><li>Une <b>réponse par question</b> dans la liste.</li><li>Le <b>total</b> se calcule tout seul.</li></ol></figcaption></figure>
 </section>
 
 <section id="export"><h2>11. Imprimer, exporter, suivre l'évolution</h2>
@@ -188,6 +209,7 @@ th{background:#eef6f4}
 <tr><td>CSV</td><td>Fichier Excel (séparateur « ; »).</td></tr>
 <tr><td>JSON</td><td>Copie des données du bilan.</td></tr>
 </table>
+<figure><img src="img/aide/export.png" alt="Menu Exporter" loading="lazy"><figcaption><ol class="leg"><li><b>PDF / impression des items remplis</b>.</li><li><b>PDF / impression du formulaire complet</b>.</li><li><b>CSV</b> pour Excel.</li><li><b>JSON</b> : copie des données du bilan.</li></ol></figcaption></figure>
 <p>Pour obtenir un fichier PDF : dans la fenêtre d'impression du navigateur, choisissez <b>Enregistrer au format PDF</b>. Le PDF contient l'en-tête patient et praticien, les rubriques, les valeurs, les schémas goniométriques avec leurs références et les annexes des scores.</p>
 <h3>Évolution</h3>
 <ol>
@@ -195,6 +217,8 @@ th{background:#eef6f4}
 <li>Le tableau compare tous les bilans par date. Les items sont rapprochés d'un bilan à l'autre, même si le modèle a évolué.</li>
 <li>Cochez <b>Graphiques</b> pour joindre une courbe par item chiffré (angles avec bande verte de la norme, EVA, testing, scores) ; le tout s'imprime.</li>
 </ol>
+<figure><img src="img/aide/evolution.png" alt="Écran Évolution" loading="lazy"><figcaption><ol class="leg"><li><b>Valeurs chiffrées uniquement</b> : masque les textes et les choix.</li><li><b>Graphiques</b> : joint une courbe par item chiffré.</li><li><b>CSV</b> (Excel).</li><li><b>Imprimer / PDF</b>.</li><li>Date d'un bilan : un clic ouvre ce bilan.</li><li>Valeur de l'item pour chaque bilan : cliquez la ligne pour voir son graphique.</li><li>Colonne <b>Évolution</b> : écart, flèche de tendance et mini-courbe.</li></ol></figcaption></figure>
+<figure><img src="img/aide/evolution-graphe.png" alt="Graphique d'un item" loading="lazy"><figcaption><ol class="leg"><li>La <b>courbe</b> : dates des bilans en abscisse, valeurs en ordonnée.</li><li>Le <b>tableau</b> des points.</li><li><b>Fermer</b>.</li></ol></figcaption></figure>
 </section>
 
 <section id="catalogue"><h2>12. Le Catalogue de bilans</h2>
@@ -205,6 +229,8 @@ th{background:#eef6f4}
 <li><b class="btn">Utiliser pour un patient</b> : choisissez entre
 <ul><li><b>Ajout à un bilan existant</b> du patient : seul ce bilan est modifié, les valeurs déjà saisies restent intactes, un test déjà présent est ignoré ;</li><li><b>Nouveau bilan</b> ;</li><li><b>Seulement ajout à mes modèles</b>.</li></ul></li>
 </ol>
+<figure><img src="img/aide/catalogue.png" alt="Catalogue de bilans" loading="lazy"><figcaption><ol class="leg"><li><b>Bilans fournis</b> : bilans et tests prêts à l'emploi.</li><li><b>Mes bilans</b> : ceux que vous avez déjà utilisés.</li><li><b>Recherche</b> d'un bilan, d'un score ou d'un mot-clé.</li><li><b>Filtres</b> : Tout, Bilans prêts à l'emploi, Tests et scores.</li><li><b>Voir le contenu</b> d'un bilan avant de l'utiliser.</li><li><b>Utiliser pour un patient</b>.</li><li><b>Mes modèles</b> : ajoute le bilan à vos modèles, sans patient.</li></ol></figcaption></figure>
+<figure><img src="img/aide/catalogue-tests.png" alt="Catalogue : choisir des tests" loading="lazy"><figcaption><ol class="leg"><li>Cochez un premier test…</li><li>… et un second.</li><li><b>Utiliser pour un patient</b> : les tests cochés sont ajoutés ensemble.</li></ol></figcaption></figure>
 </section>
 
 <section id="modeles"><h2>13. Modifier les modèles</h2>
@@ -221,6 +247,8 @@ th{background:#eef6f4}
 <li>La fiche <b>Modification item</b> règle le nom, les tags, le type (10 types), les options <b>Bilatéral</b>, <b>Masquer en vue Express</b>, <b>Auto'Eval</b>, <b>Obligatoire</b>, et la configuration propre au type (réponses d'un choix ; min, max, pas, unité d'une règle ; angle min/max et orientation 1 à 8 d'un goniomètre ; questions, sous-totaux, formules et description d'un score).</li>
 <li>Autres boutons : <b class="btn">Ajouter un test du catalogue</b>, <b class="btn">Importer un fichier .json (avancé)</b>, <b class="btn">Références d'amplitudes</b>, duplication et export JSON d'un modèle.</li>
 </ol>
+<figure><img src="img/aide/modeles.png" alt="Liste des modèles" loading="lazy"><figcaption><ol class="leg"><li><b>Références d'amplitudes</b> : valeurs de référence des angles, modifiables.</li><li><b>Compléter les bilans existants</b> : reporte dans les anciens bilans les tests ajoutés au modèle (rien n'est effacé).</li><li><b>Nouveau modèle</b>.</li><li>Un modèle : cliquez sur sa ligne pour l'éditer.</li><li><b>Dupliquer</b> (puis exporter en JSON, supprimer).</li></ol></figcaption></figure>
+<figure><img src="img/aide/editeur.png" alt="Éditeur de modèle" loading="lazy"><figcaption><ol class="leg"><li><b>Enregistrer</b> les changements du modèle.</li><li><b>Ajouter un test du catalogue</b>.</li><li><b>Importer un fichier .json</b> (avancé).</li><li><b>Chapitre</b> : ajouter une rubrique.</li><li><b>Bilatéral</b> : le modèle est saisi à gauche et à droite.</li><li><b>Professions concernées</b> : aucune case cochée = proposé à toutes les professions.</li></ol></figcaption></figure>
 <div class="warn">Changer le <b>type</b> d'un item déjà rempli supprime ses valeurs (une confirmation est demandée). Un modèle dont des bilans dépendent ne peut pas être supprimé : décochez « Actif ».</div>
 </section>
 
@@ -230,6 +258,7 @@ th{background:#eef6f4}
 <li>Bouton <b class="btn">Professions</b> : liste modifiable (kinésithérapeute, ergothérapeute, orthophoniste, psychomotricien, ostéopathe…). Chaque profession a son titre de PDF et ses numéros affichés (RPPS, ADELI, autre numéro).</li>
 <li>Un modèle peut être réservé à certaines professions (cases « Professions concernées » dans l'éditeur).</li>
 </ul>
+<figure><img src="img/aide/praticiens.png" alt="Liste des praticiens" loading="lazy"><figcaption><ol class="leg"><li><b>Professions</b> : liste modifiable.</li><li><b>Nouveau praticien</b>.</li><li>Un praticien : cliquez sur sa ligne pour modifier sa fiche.</li><li><b>Afficher les inactifs</b>.</li></ol></figcaption></figure>
 </section>
 
 <section id="donnees"><h2>15. Sauvegarder et restaurer</h2>
@@ -256,6 +285,7 @@ th{background:#eef6f4}
 <li><b class="btn">Télécharger une copie</b> de <code>gsaisie.json</code>.</li>
 <li><b>Changer de dossier</b> pour utiliser un autre exemplaire de KinéKlic.</li>
 </ul>
+<figure><img src="img/aide/donnees.png" alt="Fenêtre « Données »" loading="lazy"><figcaption><ol class="leg"><li><b>Sauvegarde complète vers un autre disque</b> (recommandé).</li><li><b>Sauvegarde complète dans le dossier « sauvegardes »</b> de la clé.</li><li><b>Liste des copies</b> à restaurer.</li><li><b>Restaurer depuis le dossier</b> d'une sauvegarde complète.</li><li><b>Télécharger une copie</b> de <code>gsaisie.json</code>.</li><li><b>Changer de dossier</b>.</li></ol></figcaption></figure>
 <div class="warn">Les données de santé du fichier ne sont <b>pas chiffrées</b>. Utilisez une clé ou un disque chiffré (BitLocker To Go, par exemple) et gardez une sauvegarde sur un autre disque.</div>
 </section>
 
@@ -265,6 +295,7 @@ th{background:#eef6f4}
 <li>Filtrer « erreurs et avertissements seulement », puis <b class="btn">Copier tout</b> pour joindre le texte à une demande d'aide.</li>
 <li>Le journal est conservé si vous rechargez la page, et effacé à la fermeture de l'onglet.</li>
 </ul>
+<figure><img src="img/aide/journal.png" alt="Journal des messages" loading="lazy"><figcaption><ol class="leg"><li><b>Copier tout</b> : copie le texte pour le joindre à une demande d'aide.</li><li><b>Erreurs et avertissements seulement</b>.</li></ol></figcaption></figure>
 </section>
 
 <section id="depannage"><h2>17. Problèmes fréquents</h2>
@@ -307,6 +338,9 @@ th{background:#eef6f4}
   var toc=document.getElementById('toc');
   [].forEach.call(document.querySelectorAll('main section'),function(s){
     var a=document.createElement('a');a.href='#'+s.id;a.textContent=s.querySelector('h2').textContent;toc.appendChild(a);
+  });
+  [].forEach.call(document.querySelectorAll('figure img'),function(im){
+    im.addEventListener('click',function(){im.classList.toggle('big');im.parentNode.classList.toggle('zoom');});
   });
   var q=document.getElementById('q');
   q.addEventListener('input',function(){

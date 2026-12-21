@@ -691,7 +691,7 @@
       else iid = insert('item', {ext_id: null, ...v, ordre: nextOrdre(T('item').filter(i => i.paragraphe_id === v.paragraphe_id)), racine_id: P._racine ?? null}).id;
       // paramètres
       const p = d.parametre;
-      if (['regle', 'angle', 'score'].includes(d.type_code) && p && typeof p === 'object') {
+      if ((['regle', 'angle', 'score'].includes(d.type_code) || nz(p?.description ?? null) !== null) && p && typeof p === 'object') {   // v6.8 : une description est conservée pour tout type d'item (testing musculaire, texte…)
         const vals = {}; for (const c of PARAM_COLS) vals[c] = (NUM.item_parametre.includes(c) ? numOrNull(p[c] ?? null) : nz(p[c] ?? null));
         const ex = T('item_parametre').find(x => x.item_id === iid);
         if (ex) update(ex, vals); else insert('item_parametre', {item_id: iid, ...vals});
