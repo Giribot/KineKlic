@@ -1,0 +1,194 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Fugl-Meyer membre inférieur – douleur",
+  "items": [
+   {
+    "libelle": "Fugl-Meyer membre inférieur (FMA-LE) – douleur articulaire à la mobilisation passive (/20)",
+    "type_code": "score",
+    "tags": "neuro,AVC,membre inférieur,douleur,Fugl-Meyer,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 20,
+     "description": "Volet douleur du Fugl-Meyer du membre inférieur : les 10 mêmes mouvements passifs, cotés 0 (douleur prononcée), 1 (quelques douleurs), 2 (aucune douleur). Total 0 à 20 (20 = pas de douleur).\n\nCALCUL (automatique)\nSomme des 10 items.\n\nSources : Fugl-Meyer AR et al., Scand J Rehabil Med 1975;7:13-31 ; protocoles FMA-UE et FMA-LE, University of Gothenburg (gu.se/en/neuroscience-physiology/fugl-meyer-assessment), libres d'usage clinique ou de recherche non commercial avec citation de l'article original et de la page ; lien fourni par Gigi. Formulations raccourcies et paraphrasées ; se référer au protocole et au manuel officiels pour les consignes détaillées."
+    },
+    "questions": [
+     {
+      "libelle": "Hanche – flexion",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Hanche – abduction",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Hanche – rotation externe",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Hanche – rotation interne",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Genou – flexion",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Genou – extension",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Cheville – dorsiflexion",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Cheville – flexion plantaire",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Pied – pronation",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Pied – supination",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

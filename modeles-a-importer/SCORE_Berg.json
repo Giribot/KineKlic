@@ -1,0 +1,374 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Échelle de Berg",
+  "items": [
+   {
+    "libelle": "Échelle de Berg – équilibre (BBS)",
+    "type_code": "score",
+    "tags": "gériatrie,équilibre,chute,neuro,Berg,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 56,
+     "description": "Berg Balance Scale (Berg 1989) : 14 tâches d'équilibre statique et dynamique, chacune cotée de 0 (incapable) à 4 (réalisation indépendante).\n\nCOMMENT REMPLIR\nCoter pour chaque tâche la réponse la plus basse observée correspondant à la performance du patient. Matériel : deux chaises (avec et sans accoudoirs), un marchepied, un chronomètre, une règle ou un mètre, un objet à ramasser. Formulations paraphrasées à usage clinique.\n\nCALCUL (automatique)\nTotal sur 56.\n\nINTERPRÉTATION\n41-56 : faible risque de chute ; 21-40 : risque moyen ; 0-20 : risque élevé. Un score inférieur à 45 est généralement associé à un risque accru de chute. Changement réel détectable : environ 8 points.\nSource : Berg K et al., Can J Public Health 1992;83 Suppl 2:S7-11."
+    },
+    "questions": [
+     {
+      "libelle": "1. Passer de la position assise à debout",
+      "options": [
+       {
+        "libelle": "Se lève sans les mains et se stabilise seul",
+        "points": 4
+       },
+       {
+        "libelle": "Se lève seul avec les mains",
+        "points": 3
+       },
+       {
+        "libelle": "Se lève avec les mains après plusieurs essais",
+        "points": 2
+       },
+       {
+        "libelle": "A besoin d'une aide minimale pour se lever ou se stabiliser",
+        "points": 1
+       },
+       {
+        "libelle": "A besoin d'une aide modérée ou importante",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "2. Station debout sans appui (2 min)",
+      "options": [
+       {
+        "libelle": "Reste debout en sécurité 2 minutes",
+        "points": 4
+       },
+       {
+        "libelle": "Reste debout 2 minutes sous surveillance",
+        "points": 3
+       },
+       {
+        "libelle": "Reste debout 30 secondes sans appui",
+        "points": 2
+       },
+       {
+        "libelle": "Plusieurs essais pour tenir 30 secondes sans appui",
+        "points": 1
+       },
+       {
+        "libelle": "Ne tient pas 30 secondes sans aide",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "3. Station assise sans appui dorsal, pieds au sol (2 min)",
+      "options": [
+       {
+        "libelle": "Reste assis en sécurité 2 minutes",
+        "points": 4
+       },
+       {
+        "libelle": "Reste assis 2 minutes sous surveillance",
+        "points": 3
+       },
+       {
+        "libelle": "Reste assis 30 secondes",
+        "points": 2
+       },
+       {
+        "libelle": "Reste assis 10 secondes",
+        "points": 1
+       },
+       {
+        "libelle": "Ne tient pas 10 secondes sans appui",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "4. Passer de debout à assis",
+      "options": [
+       {
+        "libelle": "S'assoit en sécurité avec un usage minimal des mains",
+        "points": 4
+       },
+       {
+        "libelle": "Contrôle la descente avec les mains",
+        "points": 3
+       },
+       {
+        "libelle": "Utilise l'arrière des jambes contre la chaise pour contrôler la descente",
+        "points": 2
+       },
+       {
+        "libelle": "S'assoit seul mais descente non contrôlée",
+        "points": 1
+       },
+       {
+        "libelle": "A besoin d'aide pour s'asseoir",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "5. Transferts (fauteuil avec et sans accoudoirs)",
+      "options": [
+       {
+        "libelle": "Transferts en sécurité avec usage minimal des mains",
+        "points": 4
+       },
+       {
+        "libelle": "Transferts en sécurité avec usage net des mains",
+        "points": 3
+       },
+       {
+        "libelle": "Transferts avec consignes verbales et/ou surveillance",
+        "points": 2
+       },
+       {
+        "libelle": "A besoin d'une personne pour l'aider",
+        "points": 1
+       },
+       {
+        "libelle": "A besoin de deux personnes ou d'une surveillance pour être en sécurité",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "6. Station debout, yeux fermés (10 s)",
+      "options": [
+       {
+        "libelle": "Reste debout en sécurité 10 secondes",
+        "points": 4
+       },
+       {
+        "libelle": "Reste debout 10 secondes sous surveillance",
+        "points": 3
+       },
+       {
+        "libelle": "Reste debout 3 secondes",
+        "points": 2
+       },
+       {
+        "libelle": "Ne garde pas les yeux fermés 3 secondes mais reste stable",
+        "points": 1
+       },
+       {
+        "libelle": "A besoin d'aide pour ne pas tomber",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "7. Station debout, pieds joints",
+      "options": [
+       {
+        "libelle": "Joint les pieds seul et tient 1 minute en sécurité",
+        "points": 4
+       },
+       {
+        "libelle": "Joint les pieds seul et tient 1 minute sous surveillance",
+        "points": 3
+       },
+       {
+        "libelle": "Joint les pieds seul mais ne tient pas 30 secondes",
+        "points": 2
+       },
+       {
+        "libelle": "A besoin d'aide pour se placer mais tient 15 secondes",
+        "points": 1
+       },
+       {
+        "libelle": "A besoin d'aide pour se placer et ne tient pas 15 secondes",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "8. Antéflexion du bras tendu en position debout",
+      "options": [
+       {
+        "libelle": "Atteint avec confiance plus de 25 cm",
+        "points": 4
+       },
+       {
+        "libelle": "Atteint en sécurité plus de 12 cm",
+        "points": 3
+       },
+       {
+        "libelle": "Atteint en sécurité plus de 5 cm",
+        "points": 2
+       },
+       {
+        "libelle": "Atteint vers l'avant mais sous surveillance",
+        "points": 1
+       },
+       {
+        "libelle": "Perd l'équilibre ou a besoin d'un soutien extérieur",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "9. Ramasser un objet au sol (position debout)",
+      "options": [
+       {
+        "libelle": "Ramasse la chaussure facilement et en sécurité",
+        "points": 4
+       },
+       {
+        "libelle": "Ramasse la chaussure mais sous surveillance",
+        "points": 3
+       },
+       {
+        "libelle": "Ne la ramasse pas mais s'arrête à 2-5 cm et garde l'équilibre seul",
+        "points": 2
+       },
+       {
+        "libelle": "Ne la ramasse pas et a besoin de surveillance pendant l'essai",
+        "points": 1
+       },
+       {
+        "libelle": "Incapable d'essayer ou a besoin d'aide pour ne pas perdre l'équilibre",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "10. Se retourner pour regarder derrière (épaules gauche et droite)",
+      "options": [
+       {
+        "libelle": "Regarde derrière des deux côtés avec un bon transfert de poids",
+        "points": 4
+       },
+       {
+        "libelle": "Regarde derrière d'un seul côté, moins bon transfert de l'autre côté",
+        "points": 3
+       },
+       {
+        "libelle": "Tourne seulement de profil mais garde l'équilibre",
+        "points": 2
+       },
+       {
+        "libelle": "A besoin de surveillance pour se retourner",
+        "points": 1
+       },
+       {
+        "libelle": "A besoin d'aide pour ne pas perdre l'équilibre ou tomber",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "11. Faire un tour complet (360°)",
+      "options": [
+       {
+        "libelle": "Tour complet en sécurité en 4 secondes ou moins, des deux côtés",
+        "points": 4
+       },
+       {
+        "libelle": "Tour complet en sécurité en 4 secondes ou moins, d'un seul côté",
+        "points": 3
+       },
+       {
+        "libelle": "Tour complet en sécurité mais lentement",
+        "points": 2
+       },
+       {
+        "libelle": "A besoin d'une surveillance rapprochée ou de consignes verbales",
+        "points": 1
+       },
+       {
+        "libelle": "A besoin d'aide pendant le tour",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "12. Alterner les pieds sur un marchepied (8 fois)",
+      "options": [
+       {
+        "libelle": "Seul et en sécurité, 8 appuis en 20 secondes",
+        "points": 4
+       },
+       {
+        "libelle": "Seul, 8 appuis en plus de 20 secondes",
+        "points": 3
+       },
+       {
+        "libelle": "4 appuis sans aide, sous surveillance",
+        "points": 2
+       },
+       {
+        "libelle": "Plus de 2 appuis avec une aide minimale",
+        "points": 1
+       },
+       {
+        "libelle": "A besoin d'aide pour ne pas tomber ou incapable d'essayer",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "13. Station debout, un pied devant l'autre (tandem)",
+      "options": [
+       {
+        "libelle": "Place seul un pied devant l'autre (tandem) et tient 30 secondes",
+        "points": 4
+       },
+       {
+        "libelle": "Place seul un pied devant l'autre (décalé) et tient 30 secondes",
+        "points": 3
+       },
+       {
+        "libelle": "Fait seul un petit pas et tient 30 secondes",
+        "points": 2
+       },
+       {
+        "libelle": "A besoin d'aide pour faire le pas mais tient 15 secondes",
+        "points": 1
+       },
+       {
+        "libelle": "Perd l'équilibre en faisant le pas ou en restant debout",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "14. Station unipodale",
+      "options": [
+       {
+        "libelle": "Lève la jambe seul et tient plus de 10 secondes",
+        "points": 4
+       },
+       {
+        "libelle": "Lève la jambe seul et tient 5 à 10 secondes",
+        "points": 3
+       },
+       {
+        "libelle": "Lève la jambe seul et tient 3 secondes ou plus",
+        "points": 2
+       },
+       {
+        "libelle": "Essaie de lever la jambe, ne tient pas 3 secondes mais reste debout seul",
+        "points": 1
+       },
+       {
+        "libelle": "Incapable d'essayer ou a besoin d'aide pour ne pas tomber",
+        "points": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

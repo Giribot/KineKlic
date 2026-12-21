@@ -1,0 +1,56 @@
+{
+ "groupe": {
+  "parent_titre": "Conseils et éducation (respiratoire)",
+  "titre": "Respiratoire (bronchiolite, mucoviscidose, pneumologie, pédiatrie) – Conseils et éducation (respiratoire)",
+  "items": [
+   {
+    "libelle": "Facteur de risque : pathologie pulmonaire clinique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Conseils / éducation (respiratoire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Alimentation"
+     },
+     {
+      "libelle": "Aération de la chambre"
+     },
+     {
+      "libelle": "Chambre d'inhalation"
+     },
+     {
+      "libelle": "Hygiène"
+     },
+     {
+      "libelle": "Couchage"
+     },
+     {
+      "libelle": "Hydratation"
+     },
+     {
+      "libelle": "Tabagisme passif"
+     },
+     {
+      "libelle": "Mouche-bébé"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "groupe": {
+  "parent_titre": "Vaccins, dépistages et santé sexuelle",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Vaccins, dépistages et santé sexuelle",
+  "items": [
+   {
+    "libelle": "Vaccins à jour",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Je ne sais pas"
+     }
+    ]
+   },
+   {
+    "libelle": "Vaccination HPV",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Je ne sais pas"
+     }
+    ]
+   },
+   {
+    "libelle": "Frottis du col de l'utérus (si 25 ans)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Je ne sais pas"
+     }
+    ]
+   },
+   {
+    "libelle": "Consultation gynécologique (12 mois)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Non concerné(e)"
+     }
+    ]
+   },
+   {
+    "libelle": "Moyen de contraception",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleurs de règles intenses",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Non concerné(e)"
+     }
+    ]
+   },
+   {
+    "libelle": "Dépistage IST déjà réalisé",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Je ne sais pas"
+     }
+    ]
+   },
+   {
+    "libelle": "Situations à risque (santé sexuelle)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Plus d'un(e) partenaire sexuel(le) au cours des 12 derniers mois"
+     },
+     {
+      "libelle": "Souhait d'arrêter le préservatif avec un(e) nouveau(elle) partenaire"
+     },
+     {
+      "libelle": "Partenaire ayant eu un diagnostic d'IST dans les 12 derniers mois"
+     },
+     {
+      "libelle": "Rapports sexuels ces 12 derniers mois mais non concerné(e) par ces situations"
+     },
+     {
+      "libelle": "Non concerné(e)"
+     }
+    ]
+   }
+  ]
+ }
+}

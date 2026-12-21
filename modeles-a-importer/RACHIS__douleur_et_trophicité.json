@@ -1,0 +1,106 @@
+{
+ "groupe": {
+  "parent_titre": "Douleur et trophicité",
+  "titre": "Rachis (cervical / dorso-lombaire ; scores EIFEL, Oswestry, Dallas, Québec fournis à part) – Douleur et trophicité",
+  "items": [
+   {
+    "libelle": "Évolution de la douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Beaucoup mieux"
+     },
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Pas de changement"
+     },
+     {
+      "libelle": "Moins bien"
+     },
+     {
+      "libelle": "Beaucoup moins bien"
+     }
+    ]
+   },
+   {
+    "libelle": "EVA en position debout prolongée",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA au repos / pendant le sommeil",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA pendant la marche",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA au pire moment de la journée",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA lors d'un mouvement complexe",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA lors d'un mouvement simple",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA lors d'un mouvement contrarié",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA en position assise prolongée",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Localisation de l'œdème (rachis)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Zone lombaire"
+     },
+     {
+      "libelle": "Zone dorsale"
+     },
+     {
+      "libelle": "Zone cervicale"
+     }
+    ]
+   }
+  ]
+ }
+}

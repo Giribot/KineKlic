@@ -1,0 +1,303 @@
+{
+ "groupe": {
+  "parent_titre": "AVC – vie quotidienne, objectifs et traitements",
+  "titre": "Neurologie (AVC, neuro centrale, SEP, Parkinson, neuro périphérique) – AVC – vie quotidienne, objectifs et traitements",
+  "items": [
+   {
+    "libelle": "Perturbation des activités de vie quotidienne (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités professionnelles (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités sportives (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités de loisir (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (vie quotidienne neuro)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Objectifs structurels (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Stimuler la fonction sensitive"
+     },
+     {
+      "libelle": "Préserver la force musculaire"
+     },
+     {
+      "libelle": "Lutter contre la raideur articulaire"
+     },
+     {
+      "libelle": "Lutter contre la raideur musculaire"
+     },
+     {
+      "libelle": "Préserver l'équilibre"
+     },
+     {
+      "libelle": "Lutter contre la spasticité"
+     },
+     {
+      "libelle": "Préserver la proprioception"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs fonctionnels (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Améliorer les capacités fonctionnelles"
+     },
+     {
+      "libelle": "Amélioration de l'équilibre"
+     },
+     {
+      "libelle": "Gain proprioceptif"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs (neuro)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Techniques spécifiques (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rééducation de la sensibilité"
+     },
+     {
+      "libelle": "Rééducation manuelle"
+     },
+     {
+      "libelle": "Exercices gymniques"
+     },
+     {
+      "libelle": "Renforcement musculaire"
+     },
+     {
+      "libelle": "Rééducation intensive"
+     },
+     {
+      "libelle": "Apprentissage moteur"
+     },
+     {
+      "libelle": "Biofeedback"
+     },
+     {
+      "libelle": "Électrostimulation"
+     },
+     {
+      "libelle": "Stimulation électrique fonctionnelle"
+     },
+     {
+      "libelle": "Répétition de tâches"
+     }
+    ]
+   },
+   {
+    "libelle": "Techniques spécifiques II (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Concept Bobath"
+     },
+     {
+      "libelle": "Méthode Brunnström"
+     },
+     {
+      "libelle": "Méthode Kabat"
+     },
+     {
+      "libelle": "Méthode de Rood"
+     },
+     {
+      "libelle": "Approches thérapeutiques combinées"
+     },
+     {
+      "libelle": "Rééducation de la posture"
+     },
+     {
+      "libelle": "Rééducation de la marche"
+     },
+     {
+      "libelle": "Marche sur tapis roulant"
+     },
+     {
+      "libelle": "Aides techniques de marche"
+     },
+     {
+      "libelle": "Contrainte induite du membre supérieur"
+     }
+    ]
+   },
+   {
+    "libelle": "Techniques spécifiques III (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Réalité virtuelle"
+     },
+     {
+      "libelle": "Imagerie motrice"
+     },
+     {
+      "libelle": "Mouvements bilatéraux simultanés"
+     },
+     {
+      "libelle": "Rééducation assistée par robotique"
+     }
+    ]
+   },
+   {
+    "libelle": "Améliorer (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Équilibre"
+     },
+     {
+      "libelle": "Capacités motrices"
+     },
+     {
+      "libelle": "Capacités de transfert"
+     },
+     {
+      "libelle": "Attitude statique"
+     },
+     {
+      "libelle": "Attitude dynamique"
+     },
+     {
+      "libelle": "Périmètre de déplacements"
+     },
+     {
+      "libelle": "Endurance"
+     }
+    ]
+   },
+   {
+    "libelle": "Exercices de marche complémentaires (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Marche silencieuse (éviter l'escamotage)"
+     },
+     {
+      "libelle": "Marche avant, arrière, latérale"
+     },
+     {
+      "libelle": "Passage d'obstacles"
+     },
+     {
+      "libelle": "Cerceaux"
+     },
+     {
+      "libelle": "Plans inclinés"
+     },
+     {
+      "libelle": "Plateau de Freeman"
+     },
+     {
+      "libelle": "Parcours extérieurs, terrains variés"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres traitements (neuro)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "À noter (observations neuro)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

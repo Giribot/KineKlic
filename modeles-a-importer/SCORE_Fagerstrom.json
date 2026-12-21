@@ -1,0 +1,118 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Fagerström",
+  "items": [
+   {
+    "libelle": "Fagerström (FTND) – dépendance à la nicotine (/10)",
+    "type_code": "score",
+    "tags": "tabac,addiction,Fagerström,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 10,
+     "description": "Test de Fagerström (Fagerström Test for Nicotine Dependence) : 6 questions évaluant la dépendance physique à la nicotine.\n\nCOMMENT REMPLIR\nUne réponse par question, cotation intégrée aux réponses.\n\nCALCUL (automatique)\nTotal sur 10.\n\nINTERPRÉTATION\ngrille française : 0 à 2 : pas de dépendance physique (ou très faible) ; 3 à 4 : dépendance faible ; 5 à 6 : dépendance moyenne ; 7 à 10 : dépendance forte à très forte. Certaines grilles séparent 5 (moyenne) de 6-7 (forte) : seuils variables selon les sources. Aide à choisir le traitement de substitution nicotinique. Une version courte à 2 questions (délai au réveil et nombre de cigarettes) existe ; ce test ne mesure ni la dépendance psychologique ni les comorbidités.\nSource : Heatherton TF et al., Br J Addict 1991;86:1119-27 ; seuils : Fagerström KO, Nicotine Tob Res 2012;14:75-8."
+    },
+    "questions": [
+     {
+      "libelle": "Combien de temps après le réveil fumez-vous votre première cigarette ?",
+      "options": [
+       {
+        "libelle": "Dans les 5 minutes",
+        "points": 3
+       },
+       {
+        "libelle": "6 à 30 minutes",
+        "points": 2
+       },
+       {
+        "libelle": "31 à 60 minutes",
+        "points": 1
+       },
+       {
+        "libelle": "Plus de 60 minutes",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Trouvez-vous difficile de vous abstenir de fumer dans les endroits où c'est interdit ?",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "À quelle cigarette de la journée renonceriez-vous le plus difficilement ?",
+      "options": [
+       {
+        "libelle": "À une autre que la première du matin",
+        "points": 0
+       },
+       {
+        "libelle": "À la première du matin",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Combien de cigarettes fumez-vous par jour ?",
+      "options": [
+       {
+        "libelle": "10 ou moins",
+        "points": 0
+       },
+       {
+        "libelle": "11 à 20",
+        "points": 1
+       },
+       {
+        "libelle": "21 à 30",
+        "points": 2
+       },
+       {
+        "libelle": "31 ou plus",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Fumez-vous davantage dans les heures qui suivent le réveil que le reste de la journée ?",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Fumez-vous même si vous êtes malade au point de rester au lit presque toute la journée ?",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

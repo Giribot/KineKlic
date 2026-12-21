@@ -1,0 +1,816 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "DASH",
+  "items": [
+   {
+    "libelle": "DASH (membre supérieur, 30 items)",
+    "type_code": "score",
+    "tags": "membre supérieur,DASH,score",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "pourcentage",
+     "formule": "moyenne : DASH",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "DASH (Disabilities of the Arm, Shoulder and Hand) : questionnaire de 30 items, auto-évaluation des symptômes et de la fonction du membre supérieur (épaule, bras, main) sur les 7 derniers jours. Chaque item est coté de 1 à 5 (ici 0 à 4 points).\n\nCALCUL (automatique)\nScore = ((somme des items ÷ nombre d'items remplis) − 1) × 25, soit un score de 0 à 100. Le score n'est pas valide si plus de 3 items sont manquants (la vie sexuelle peut rester vide : « Non applicable »).\n\nINTERPRÉTATION\n0 = aucune incapacité ; 100 = incapacité maximale. Différence minimale cliniquement importante : environ 10 points.\nSource : Hudak PL et al., Am J Ind Med 1996;29:602-8. Usage clinique libre ; une licence est demandée pour un usage commercial ou de recherche (Institute for Work & Health, Toronto)."
+    },
+    "questions": [
+     {
+      "libelle": "Dévisser un couvercle serré ou neuf",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Écrire",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Tourner une clé dans une serrure",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Préparer un repas",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Ouvrir un portail ou une lourde porte en la poussant",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Placer un objet sur une étagère au-dessus de la tête",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Effectuer des tâches ménagères lourdes (sols, murs)",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Jardiner, s'occuper des plantes",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Faire un lit",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Porter des sacs de provisions ou une mallette",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Porter un objet lourd (plus de 5 kg)",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Changer une ampoule",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Se laver ou se sécher les cheveux",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Se laver le dos",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Enfiler un pull-over",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Couper la nourriture avec un couteau",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Loisirs sans grand effort (cartes, tricot…)",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Loisirs avec force ou chocs (bricolage, tennis, golf…)",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Loisirs demandant toute liberté de mouvement (badminton, lancer, pêche…)",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Déplacements (transports)",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Vie sexuelle",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Non applicable / non répondu",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Gêne dans les relations avec famille, amis, voisins",
+      "options": [
+       {
+        "libelle": "Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "Légèrement",
+        "points": 1
+       },
+       {
+        "libelle": "Moyennement",
+        "points": 2
+       },
+       {
+        "libelle": "Beaucoup",
+        "points": 3
+       },
+       {
+        "libelle": "Extrêmement",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Limitation dans le travail ou les activités habituelles",
+      "options": [
+       {
+        "libelle": "Pas du tout limité",
+        "points": 0
+       },
+       {
+        "libelle": "Légèrement limité",
+        "points": 1
+       },
+       {
+        "libelle": "Moyennement limité",
+        "points": 2
+       },
+       {
+        "libelle": "Très limité",
+        "points": 3
+       },
+       {
+        "libelle": "Incapable",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur de l'épaule, du bras ou de la main",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Légère",
+        "points": 1
+       },
+       {
+        "libelle": "Moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur lors d'une activité particulière",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Légère",
+        "points": 1
+       },
+       {
+        "libelle": "Moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Picotements ou fourmillements douloureux",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Légère",
+        "points": 1
+       },
+       {
+        "libelle": "Moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Faiblesse du bras, de l'épaule ou de la main",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Légère",
+        "points": 1
+       },
+       {
+        "libelle": "Moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Raideur du bras, de l'épaule ou de la main",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Légère",
+        "points": 1
+       },
+       {
+        "libelle": "Moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Sommeil perturbé par la douleur",
+      "options": [
+       {
+        "libelle": "Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "Moyennement",
+        "points": 2
+       },
+       {
+        "libelle": "Très perturbé",
+        "points": 3
+       },
+       {
+        "libelle": "Insomnie complète",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "« Je me sens moins capable, moins confiant ou moins utile à cause de mon problème »",
+      "options": [
+       {
+        "libelle": "Pas du tout d'accord",
+        "points": 0
+       },
+       {
+        "libelle": "Pas d'accord",
+        "points": 1
+       },
+       {
+        "libelle": "Ni d'accord ni pas d'accord",
+        "points": 2
+       },
+       {
+        "libelle": "D'accord",
+        "points": 3
+       },
+       {
+        "libelle": "Tout à fait d'accord",
+        "points": 4
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "DASH",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

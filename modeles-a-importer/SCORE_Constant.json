@@ -1,0 +1,406 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Score de Constant",
+  "items": [
+   {
+    "libelle": "Score de Constant (épaule)",
+    "type_code": "score",
+    "tags": "épaule,constant,score",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "Score de Constant-Murley : évaluation fonctionnelle de l'épaule sur 100 points (100 = épaule normale). Fiche officielle de la SECEC. Indications : traumatologie, post-opératoire, coiffe des rotateurs, rhumatologie, capsulite, instabilité.\n\nCOMMENT REMPLIR\nPartie subjective (35 points) : douleur (15), activités quotidiennes (20 : travail 4, loisirs 4, sommeil 2, niveau de travail de la main 10).\nPartie objective (65 points) : mobilité active sans douleur (40 : antépulsion, abduction, rotation latérale, rotation médiale, 10 chacune) et force (25).\nForce : patient assis, bras en abduction à 90° dans le plan de l'omoplate, coude en extension, pronation ; poids (dynamomètre ou charge) tenu 5 secondes, 1 point par 500 g, jusqu'à 12,5 kg. Si 90° n'est pas atteint activement : 0 point.\nMobilités : amplitudes actives, patient assis.\n\nINTERPRÉTATION\nPlus le score est élevé, meilleure est la fonction. Comparer au côté sain (le score varie avec l'âge et le sexe) ou suivre l'évolution du même côté.\nDurée : 5 à 10 minutes. Matériel : chaise sans accoudoirs, dynamomètre ou poids.\nSource : Constant CR, Murley AH. Clin Orthop 1987;214:160-4."
+    },
+    "questions": [
+     {
+      "libelle": "Douleur : note de 0 à 15 (15 = aucune douleur ; = 15 − 1,5 × EVA arrondie)",
+      "options": [
+       {
+        "libelle": "0",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10",
+        "points": 10
+       },
+       {
+        "libelle": "11",
+        "points": 11
+       },
+       {
+        "libelle": "12",
+        "points": 12
+       },
+       {
+        "libelle": "13",
+        "points": 13
+       },
+       {
+        "libelle": "14",
+        "points": 14
+       },
+       {
+        "libelle": "15",
+        "points": 15
+       }
+      ]
+     },
+     {
+      "libelle": "Activité professionnelle / occupationnelle",
+      "options": [
+       {
+        "libelle": "Travail impossible ou non repris",
+        "points": 0
+       },
+       {
+        "libelle": "Gêne importante",
+        "points": 1
+       },
+       {
+        "libelle": "Gêne moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Gêne modérée",
+        "points": 3
+       },
+       {
+        "libelle": "Aucune gêne",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Activités de loisirs",
+      "options": [
+       {
+        "libelle": "Impossible",
+        "points": 0
+       },
+       {
+        "libelle": "Gêne importante",
+        "points": 1
+       },
+       {
+        "libelle": "Gêne moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Gêne modérée",
+        "points": 3
+       },
+       {
+        "libelle": "Aucune gêne",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Gêne dans le sommeil (ex. aux changements de position)",
+      "options": [
+       {
+        "libelle": "Douleurs insomniantes",
+        "points": 0
+       },
+       {
+        "libelle": "Gêne modérée",
+        "points": 1
+       },
+       {
+        "libelle": "Aucune gêne",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Hauteur à laquelle la main est utilisable sans douleur et avec une force suffisante",
+      "options": [
+       {
+        "libelle": "La taille",
+        "points": 2
+       },
+       {
+        "libelle": "Le xiphoïde",
+        "points": 4
+       },
+       {
+        "libelle": "Le cou",
+        "points": 6
+       },
+       {
+        "libelle": "La tête",
+        "points": 8
+       },
+       {
+        "libelle": "Au-dessus de la tête",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Antépulsion active",
+      "options": [
+       {
+        "libelle": "0° – 30°",
+        "points": 0
+       },
+       {
+        "libelle": "31° – 60°",
+        "points": 2
+       },
+       {
+        "libelle": "61° – 90°",
+        "points": 4
+       },
+       {
+        "libelle": "91° – 120°",
+        "points": 6
+       },
+       {
+        "libelle": "121° – 150°",
+        "points": 8
+       },
+       {
+        "libelle": "> 150°",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Abduction active",
+      "options": [
+       {
+        "libelle": "0° – 30°",
+        "points": 0
+       },
+       {
+        "libelle": "31° – 60°",
+        "points": 2
+       },
+       {
+        "libelle": "61° – 90°",
+        "points": 4
+       },
+       {
+        "libelle": "91° – 120°",
+        "points": 6
+       },
+       {
+        "libelle": "121° – 150°",
+        "points": 8
+       },
+       {
+        "libelle": "> 150°",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Rotation latérale",
+      "options": [
+       {
+        "libelle": "Main derrière la tête, coude en avant",
+        "points": 2
+       },
+       {
+        "libelle": "Main derrière la tête, coude en arrière",
+        "points": 4
+       },
+       {
+        "libelle": "Main sur la tête, coude en avant",
+        "points": 6
+       },
+       {
+        "libelle": "Main sur la tête, coude en arrière",
+        "points": 8
+       },
+       {
+        "libelle": "Élévation complète depuis le sommet de la tête",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Rotation médiale",
+      "options": [
+       {
+        "libelle": "Face latérale de la cuisse",
+        "points": 0
+       },
+       {
+        "libelle": "Dos de la main niveau fesse",
+        "points": 2
+       },
+       {
+        "libelle": "Dos de la main niveau sacrum",
+        "points": 4
+       },
+       {
+        "libelle": "Dos de la main niveau L3",
+        "points": 6
+       },
+       {
+        "libelle": "Dos de la main niveau T12",
+        "points": 8
+       },
+       {
+        "libelle": "Dos de la main niveau T7-T8",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Force : poids maximal tenu 5 s en abduction isométrique à 90° (plan de l'omoplate), 1 point par 500 g",
+      "options": [
+       {
+        "libelle": "90° non atteint en actif",
+        "points": 0
+       },
+       {
+        "libelle": "0,5 kg",
+        "points": 1
+       },
+       {
+        "libelle": "1 kg",
+        "points": 2
+       },
+       {
+        "libelle": "1,5 kg",
+        "points": 3
+       },
+       {
+        "libelle": "2 kg",
+        "points": 4
+       },
+       {
+        "libelle": "2,5 kg",
+        "points": 5
+       },
+       {
+        "libelle": "3 kg",
+        "points": 6
+       },
+       {
+        "libelle": "3,5 kg",
+        "points": 7
+       },
+       {
+        "libelle": "4 kg",
+        "points": 8
+       },
+       {
+        "libelle": "4,5 kg",
+        "points": 9
+       },
+       {
+        "libelle": "5 kg",
+        "points": 10
+       },
+       {
+        "libelle": "5,5 kg",
+        "points": 11
+       },
+       {
+        "libelle": "6 kg",
+        "points": 12
+       },
+       {
+        "libelle": "6,5 kg",
+        "points": 13
+       },
+       {
+        "libelle": "7 kg",
+        "points": 14
+       },
+       {
+        "libelle": "7,5 kg",
+        "points": 15
+       },
+       {
+        "libelle": "8 kg",
+        "points": 16
+       },
+       {
+        "libelle": "8,5 kg",
+        "points": 17
+       },
+       {
+        "libelle": "9 kg",
+        "points": 18
+       },
+       {
+        "libelle": "9,5 kg",
+        "points": 19
+       },
+       {
+        "libelle": "10 kg",
+        "points": 20
+       },
+       {
+        "libelle": "10,5 kg",
+        "points": 21
+       },
+       {
+        "libelle": "11 kg",
+        "points": 22
+       },
+       {
+        "libelle": "11,5 kg",
+        "points": 23
+       },
+       {
+        "libelle": "12 kg",
+        "points": 24
+       },
+       {
+        "libelle": "12,5 kg",
+        "points": 25
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

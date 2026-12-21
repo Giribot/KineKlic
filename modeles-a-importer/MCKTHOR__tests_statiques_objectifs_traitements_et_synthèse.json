@@ -1,0 +1,210 @@
+{
+ "groupe": {
+  "parent_titre": "Tests statiques, objectifs, traitements et synthèse",
+  "titre": "McKenzie thoracique (bilan complet) – Tests statiques, objectifs, traitements et synthèse",
+  "items": [
+   {
+    "libelle": "Tests statiques",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Flexion"
+     },
+     {
+      "libelle": "Rotation droite"
+     },
+     {
+      "libelle": "Rotation gauche"
+     },
+     {
+      "libelle": "Extension (procubitus)"
+     },
+     {
+      "libelle": "Extension (décubitus)"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs (rachis)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Agir contre la raideur rachidienne"
+     },
+     {
+      "libelle": "Agir contre le déficit musculaire"
+     },
+     {
+      "libelle": "Agir contre les troubles de la statique rachidienne"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs (structurels)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgique"
+     },
+     {
+      "libelle": "Anti-inflammatoire"
+     },
+     {
+      "libelle": "Diminution de l'œdème"
+     },
+     {
+      "libelle": "Gain d'amplitude articulaire"
+     },
+     {
+      "libelle": "Gain de mobilité"
+     },
+     {
+      "libelle": "Gain de souplesse"
+     },
+     {
+      "libelle": "Gain de force musculaire"
+     },
+     {
+      "libelle": "Agir contre les rétractions musculaires"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Éducation",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Thérapie mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Aide ergonomique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Principe d'extension",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Principe de flexion",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Principe latéral",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (traitements)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Classification provisoire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dérangement"
+     },
+     {
+      "libelle": "Dysfonction"
+     },
+     {
+      "libelle": "Postural"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Préférence directionnelle",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Postérieure"
+     },
+     {
+      "libelle": "Antérieure"
+     },
+     {
+      "libelle": "Latérale droite"
+     },
+     {
+      "libelle": "Latérale gauche"
+     },
+     {
+      "libelle": "Rotation droite"
+     },
+     {
+      "libelle": "Rotation gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Localisation de la douleur",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

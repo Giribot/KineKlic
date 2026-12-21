@@ -1,0 +1,113 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Questionnaire FACE (alcool)",
+  "items": [
+   {
+    "libelle": "Questionnaire FACE – repérage de la consommation d'alcool (/20)",
+    "type_code": "score",
+    "tags": "prévention,alcool,addictologie,FACE,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 20,
+     "description": "FACE (Formule pour Approcher la Consommation d'alcool par Entretien, ou Fast Alcohol Consumption Evaluation) : repérage rapide d'une consommation d'alcool à risque, 5 questions cotées de 0 à 4 (dérivé simplifié de l'AUDIT). Les questions 1 et 2 portent sur les 12 derniers mois ; les questions 3 à 5 sur l'alcoolisation à risque et la dépendance vie entière.\\n\\nCOMMENT REMPLIR\\nPoser de préférence les questions sans les reformuler et coter la réponse spontanée du patient ; proposer les modalités aux patients hésitants. Q1 fréquence (jamais 0, une fois par mois ou moins 1, 2 à 4 fois par mois 2, 2 à 3 fois par semaine 3, 4 fois par semaine ou plus 4). Q2 verres standards un jour de consommation (1-2 : 0 ; 3-4 : 1 ; 5-6 : 2 ; 7-9 : 3 ; 10 ou plus : 4). Q3 remarques de l'entourage, Q4 alcool le matin, Q5 trous de mémoire : non 0, oui 4.\\n\\nCALCUL (automatique)\\nSomme des 5 questions (0 à 20).\\n\\nINTERPRÉTATION (conforme aux sources)\\nHomme : 0 à 4 risque faible ou nul, 5 à 8 consommation excessive probable, 9 à 20 dépendance probable. Femme : 0 à 3 risque faible ou nul, 4 à 8 consommation excessive probable, 9 à 20 dépendance probable.\\nSources : questionnaire FACE (Santé Luxembourg ; Le Quotidien du Médecin ; Respadd « Boire moins c'est mieux ») ; questions et seuils issus de la description ; formulations paraphrasées."
+    },
+    "questions": [
+     {
+      "libelle": "Q1. Fréquence de consommation de boissons alcoolisées",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Une fois par mois ou moins",
+        "points": 1
+       },
+       {
+        "libelle": "2 à 4 fois par mois",
+        "points": 2
+       },
+       {
+        "libelle": "2 à 3 fois par semaine",
+        "points": 3
+       },
+       {
+        "libelle": "4 fois ou plus par semaine",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Q2. Verres standards un jour ordinaire de consommation",
+      "options": [
+       {
+        "libelle": "1 ou 2",
+        "points": 0
+       },
+       {
+        "libelle": "3 ou 4",
+        "points": 1
+       },
+       {
+        "libelle": "5 ou 6",
+        "points": 2
+       },
+       {
+        "libelle": "7 à 9",
+        "points": 3
+       },
+       {
+        "libelle": "10 ou plus",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Q3. Remarques de l'entourage sur la consommation",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Q4. Besoin d'alcool le matin pour se sentir en forme",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Q5. Perte de souvenirs après avoir bu",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "groupe": {
+  "parent_titre": "Neuro périphérique – interrogatoire",
+  "titre": "Neurologie (AVC, neuro centrale, SEP, Parkinson, neuro périphérique) – Neuro périphérique – interrogatoire",
+  "items": [
+   {
+    "libelle": "Récidive (neuro périphérique)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "État général",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Patient valide"
+     },
+     {
+      "libelle": "Patient semi-valide"
+     },
+     {
+      "libelle": "Patient invalide"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs remarquables (neuro périphérique)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Fatigue"
+     },
+     {
+      "libelle": "Stress"
+     },
+     {
+      "libelle": "Régime"
+     },
+     {
+      "libelle": "Règles"
+     },
+     {
+      "libelle": "Problèmes respiratoires"
+     },
+     {
+      "libelle": "Douleurs thoraciques"
+     },
+     {
+      "libelle": "Compléments alimentaires"
+     }
+    ]
+   },
+   {
+    "libelle": "Évolution de la maladie (neuro périphérique)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Amélioration"
+     },
+     {
+      "libelle": "Aggravation"
+     },
+     {
+      "libelle": "Stationnaire"
+     },
+     {
+      "libelle": "Rechute"
+     }
+    ]
+   },
+   {
+    "libelle": "Affection associée (neuro périphérique)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Facteurs aggravants / déclenchants (neuro périphérique)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À l'effort"
+     },
+     {
+      "libelle": "Au déverrouillage"
+     },
+     {
+      "libelle": "Sur un mouvement précis"
+     },
+     {
+      "libelle": "Au repos"
+     },
+     {
+      "libelle": "Permanente"
+     }
+    ]
+   }
+  ]
+ }
+}

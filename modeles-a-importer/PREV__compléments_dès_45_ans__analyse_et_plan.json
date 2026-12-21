@@ -1,0 +1,158 @@
+{
+ "groupe": {
+  "parent_titre": "Compléments dès 45 ans – analyse et plan",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Compléments dès 45 ans – analyse et plan",
+  "items": [
+   {
+    "libelle": "Maladies chroniques à suivre (45 ans et +)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Maladie cardiovasculaire"
+     },
+     {
+      "libelle": "BPCO / maladie respiratoire chronique"
+     },
+     {
+      "libelle": "Syndrome d'apnée du sommeil"
+     },
+     {
+      "libelle": "Incontinence urinaire"
+     },
+     {
+      "libelle": "Arthrose / maladie rhumatismale"
+     },
+     {
+      "libelle": "Ostéoporose"
+     },
+     {
+      "libelle": "DMLA"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs de risque repérés (45 ans et +)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Risque respiratoire (BPCO, apnée du sommeil)"
+     },
+     {
+      "libelle": "Trouble musculo-squelettique (TMS) / arthrose"
+     },
+     {
+      "libelle": "Risque de chute / troubles de l'équilibre"
+     },
+     {
+      "libelle": "Fragilité / perte d'autonomie"
+     },
+     {
+      "libelle": "Troubles cognitifs / de la mémoire"
+     },
+     {
+      "libelle": "Troubles sensoriels (vision, audition)"
+     },
+     {
+      "libelle": "Logement inadapté (accessibilité, chutes)"
+     },
+     {
+      "libelle": "Dépistage des cancers non à jour"
+     },
+     {
+      "libelle": "Risque lié à la santé sexuelle (IST)"
+     }
+    ]
+   },
+   {
+    "libelle": "Thématiques prioritaires (45 ans et +)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Prévention cardiovasculaire"
+     },
+     {
+      "libelle": "Ménopause"
+     },
+     {
+      "libelle": "Dépistage des cancers"
+     },
+     {
+      "libelle": "Vaccinations"
+     },
+     {
+      "libelle": "Prévention des chutes / autonomie"
+     },
+     {
+      "libelle": "Santé cognitive"
+     },
+     {
+      "libelle": "Adaptation du logement"
+     },
+     {
+      "libelle": "Lien social / isolement"
+     }
+    ]
+   },
+   {
+    "libelle": "Orientation (45 ans et +)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pneumologue"
+     },
+     {
+      "libelle": "Cardiologue"
+     },
+     {
+      "libelle": "Gastro-entérologue"
+     },
+     {
+      "libelle": "Ophtalmologue"
+     },
+     {
+      "libelle": "Gériatre / consultation mémoire"
+     },
+     {
+      "libelle": "Masseur-kinésithérapeute (équilibre, APA)"
+     },
+     {
+      "libelle": "Ergothérapeute (aménagement du domicile)"
+     },
+     {
+      "libelle": "Addictologue / CSAPA"
+     },
+     {
+      "libelle": "Assistant(e) social(e) / CLIC"
+     }
+    ]
+   },
+   {
+    "libelle": "Ressources (45 ans et +)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "e-cancer.fr – Dépistage des cancers"
+     },
+     {
+      "libelle": "Pour bien vieillir (pourbienvieillir.fr)"
+     }
+    ]
+   }
+  ]
+ }
+}

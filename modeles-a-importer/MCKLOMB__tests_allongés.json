@@ -1,0 +1,453 @@
+{
+ "groupe": {
+  "parent_titre": "Tests allongés",
+  "titre": "McKenzie lombaire (bilan complet) – Tests allongés",
+  "items": [
+   {
+    "libelle": "Symptômes avant test (allongé)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     }
+    ]
+   },
+   {
+    "libelle": "FED – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "FED – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "FED – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "FED – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "FED – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : FED – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : FED – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : FED – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : FED – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : FED – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "EEP – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "EEP – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "EEP – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EEP – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "EEP – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : EEP – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : EEP – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : EEP – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : EEP – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : EEP – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   }
+  ]
+ }
+}

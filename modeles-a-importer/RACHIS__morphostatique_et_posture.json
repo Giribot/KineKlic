@@ -1,0 +1,89 @@
+{
+ "groupe": {
+  "parent_titre": "Morphostatique et posture",
+  "titre": "Rachis (cervical / dorso-lombaire ; scores EIFEL, Oswestry, Dallas, Québec fournis à part) – Morphostatique et posture",
+  "items": [
+   {
+    "libelle": "Statique rachidienne frontale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Scoliose"
+     },
+     {
+      "libelle": "Courbure unique"
+     },
+     {
+      "libelle": "Double courbure"
+     },
+     {
+      "libelle": "Triple courbure"
+     },
+     {
+      "libelle": "Bassin oblique cause haute"
+     },
+     {
+      "libelle": "Bassin oblique cause basse"
+     },
+     {
+      "libelle": "Bassin oblique mixte"
+     }
+    ]
+   },
+   {
+    "libelle": "Statique rachidienne sagittale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hypercyphose dorsale"
+     },
+     {
+      "libelle": "Cyphose dorsolombaire"
+     },
+     {
+      "libelle": "Hyperlordose lombaire"
+     },
+     {
+      "libelle": "Dos plat"
+     },
+     {
+      "libelle": "Inversion des courbures"
+     },
+     {
+      "libelle": "Insuffisance de courbure et dos plat"
+     },
+     {
+      "libelle": "Insuffisance de courbure et dos creux"
+     }
+    ]
+   },
+   {
+    "libelle": "Gibbosités",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dorsale gauche"
+     },
+     {
+      "libelle": "Dorsale droite"
+     },
+     {
+      "libelle": "Lombaire gauche"
+     },
+     {
+      "libelle": "Lombaire droite"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,336 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "EIFEL",
+  "items": [
+   {
+    "libelle": "EIFEL – incapacité fonctionnelle de la lombalgie",
+    "type_code": "score",
+    "tags": "lombaire,rachis,EIFEL,Roland-Morris,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 24,
+     "description": "EIFEL : version française du questionnaire de Roland-Morris, 24 phrases décrivant des difficultés quotidiennes dues à la lombalgie.\n\nCOMMENT REMPLIR\nLe patient lit chaque phrase en pensant à son état aujourd'hui et répond Oui si elle le décrit, Non sinon. Les phrases ci-dessous sont des paraphrases à usage clinique ; pour une étude, utiliser la version validée officielle.\n\nCALCUL (automatique)\n1 point par réponse Oui (0 à 24). 24 = incapacité totale.\n\nINTERPRÉTATION\nUne variation d'au moins 2 à 3 points est considérée comme cliniquement significative.\nSource : Coste J et al. Rev Rhum 1993 ; Roland M, Morris R. Spine 1983;8:141-4."
+    },
+    "questions": [
+     {
+      "libelle": "Je reste presque tout le temps à la maison à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je change souvent de position pour soulager mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je marche plus lentement que d'habitude à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "À cause de mon dos, je ne fais plus mes travaux habituels à la maison",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "À cause de mon dos, je m'aide de la rampe pour monter les escaliers",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "À cause de mon dos, je m'allonge plus souvent pour me reposer",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "À cause de mon dos, je dois m'appuyer pour sortir d'un fauteuil",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "À cause de mon dos, je demande aux autres de faire des choses à ma place",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je m'habille plus lentement que d'habitude à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je ne reste debout que de courtes périodes à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "À cause de mon dos, j'évite de me pencher ou de m'agenouiller",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "J'ai du mal à me lever d'une chaise à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "J'ai mal au dos presque tout le temps",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "J'ai du mal à me retourner dans mon lit à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Mon appétit est diminué à cause de mon mal de dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "J'ai du mal à mettre mes chaussettes à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je ne peux marcher que de courtes distances à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je dors moins bien à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "À cause de mon dos, quelqu'un m'aide à m'habiller",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je reste assis la plus grande partie de la journée à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "J'évite les gros travaux à la maison à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je suis plus irritable et de mauvaise humeur à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je monte les escaliers plus lentement à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Je reste au lit la plupart du temps à cause de mon dos",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

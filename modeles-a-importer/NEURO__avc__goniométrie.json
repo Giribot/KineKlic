@@ -1,0 +1,697 @@
+{
+ "groupe": {
+  "parent_titre": "AVC – goniométrie",
+  "titre": "Neurologie (AVC, neuro centrale, SEP, Parkinson, neuro périphérique) – AVC – goniométrie",
+  "items": [
+   {
+    "libelle": "Flexion du rachis cervical (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du rachis cervical (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation du rachis cervical (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Inclinaison du rachis cervical (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion de l'épaule (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension de l'épaule (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction de l'épaule (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction de l'épaule (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction horizontale de l'épaule (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction horizontale de l'épaule (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale R2 de l'épaule (90° ABD) (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale R2 de l'épaule (90° ABD) (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale R1 de l'épaule (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale R1 de l'épaule (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion du coude (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du coude (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pronation de l'avant-bras (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Supination de l'avant-bras (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion du poignet (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du poignet (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pronation du poignet (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Supination du poignet (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction du poignet (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction du poignet (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pouce – angle d'écartement (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pouce – rotation spinale (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pouce – opposition (neuro)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "DDP du 2 (neuro)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "DDP du 3 (neuro)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "DDP du 4 (neuro)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "DDP du 5 (neuro)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Flexion dorso-lombaire (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension dorso-lombaire (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion du rachis dorsal (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du rachis dorsal (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Inclinaison du rachis lombaire (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation du rachis dorso-lombaire (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion de hanche (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension de hanche (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction de hanche (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction de hanche (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale de hanche (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale de hanche (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion du genou (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du genou (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale du genou (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale du genou (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion de cheville (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension de cheville (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Inversion de cheville (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Éversion de cheville (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pronation du pied (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Supination de l'avant-pied (neuro)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   }
+  ]
+ }
+}

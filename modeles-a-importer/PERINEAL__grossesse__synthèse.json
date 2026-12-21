@@ -1,0 +1,22 @@
+{
+ "groupe": {
+  "parent_titre": "Grossesse – synthèse",
+  "titre": "Rééducation périnéale / uro-gynécologie – Grossesse – synthèse",
+  "items": [
+   {
+    "libelle": "Nombre de grossesse(s)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Nombre de parturitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

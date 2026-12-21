@@ -1,0 +1,687 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Ditrovie (version longue)",
+  "items": [
+   {
+    "libelle": "Ditrovie – version longue, 24 items – qualité de vie et incontinence urinaire",
+    "type_code": "score",
+    "tags": "périnéal,incontinence,qualité de vie,Ditrovie,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 24,
+     "score_max": 120,
+     "description": "Échelle Ditrovie, version longue de 24 items (d'après Marquis et al.) : retentissement de l'incontinence urinaire sur 5 domaines (activités, image de soi, retentissement émotionnel, sommeil, bien-être) au cours des 4 dernières semaines.\n\nCOMMENT REMPLIR\nUne réponse par ligne, de 1 à 5. « Sans objet » (0) est proposé pour les items 1 à 3 (extérieur, transports en commun, conduite). Les trois derniers items (se sentir bien dans sa peau, satisfaction de vie, qualité de vie globale) sont formulés dans le sens positif.\n\nCALCUL (automatique)\nSomme brute et sous-totaux par domaine (nominal 24 à 120). La source ne donne ni règle de calcul ni inversion des items positifs ni seuil : le total brut n'est qu'un repère de suivi ; privilégier les sous-totaux et les réponses item par item. La version courte (10 items) est disponible séparément.\n\nSource : ANAES, Prise en charge de l'incontinence urinaire de la femme en médecine générale, argumentaire, mai 2003, annexes (PDF fourni par Gigi). Formulations paraphrasées."
+    },
+    "questions": [
+     {
+      "libelle": "Activités – gêne à l'extérieur de chez soi",
+      "options": [
+       {
+        "libelle": "0 – Sans objet",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Activités – gêne dans les transports en commun",
+      "options": [
+       {
+        "libelle": "0 – Sans objet",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Activités – gêne en conduisant ou en se faisant conduire",
+      "options": [
+       {
+        "libelle": "0 – Sans objet",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Activités – gêne pour les courses ou achats",
+      "options": [
+       {
+        "libelle": "1 – Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Activités – gêne pour porter quelque chose de lourd",
+      "options": [
+       {
+        "libelle": "1 – Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Activités – gêne pour attendre, faire la queue",
+      "options": [
+       {
+        "libelle": "1 – Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Activités – gêne pour faire du sport",
+      "options": [
+       {
+        "libelle": "1 – Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Activités – interruptions fréquentes du travail ou des activités",
+      "options": [
+       {
+        "libelle": "1 – Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Image de soi – anxiété à l'idée d'avoir des relations sexuelles",
+      "options": [
+       {
+        "libelle": "1 – Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Image de soi – se sentir moins féminine",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Image de soi – se sentir moins séduisante",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Image de soi – sentiment de honte, de dégradation",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Image de soi – crainte de sentir mauvais",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Émotionnel – se sentir découragée",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Émotionnel – se sentir anxieuse",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Émotionnel – perdre patience",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Émotionnel – crainte des troubles urinaires",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Émotionnel – crainte de sortir de chez soi",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Sommeil – se relever plusieurs fois avant de s'endormir",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Sommeil – se relever plusieurs fois pendant le sommeil",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Sommeil – mal à se rendormir après réveil",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Bien-être – se sentir bien dans sa peau (item positif)",
+      "options": [
+       {
+        "libelle": "1 – Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "3 – De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "5 – En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Bien-être – satisfaction de la vie en général malgré les troubles (item positif, 1 pas du tout à 5 très satisfaite)",
+      "options": [
+       {
+        "libelle": "1 – Pas du tout satisfaite",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Très satisfaite",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Bien-être – qualité de vie actuelle (1 mauvaise à 5 excellente, item positif)",
+      "options": [
+       {
+        "libelle": "1 – Mauvaise",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Excellente",
+        "points": 5
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Activités (1-8)",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "libelle": "Image de soi (9-13)",
+      "questions": [
+       8,
+       9,
+       10,
+       11,
+       12
+      ]
+     },
+     {
+      "libelle": "Retentissement émotionnel (14-18)",
+      "questions": [
+       13,
+       14,
+       15,
+       16,
+       17
+      ]
+     },
+     {
+      "libelle": "Sommeil (19-21)",
+      "questions": [
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "libelle": "Bien-être (22-24)",
+      "questions": [
+       21,
+       22,
+       23
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

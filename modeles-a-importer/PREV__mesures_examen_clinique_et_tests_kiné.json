@@ -1,0 +1,197 @@
+{
+ "groupe": {
+  "parent_titre": "Mesures, examen clinique et tests kiné",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Mesures, examen clinique et tests kiné",
+  "items": [
+   {
+    "libelle": "Poids mesuré",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 250.0,
+     "pas": 0.1,
+     "unite": "kg"
+    }
+   },
+   {
+    "libelle": "Taille mesurée",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 50.0,
+     "valeur_max": 230.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "IMC (prévention)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.1,
+     "unite": "kg/m²"
+    }
+   },
+   {
+    "libelle": "Tour de taille",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 40.0,
+     "valeur_max": 200.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Pression artérielle systolique",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 60.0,
+     "valeur_max": 250.0,
+     "pas": 1.0,
+     "unite": "mmHg"
+    }
+   },
+   {
+    "libelle": "Pression artérielle diastolique",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 30.0,
+     "valeur_max": 150.0,
+     "pas": 1.0,
+     "unite": "mmHg"
+    }
+   },
+   {
+    "libelle": "Fréquence cardiaque de repos (prévention)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Acuité visuelle (échelle simple)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale aux deux yeux"
+     },
+     {
+      "libelle": "Anomalie œil droit"
+     },
+     {
+      "libelle": "Anomalie œil gauche"
+     },
+     {
+      "libelle": "Anomalie aux deux yeux"
+     }
+    ]
+   },
+   {
+    "libelle": "Audition – voix chuchotée entendue",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Test assis-debout 30 s (nombre)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Gainage abdominal (planche) – durée",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 300.0,
+     "pas": 1.0,
+     "unite": "s"
+    }
+   },
+   {
+    "libelle": "Équilibre unipodal yeux ouverts (s)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Force de préhension – dynamomètre (kg)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Souplesse – distance doigts-sol (prévention)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": -30.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Souplesse des ischio-jambiers – angle poplité (°)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Testing musculaire – quadriceps (prévention)",
+    "type_code": "testing",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur rachidienne (EVA)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

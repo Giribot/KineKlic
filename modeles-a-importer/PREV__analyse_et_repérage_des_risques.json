@@ -1,0 +1,186 @@
+{
+ "groupe": {
+  "parent_titre": "Analyse et repérage des risques",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Analyse et repérage des risques",
+  "items": [
+   {
+    "libelle": "Médecin traitant déclaré",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Suivi médical / dépistages à jour",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Maladie chronique connue à suivre",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hypertension artérielle"
+     },
+     {
+      "libelle": "Dyslipidémie"
+     },
+     {
+      "libelle": "Diabète"
+     },
+     {
+      "libelle": "Insuffisance rénale chronique"
+     },
+     {
+      "libelle": "Infections urinaires récidivantes"
+     },
+     {
+      "libelle": "Trouble du comportement alimentaire"
+     },
+     {
+      "libelle": "Aucune"
+     }
+    ]
+   },
+   {
+    "libelle": "Santé environnementale – exposition repérée",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produits chimiques"
+     },
+     {
+      "libelle": "Perturbateurs endocriniens"
+     },
+     {
+      "libelle": "Défaut d'aération / moisissures"
+     },
+     {
+      "libelle": "Bruit / nuisances sonores"
+     },
+     {
+      "libelle": "Radon"
+     },
+     {
+      "libelle": "Monoxyde de carbone"
+     },
+     {
+      "libelle": "Pollution de l'air"
+     },
+     {
+      "libelle": "Pesticides / espèces nuisibles"
+     },
+     {
+      "libelle": "Aucune exposition repérée"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs de risque repérés",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sédentarité"
+     },
+     {
+      "libelle": "Alimentation déséquilibrée"
+     },
+     {
+      "libelle": "Surpoids / obésité"
+     },
+     {
+      "libelle": "Dénutrition"
+     },
+     {
+      "libelle": "Risque cardiovasculaire"
+     },
+     {
+      "libelle": "Conduite addictive (tabac, alcool, cannabis, autres, jeux)"
+     },
+     {
+      "libelle": "Souffrance psychologique / troubles anxio-dépressifs"
+     },
+     {
+      "libelle": "Risque suicidaire"
+     },
+     {
+      "libelle": "Risque lié à la santé sexuelle (IST, grossesse non désirée)"
+     },
+     {
+      "libelle": "Violences / maltraitance"
+     },
+     {
+      "libelle": "Isolement social"
+     },
+     {
+      "libelle": "Trouble du sommeil"
+     },
+     {
+      "libelle": "Exposition environnementale"
+     },
+     {
+      "libelle": "Suivi médical / dépistages non à jour"
+     }
+    ]
+   },
+   {
+    "libelle": "Stade motivationnel",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Précontemplation"
+     },
+     {
+      "libelle": "Contemplation"
+     },
+     {
+      "libelle": "Préparation / détermination"
+     },
+     {
+      "libelle": "Action"
+     },
+     {
+      "libelle": "Maintien"
+     }
+    ]
+   },
+   {
+    "libelle": "Synthèse de l'entretien",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

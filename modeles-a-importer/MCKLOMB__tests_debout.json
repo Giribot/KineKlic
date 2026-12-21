@@ -1,0 +1,453 @@
+{
+ "groupe": {
+  "parent_titre": "Tests debout",
+  "titre": "McKenzie lombaire (bilan complet) – Tests debout",
+  "items": [
+   {
+    "libelle": "Symptômes avant test (debout)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion debout – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion debout – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion debout – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Flexion debout – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion debout – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Flexion debout – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Flexion debout – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Flexion debout – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Flexion debout – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Flexion debout – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension debout – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension debout – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension debout – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Extension debout – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension debout – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension debout – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension debout – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension debout – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Extension debout – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension debout – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   }
+  ]
+ }
+}

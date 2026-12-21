@@ -1,0 +1,164 @@
+{
+ "groupe": {
+  "parent_titre": "Situation personnelle (prévention)",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Situation personnelle (prévention)",
+  "items": [
+   {
+    "libelle": "Sexe",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Une femme"
+     },
+     {
+      "libelle": "Un homme"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Situation d'activité",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En études"
+     },
+     {
+      "libelle": "En emploi"
+     },
+     {
+      "libelle": "À la recherche d'un emploi"
+     },
+     {
+      "libelle": "En cumul étude-emploi"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Logement",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Seul(e)"
+     },
+     {
+      "libelle": "Chez vos parents"
+     },
+     {
+      "libelle": "En couple"
+     },
+     {
+      "libelle": "Avec d'autres personnes (amis, colocataires...)"
+     }
+    ]
+   },
+   {
+    "libelle": "Enfant(s)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Parent isolé",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Projet d'enfant (5 ans)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Je ne sais pas"
+     }
+    ]
+   },
+   {
+    "libelle": "Rôle d'aidant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Soutien de l'entourage",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Conditions de vie difficiles",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

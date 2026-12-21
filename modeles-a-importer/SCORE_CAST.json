@@ -1,0 +1,174 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "CAST",
+  "items": [
+   {
+    "libelle": "CAST – consommation de cannabis (/24)",
+    "type_code": "score",
+    "tags": "addiction,cannabis,CAST,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 24,
+     "description": "CAST (Cannabis Abuse Screening Test) : 6 questions sur les 12 derniers mois, pour repérer un usage problématique de cannabis.\n\nCOMMENT REMPLIR\nPour chaque question : jamais 0, rarement 1, de temps en temps 2, assez souvent 3, très souvent 4.\n\nCALCUL (automatique)\nTotal sur 24.\n\nINTERPRÉTATION\n< 3 : usage sans risque ; 3 à 6 : usage à risque faible ; ≥ 7 : usage à risque élevé, usage problématique probable (repères de l'OFDT/Santé publique France).\nSource : Legleye S et al., Drug Alcohol Depend 2007 ; OFDT."
+    },
+    "questions": [
+     {
+      "libelle": "Avez-vous fumé du cannabis avant midi ?",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement",
+        "points": 1
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 2
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 3
+       },
+       {
+        "libelle": "Très souvent",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Avez-vous fumé du cannabis seul(e) ?",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement",
+        "points": 1
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 2
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 3
+       },
+       {
+        "libelle": "Très souvent",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Avez-vous eu des problèmes de mémoire à cause de votre consommation de cannabis ?",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement",
+        "points": 1
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 2
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 3
+       },
+       {
+        "libelle": "Très souvent",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Des amis ou des membres de votre famille vous ont-ils dit que vous devriez réduire votre consommation ?",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement",
+        "points": 1
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 2
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 3
+       },
+       {
+        "libelle": "Très souvent",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Avez-vous essayé de réduire ou d'arrêter votre consommation sans y parvenir ?",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement",
+        "points": 1
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 2
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 3
+       },
+       {
+        "libelle": "Très souvent",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Avez-vous eu des problèmes à cause de votre consommation (dispute, bagarre, accident, mauvais résultat à l'école, etc.) ?",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement",
+        "points": 1
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 2
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 3
+       },
+       {
+        "libelle": "Très souvent",
+        "points": 4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

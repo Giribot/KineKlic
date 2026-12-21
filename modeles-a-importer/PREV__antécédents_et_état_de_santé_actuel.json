@@ -1,0 +1,184 @@
+{
+ "groupe": {
+  "parent_titre": "Antécédents et état de santé actuel",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Antécédents et état de santé actuel",
+  "items": [
+   {
+    "libelle": "Antécédents médicaux personnels",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Diabète"
+     },
+     {
+      "libelle": "Maladie congénitale"
+     },
+     {
+      "libelle": "Allergie(s)"
+     },
+     {
+      "libelle": "Cancers"
+     },
+     {
+      "libelle": "Maladies respiratoires (asthme...)"
+     },
+     {
+      "libelle": "Dépression, troubles anxieux ou troubles du comportement alimentaire"
+     },
+     {
+      "libelle": "Autre(s) maladie(s)"
+     },
+     {
+      "libelle": "Aucune"
+     }
+    ]
+   },
+   {
+    "libelle": "Hospitalisation",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Dernière prise de sang / analyse d'urine",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Moins de 6 mois"
+     },
+     {
+      "libelle": "Plus de 6 mois"
+     },
+     {
+      "libelle": "Jamais réalisée"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédents familiaux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Je ne sais pas"
+     }
+    ]
+   },
+   {
+    "libelle": "Traitement en cours",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Taille déclarée (cm)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Poids déclaré (kg)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Variation de poids (6 mois)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, un amaigrissement"
+     },
+     {
+      "libelle": "Oui, une prise de poids"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Place de la nourriture",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Baisse de la vision",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Visite chez le dentiste (12 mois)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

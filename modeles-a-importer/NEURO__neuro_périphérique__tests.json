@@ -1,0 +1,372 @@
+{
+ "groupe": {
+  "parent_titre": "Neuro périphérique – tests",
+  "titre": "Neurologie (AVC, neuro centrale, SEP, Parkinson, neuro périphérique) – Neuro périphérique – tests",
+  "items": [
+   {
+    "libelle": "Test de traction",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Spurling",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif à gauche"
+     },
+     {
+      "libelle": "Positif à droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Manœuvre de Valsalva",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Reproduit le symptôme douloureux"
+     },
+     {
+      "libelle": "Augmente le symptôme douloureux"
+     }
+    ]
+   },
+   {
+    "libelle": "Manœuvre de Ross",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négative"
+     },
+     {
+      "libelle": "Positive à gauche"
+     },
+     {
+      "libelle": "Positive à droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Léri (talon-fesse)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Slump test",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif gauche"
+     },
+     {
+      "libelle": "Négatif gauche"
+     },
+     {
+      "libelle": "Positif droite"
+     },
+     {
+      "libelle": "Négatif droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du nerf obturateur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif (reproduit les symptômes)"
+     },
+     {
+      "libelle": "Négatif (non contribution aux symptômes)"
+     },
+     {
+      "libelle": "Non testé"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du nerf fibulaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif (reproduit les symptômes)"
+     },
+     {
+      "libelle": "Négatif (non contribution aux symptômes)"
+     },
+     {
+      "libelle": "Non testé"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du nerf sural",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif (reproduit les symptômes)"
+     },
+     {
+      "libelle": "Négatif (non contribution aux symptômes)"
+     },
+     {
+      "libelle": "Non testé"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du nerf saphène",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif (reproduit les symptômes)"
+     },
+     {
+      "libelle": "Négatif (non contribution aux symptômes)"
+     },
+     {
+      "libelle": "Non testé"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du nerf cutané fémoral latéral",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif (reproduit les symptômes)"
+     },
+     {
+      "libelle": "Négatif (non contribution aux symptômes)"
+     },
+     {
+      "libelle": "Non testé"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du nerf plantaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif (reproduit les symptômes)"
+     },
+     {
+      "libelle": "Négatif (non contribution aux symptômes)"
+     },
+     {
+      "libelle": "Non testé"
+     }
+    ]
+   },
+   {
+    "libelle": "Long sitting",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Localisation de l'œdème (neuro périph.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Sensation d'instabilité",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Capacité de préhension (neuro périph.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Capacité à se pencher (neuro périph.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Capacité à s'asseoir (neuro périph.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Écrire (neuro périph.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Parler (neuro périph.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Marcher sur les talons – possible",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Marcher sur les talons – douloureux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Marcher sur la pointe des pieds – possible",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Marcher sur la pointe des pieds – douloureux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

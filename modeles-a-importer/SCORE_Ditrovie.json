@@ -1,0 +1,274 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Ditrovie",
+  "items": [
+   {
+    "libelle": "Ditrovie – qualité de vie et troubles urinaires (10-50)",
+    "type_code": "score",
+    "tags": "urologie,périnéal,incontinence,qualité de vie,Ditrovie,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 10,
+     "score_max": 50,
+     "description": "Échelle Ditrovie : retentissement des troubles urinaires sur la qualité de vie, 10 questions cotées de 1 à 5, sur les 4 dernières semaines.\n\nCOMMENT REMPLIR\nQuestions 1 à 4 : degré de gêne (pas du tout à énormément). Questions 5 à 9 : fréquence (jamais à en permanence). Question 10 : qualité de vie (1 excellente à 5 mauvaise). Formulations paraphrasées.\n\nCALCUL (automatique)\nTotal de 10 à 50. Le score global de l'échelle est la somme divisée par 10 (de 1 à 5) : à lire en divisant le total par 10.\n\nINTERPRÉTATION\n1 : patient peu gêné dans ses activités, son psychisme, son sommeil, avec une excellente qualité de vie ; 5 : patient extrêmement gêné, avec une mauvaise qualité de vie. Plus le score est élevé, plus le retentissement est important.\nSource : échelle Ditrovie (fiche fournie par Gigi)."
+    },
+    "questions": [
+     {
+      "libelle": "1. Gêne lorsque vous étiez à l'extérieur de chez vous",
+      "options": [
+       {
+        "libelle": "Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "2. Gêne pour faire les courses ou les achats",
+      "options": [
+       {
+        "libelle": "Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "3. Gêne pour porter quelque chose de lourd",
+      "options": [
+       {
+        "libelle": "Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "4. Interruptions fréquentes du travail ou des activités quotidiennes",
+      "options": [
+       {
+        "libelle": "Pas du tout",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "Moyennement",
+        "points": 3
+       },
+       {
+        "libelle": "Beaucoup",
+        "points": 4
+       },
+       {
+        "libelle": "Énormément",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "5. Sentiment de honte, de dégradation",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "6. Crainte de sentir mauvais",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "7. Perte de patience",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "8. Crainte de sortir de chez soi",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "9. Obligation de se relever plusieurs fois pendant le sommeil",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 1
+       },
+       {
+        "libelle": "Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 3
+       },
+       {
+        "libelle": "Souvent",
+        "points": 4
+       },
+       {
+        "libelle": "En permanence",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "10. Qualité de vie actuelle compte tenu des troubles urinaires",
+      "options": [
+       {
+        "libelle": "1 – Excellente",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Mauvaise",
+        "points": 5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

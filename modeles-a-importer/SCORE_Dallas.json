@@ -1,0 +1,527 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Dallas Pain",
+  "items": [
+   {
+    "libelle": "Dallas – retentissement de la douleur rachidienne (DRAD)",
+    "type_code": "score",
+    "tags": "rachis,lombaire,Dallas,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "pourcentage",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "Questionnaire de Dallas (DRAD) : retentissement de la douleur chronique du rachis sur 4 domaines : activités quotidiennes (7 items), travail et loisirs (3), anxiété-dépression (3), intérêt social (3).\n\nCOMMENT REMPLIR\nChaque item est coté de 0 à 5 (version à 6 niveaux). Dans le questionnaire d'origine, chaque item est une échelle de 0 à 100 %.\n\nCALCUL (automatique)\nPour chaque domaine : pourcentage = somme / (5 × nombre d'items) × 100. Le score total est la moyenne des 4 pourcentages ; les 4 domaines se lisent aussi séparément.\n\nINTERPRÉTATION\n0 % = aucun retentissement, 100 % = retentissement maximal. Suivre l'évolution de chaque domaine.\nSource : Lawlis GF et al. Spine 1989;14:511-6 ; version française : Marty M et al. Spine 1998;23:1949-56.",
+     "formule": "moyenne : Activités quotidiennes, Travail et loisirs, Anxiété et dépression, Intérêt social"
+    },
+    "questions": [
+     {
+      "libelle": "Besoin de traitements contre la douleur",
+      "options": [
+       {
+        "libelle": "Aucun besoin",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Besoin permanent",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Gêne dans les gestes quotidiens (lever, toilette, habillage)",
+      "options": [
+       {
+        "libelle": "Aucune gêne",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Gêne totale",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Limitation pour soulever",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Ne peut rien soulever",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Limitation de la distance de marche",
+      "options": [
+       {
+        "libelle": "Comme avant",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Ne marche plus",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Gêne en position assise",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Ne peut rester assis",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Gêne en station debout prolongée",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Ne peut rester debout",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Gêne pour le sommeil",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Ne dort plus",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Perturbation de la vie sociale",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Plus aucune vie sociale",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Gêne pour les déplacements en voiture",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Perturbation du travail",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Ne peut plus travailler",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Capacité à faire face aux exigences",
+      "options": [
+       {
+        "libelle": "Fait entièrement face",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Ne fait pas face",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Contrôle de ses réactions émotionnelles",
+      "options": [
+       {
+        "libelle": "Contrôle complet",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Aucun contrôle",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Sentiment de déprime depuis la douleur",
+      "options": [
+       {
+        "libelle": "Pas déprimé",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Complètement déprimé",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Changement des relations avec les autres",
+      "options": [
+       {
+        "libelle": "Aucun",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Changement radical",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Besoin de soutien des autres",
+      "options": [
+       {
+        "libelle": "Aucun",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Soutien permanent",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Irritation des proches à cause de la douleur",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "Permanente",
+        "points": 5
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Activités quotidiennes",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     },
+     {
+      "libelle": "Travail et loisirs",
+      "questions": [
+       7,
+       8,
+       9
+      ]
+     },
+     {
+      "libelle": "Anxiété et dépression",
+      "questions": [
+       10,
+       11,
+       12
+      ]
+     },
+     {
+      "libelle": "Intérêt social",
+      "questions": [
+       13,
+       14,
+       15
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

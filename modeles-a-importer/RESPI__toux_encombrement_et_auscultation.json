@@ -1,0 +1,170 @@
+{
+ "groupe": {
+  "parent_titre": "Toux, encombrement et auscultation",
+  "titre": "Respiratoire (bronchiolite, mucoviscidose, pneumologie, pédiatrie) – Toux, encombrement et auscultation",
+  "items": [
+   {
+    "libelle": "Intensité de la toux",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Horaire de la toux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Diurne"
+     },
+     {
+      "libelle": "Début de nuit"
+     },
+     {
+      "libelle": "Fin de nuit"
+     }
+    ]
+   },
+   {
+    "libelle": "Toux évocatrice de RGO",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Post-prandiale"
+     },
+     {
+      "libelle": "Décubitus"
+     }
+    ]
+   },
+   {
+    "libelle": "Atteinte laryngée",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rauque"
+     },
+     {
+      "libelle": "Voix cassée"
+     }
+    ]
+   },
+   {
+    "libelle": "Type de toux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Toux grasse"
+     },
+     {
+      "libelle": "Provoquée"
+     },
+     {
+      "libelle": "Spontanée"
+     }
+    ]
+   },
+   {
+    "libelle": "Sécrétions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Claires"
+     },
+     {
+      "libelle": "Opaques"
+     },
+     {
+      "libelle": "Purulentes"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (toux)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Encombrement – voies aériennes supérieures",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Encombrement – voies aériennes inférieures",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (encombrement)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Ventilation (auscultation)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Ronchis"
+     },
+     {
+      "libelle": "Sibilants"
+     },
+     {
+      "libelle": "Crépitants"
+     }
+    ]
+   },
+   {
+    "libelle": "Asymétrie du murmure vésiculaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (auscultation)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

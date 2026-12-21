@@ -1,0 +1,73 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Borg CR10",
+  "items": [
+   {
+    "libelle": "Échelle de Borg CR10 – effort ou dyspnée perçus (0-10)",
+    "type_code": "score",
+    "tags": "respiratoire,dyspnée,effort,Borg,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 10,
+     "description": "Échelle de Borg CR10 (catégorie-ratio) : le patient note l'intensité de l'effort ou de l'essoufflement ressentis, de 0 à 10.\n\nCOMMENT REMPLIR\nMontrer l'échelle au patient, lui demander de choisir le chiffre qui correspond à sa sensation à l'instant (pendant ou juste après l'effort).\n\nCALCUL\nLe score est le chiffre choisi (0 à 10).\n\nINTERPRÉTATION\n0 : rien du tout ; 1 : très faible ; 2-3 : faible à modéré ; 4-5 : assez fort à fort ; 7 : très fort ; 10 : extrêmement fort (maximal). Comparer avant/après un effort ou d'une séance à l'autre.\nSource : Borg G. Med Sci Sports Exerc 1982;14:377-81 ; Borg G. Borg's perceived exertion and pain scales, 1998."
+    },
+    "questions": [
+     {
+      "libelle": "Intensité perçue",
+      "options": [
+       {
+        "libelle": "0 – Rien du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Très faible",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Faible",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Modéré",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Assez fort",
+        "points": 4
+       },
+       {
+        "libelle": "5 – Fort",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7 – Très fort",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – Extrêmement fort (maximal)",
+        "points": 10
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

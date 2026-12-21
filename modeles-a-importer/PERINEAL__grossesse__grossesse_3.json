@@ -1,0 +1,186 @@
+{
+ "groupe": {
+  "parent_titre": "Grossesse – grossesse 3",
+  "titre": "Rééducation périnéale / uro-gynécologie – Grossesse – grossesse 3",
+  "items": [
+   {
+    "libelle": "Date de grossesse – Grossesse 3 (jj/mm/aaaa)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Intervenant – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gynécologue"
+     },
+     {
+      "libelle": "Sage-femme"
+     }
+    ]
+   },
+   {
+    "libelle": "Sexe du bébé – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Garçon"
+     },
+     {
+      "libelle": "Fille"
+     }
+    ]
+   },
+   {
+    "libelle": "Naissance gémellaire – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Faux jumeaux"
+     },
+     {
+      "libelle": "Jumeaux"
+     }
+    ]
+   },
+   {
+    "libelle": "Prise pondérale / perte – Grossesse 3 (kg)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Déroulement de la grossesse – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normal"
+     },
+     {
+      "libelle": "Complications"
+     }
+    ]
+   },
+   {
+    "libelle": "Incontinence pendant la grossesse – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Voie d'accouchement – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Naturelle"
+     },
+     {
+      "libelle": "Césarienne"
+     }
+    ]
+   },
+   {
+    "libelle": "Temps d'accouchement – Grossesse 3 (min)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Extraction instrumentale – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Forceps"
+     },
+     {
+      "libelle": "Ventouse"
+     }
+    ]
+   },
+   {
+    "libelle": "Épisiotomie – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Déchirure – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Poids du bébé – Grossesse 3 (kg)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Allaitement – Grossesse 3",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

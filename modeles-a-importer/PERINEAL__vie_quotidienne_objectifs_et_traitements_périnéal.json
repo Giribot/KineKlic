@@ -1,0 +1,182 @@
+{
+ "groupe": {
+  "parent_titre": "Vie quotidienne, objectifs et traitements (périnéal)",
+  "titre": "Rééducation périnéale / uro-gynécologie – Vie quotidienne, objectifs et traitements (périnéal)",
+  "items": [
+   {
+    "libelle": "Vie sociale (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Possible"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Habitudes de vie (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Travail"
+     },
+     {
+      "libelle": "Activités sociales modérées"
+     },
+     {
+      "libelle": "Activités sociales intenses"
+     },
+     {
+      "libelle": "Sport modéré"
+     },
+     {
+      "libelle": "Sport intense"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs structurels (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Récupérer la force musculaire"
+     },
+     {
+      "libelle": "Renforcement musculaire"
+     },
+     {
+      "libelle": "Augmenter le tonus musculaire"
+     },
+     {
+      "libelle": "Augmentation des contractions du périnée"
+     },
+     {
+      "libelle": "Augmentation des contractions des releveurs"
+     },
+     {
+      "libelle": "Augmentation des contractions du bulbo-spongieux"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs fonctionnels (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Récupération fonctionnelle efficiente"
+     },
+     {
+      "libelle": "Récupération fonctionnelle optimale"
+     },
+     {
+      "libelle": "Lutter contre l'incontinence"
+     },
+     {
+      "libelle": "Augmenter la qualité de vie"
+     },
+     {
+      "libelle": "Augmenter la maîtrise mictionnelle"
+     },
+     {
+      "libelle": "Améliorer la vie sociale"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs (périnéal)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Traitements spécifiques (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Massage vaginal"
+     },
+     {
+      "libelle": "Rééducation périnéale manuelle"
+     },
+     {
+      "libelle": "Étirements sous-pelviens"
+     },
+     {
+      "libelle": "Techniques dépressives"
+     },
+     {
+      "libelle": "Ballonnets"
+     },
+     {
+      "libelle": "Cônes vaginaux"
+     },
+     {
+      "libelle": "Feedback verbal"
+     },
+     {
+      "libelle": "Apprentissage du verrouillage"
+     },
+     {
+      "libelle": "Travail manuel intravaginal des muscles du plancher pelvien"
+     }
+    ]
+   },
+   {
+    "libelle": "Électro-physiothérapie spécifique (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Biofeedback (sonde endovaginale)"
+     },
+     {
+      "libelle": "Électrostimulation (sonde endovaginale)"
+     },
+     {
+      "libelle": "Électrostimulation interférentielle"
+     },
+     {
+      "libelle": "Électrostimulation externe proprioceptive"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres traitements (périnéal)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "À noter (observations périnéal)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "groupe": {
+  "parent_titre": "Neuro périphérique – morphostatique",
+  "titre": "Neurologie (AVC, neuro centrale, SEP, Parkinson, neuro périphérique) – Neuro périphérique – morphostatique",
+  "items": [
+   {
+    "libelle": "Morphostatique de la tête (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Inclinaison gauche"
+     },
+     {
+      "libelle": "Inclinaison droite"
+     },
+     {
+      "libelle": "Translation gauche"
+     },
+     {
+      "libelle": "Translation droite"
+     },
+     {
+      "libelle": "Tournée à gauche"
+     },
+     {
+      "libelle": "Tournée à droite"
+     },
+     {
+      "libelle": "Avancée"
+     },
+     {
+      "libelle": "Reculée"
+     },
+     {
+      "libelle": "En flexion"
+     },
+     {
+      "libelle": "En extension"
+     }
+    ]
+   },
+   {
+    "libelle": "Morphostatique du rachis (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyperlordose"
+     },
+     {
+      "libelle": "Lordose"
+     },
+     {
+      "libelle": "Rectitude"
+     },
+     {
+      "libelle": "Inversion de courbure"
+     },
+     {
+      "libelle": "Inclinaison gauche"
+     },
+     {
+      "libelle": "Inclinaison droite"
+     },
+     {
+      "libelle": "Rotation à gauche"
+     },
+     {
+      "libelle": "Rotation à droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Morphostatique de l'épaule (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antépulsée"
+     },
+     {
+      "libelle": "Rétropulsée"
+     },
+     {
+      "libelle": "En abduction"
+     },
+     {
+      "libelle": "En adduction"
+     },
+     {
+      "libelle": "Élevée"
+     },
+     {
+      "libelle": "Abaissée"
+     },
+     {
+      "libelle": "Sonnette médiale"
+     },
+     {
+      "libelle": "Sonnette latérale"
+     }
+    ]
+   },
+   {
+    "libelle": "Morphostatique du bras (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En abduction"
+     },
+     {
+      "libelle": "En adduction"
+     },
+     {
+      "libelle": "Rotation interne"
+     },
+     {
+      "libelle": "Rotation externe"
+     }
+    ]
+   },
+   {
+    "libelle": "Morphostatique du coude (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Fléchi"
+     },
+     {
+      "libelle": "En pronation"
+     },
+     {
+      "libelle": "En supination"
+     },
+     {
+      "libelle": "Rectitude"
+     }
+    ]
+   },
+   {
+    "libelle": "Morphostatique du poignet (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En flexion"
+     },
+     {
+      "libelle": "En extension"
+     },
+     {
+      "libelle": "Inclinaison ulnaire"
+     },
+     {
+      "libelle": "Inclinaison radiale"
+     }
+    ]
+   },
+   {
+    "libelle": "Morphostatique des doigts (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En flexion"
+     },
+     {
+      "libelle": "En extension"
+     }
+    ]
+   },
+   {
+    "libelle": "Stabilité bipodale (neuro périph.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Stabilité monopodale (neuro périph.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Montée d'escaliers (neuro périph.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Descente d'escaliers (neuro périph.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Mobilité de la tête et du cou (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Partielle"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité de la tête et du cou douloureuse (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation du tronc (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Diminuée à droite"
+     },
+     {
+      "libelle": "Diminuée à gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation du tronc douloureuse (neuro périph.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation de l'avant-pied (neuro périph.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

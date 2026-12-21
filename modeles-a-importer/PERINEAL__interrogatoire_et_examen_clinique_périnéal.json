@@ -1,0 +1,162 @@
+{
+ "groupe": {
+  "parent_titre": "Interrogatoire et examen clinique (périnéal)",
+  "titre": "Rééducation périnéale / uro-gynécologie – Interrogatoire et examen clinique (périnéal)",
+  "items": [
+   {
+    "libelle": "Incidences génito-sexuelles",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dyspareunies"
+     },
+     {
+      "libelle": "Bruits vaginaux lors de la pratique d'un sport"
+     },
+     {
+      "libelle": "Bruits vaginaux lors de rapports sexuels"
+     },
+     {
+      "libelle": "Anorgasmies"
+     },
+     {
+      "libelle": "Anomalies de sensations vaginales"
+     },
+     {
+      "libelle": "Anomalies de sensations du partenaire"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Trophicité périnéale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Cicatrice(s)"
+     },
+     {
+      "libelle": "Rougeurs"
+     },
+     {
+      "libelle": "Œdème"
+     }
+    ]
+   },
+   {
+    "libelle": "Sensibilité périnéale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tact et piqûre"
+     },
+     {
+      "libelle": "Chaleur"
+     },
+     {
+      "libelle": "Pallesthésique (ischion)"
+     },
+     {
+      "libelle": "Pallesthésique (sacrum)"
+     }
+    ]
+   },
+   {
+    "libelle": "Contractions parasites",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Pertes vaginales",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Inversion des commandes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (examen périnéal)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleurs spécifiques (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Abdominales"
+     },
+     {
+      "libelle": "Rachidienne"
+     },
+     {
+      "libelle": "D'épisiotomie"
+     },
+     {
+      "libelle": "De paroi vaginale"
+     },
+     {
+      "libelle": "Pesanteur pelvienne"
+     },
+     {
+      "libelle": "À la miction"
+     },
+     {
+      "libelle": "De rétention urinaire"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   }
+  ]
+ }
+}

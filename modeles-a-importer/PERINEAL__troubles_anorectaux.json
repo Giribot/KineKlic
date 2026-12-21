@@ -1,0 +1,81 @@
+{
+ "groupe": {
+  "parent_titre": "Troubles ano-rectaux",
+  "titre": "Rééducation périnéale / uro-gynécologie – Troubles ano-rectaux",
+  "items": [
+   {
+    "libelle": "Fréquence des selles (par jour)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Échelle de Bristol (selles)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Type 1"
+     },
+     {
+      "libelle": "Type 2"
+     },
+     {
+      "libelle": "Type 3"
+     },
+     {
+      "libelle": "Type 4"
+     },
+     {
+      "libelle": "Type 5"
+     },
+     {
+      "libelle": "Type 6"
+     },
+     {
+      "libelle": "Type 7"
+     }
+    ]
+   },
+   {
+    "libelle": "Constipation et troubles ano-rectaux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Effort"
+     },
+     {
+      "libelle": "Manœuvre"
+     },
+     {
+      "libelle": "Sensation d'obstacle"
+     },
+     {
+      "libelle": "Sensation d'évacuation incomplète"
+     },
+     {
+      "libelle": "Faux besoins"
+     },
+     {
+      "libelle": "Suintements"
+     },
+     {
+      "libelle": "Alternance diarrhée / constipation"
+     },
+     {
+      "libelle": "Fausse constipation"
+     },
+     {
+      "libelle": "Ballonnements"
+     }
+    ]
+   }
+  ]
+ }
+}

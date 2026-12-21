@@ -1,0 +1,125 @@
+{
+ "groupe": {
+  "parent_titre": "Activité physique, sédentarité et alimentation",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Activité physique, sédentarité et alimentation",
+  "items": [
+   {
+    "libelle": "Activité physique dynamique (30 min)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Jamais"
+     },
+     {
+      "libelle": "1 à 2 fois par semaine"
+     },
+     {
+      "libelle": "3 à 4 fois par semaine"
+     },
+     {
+      "libelle": "5 à 7 fois par semaine"
+     }
+    ]
+   },
+   {
+    "libelle": "Fruits et légumes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au moins 5 portions par jour"
+     },
+     {
+      "libelle": "Entre 1 et 4 portions par jour"
+     },
+     {
+      "libelle": "De temps en temps"
+     },
+     {
+      "libelle": "Rarement"
+     },
+     {
+      "libelle": "Jamais"
+     }
+    ]
+   },
+   {
+    "libelle": "Aliments gras / sucrés / salés",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Plusieurs fois par jour"
+     },
+     {
+      "libelle": "Plusieurs fois par semaine"
+     },
+     {
+      "libelle": "Une fois par semaine"
+     },
+     {
+      "libelle": "Une fois par mois"
+     },
+     {
+      "libelle": "Jamais"
+     }
+    ]
+   },
+   {
+    "libelle": "Temps assis / allongé par jour",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Moins de 2 heures"
+     },
+     {
+      "libelle": "Entre 2 et 4 heures"
+     },
+     {
+      "libelle": "Entre 4 et 7 heures"
+     },
+     {
+      "libelle": "Plus de 7 heures"
+     },
+     {
+      "libelle": "Je ne sais pas"
+     }
+    ]
+   },
+   {
+    "libelle": "Temps d'écran (hors études / travail)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Moins d'une heure"
+     },
+     {
+      "libelle": "Entre 1 heure et 2 heures"
+     },
+     {
+      "libelle": "Entre 2 et 4 heures"
+     },
+     {
+      "libelle": "Plus de 4 heures"
+     },
+     {
+      "libelle": "Je ne sais pas"
+     }
+    ]
+   }
+  ]
+ }
+}

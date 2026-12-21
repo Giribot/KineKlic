@@ -1,0 +1,89 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Borg RPE 6-20",
+  "items": [
+   {
+    "libelle": "Échelle de Borg RPE – effort perçu (6-20)",
+    "type_code": "score",
+    "tags": "effort,cardio,Borg,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 6,
+     "score_max": 20,
+     "description": "Échelle de Borg RPE (6 à 20) : effort perçu pendant l'exercice ; les chiffres sont à peu près le dixième de la fréquence cardiaque d'un adulte jeune.\n\nCOMMENT REMPLIR\nLe patient choisit un chiffre de 6 (aucun effort) à 20 (effort maximal).\n\nCALCUL\nLe score est le chiffre choisi.\n\nINTERPRÉTATION\n9 : très léger ; 11 : assez léger ; 13 : un peu difficile ; 15 : difficile ; 17 : très difficile ; 19 : extrêmement difficile ; 20 : maximal. Zone d'entraînement d'endurance souvent visée : 12-14.\nSource : Borg G. Scand J Rehabil Med 1970;2:92-8."
+    },
+    "questions": [
+     {
+      "libelle": "Effort perçu",
+      "options": [
+       {
+        "libelle": "6 – Aucun effort",
+        "points": 6
+       },
+       {
+        "libelle": "7 – Extrêmement léger",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9 – Très léger",
+        "points": 9
+       },
+       {
+        "libelle": "10",
+        "points": 10
+       },
+       {
+        "libelle": "11 – Léger",
+        "points": 11
+       },
+       {
+        "libelle": "12",
+        "points": 12
+       },
+       {
+        "libelle": "13 – Un peu difficile",
+        "points": 13
+       },
+       {
+        "libelle": "14",
+        "points": 14
+       },
+       {
+        "libelle": "15 – Difficile",
+        "points": 15
+       },
+       {
+        "libelle": "16",
+        "points": 16
+       },
+       {
+        "libelle": "17 – Très difficile",
+        "points": 17
+       },
+       {
+        "libelle": "18",
+        "points": 18
+       },
+       {
+        "libelle": "19 – Extrêmement difficile",
+        "points": 19
+       },
+       {
+        "libelle": "20 – Maximal",
+        "points": 20
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

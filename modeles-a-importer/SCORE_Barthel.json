@@ -1,0 +1,194 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Indice de Barthel",
+  "items": [
+   {
+    "libelle": "Indice de Barthel – autonomie dans les activités de base (0-100)",
+    "type_code": "score",
+    "tags": "gériatrie,neuro,autonomie,Barthel,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "Indice de Barthel (Mahoney et Barthel, 1965) : autonomie dans 10 activités de la vie quotidienne, cotation par paliers de 5 points, total 0 à 100.\n\nCOMMENT REMPLIR\nChoisir pour chaque activité la description correspondant à ce que la personne fait réellement (et non ce qu'elle pourrait faire). Formulations paraphrasées à usage clinique.\n\nCALCUL (automatique)\nSomme des 10 items (0 à 100).\n\nINTERPRÉTATION (repères usuels)\n0-20 : dépendance totale ; 21-60 : sévère ; 61-90 : modérée ; 91-99 : légère ; 100 : autonomie.\nSource : Mahoney FI, Barthel DW. Md State Med J 1965;14:61-5 ; seuils d'après Shah et al. 1989."
+    },
+    "questions": [
+     {
+      "libelle": "Alimentation",
+      "options": [
+       {
+        "libelle": "Incapable",
+        "points": 0
+       },
+       {
+        "libelle": "A besoin d'aide (couper, beurrer) ou régime modifié",
+        "points": 5
+       },
+       {
+        "libelle": "Indépendant",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Bain / douche",
+      "options": [
+       {
+        "libelle": "Dépendant",
+        "points": 0
+       },
+       {
+        "libelle": "Indépendant",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Toilette (visage, cheveux, rasage, dents)",
+      "options": [
+       {
+        "libelle": "A besoin d'aide",
+        "points": 0
+       },
+       {
+        "libelle": "Indépendant",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Habillage",
+      "options": [
+       {
+        "libelle": "Dépendant",
+        "points": 0
+       },
+       {
+        "libelle": "A besoin d'aide mais fait la moitié environ seul",
+        "points": 5
+       },
+       {
+        "libelle": "Indépendant (boutons, lacets, fermetures)",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Continence anale",
+      "options": [
+       {
+        "libelle": "Incontinent (ou a besoin de lavements)",
+        "points": 0
+       },
+       {
+        "libelle": "Accident occasionnel",
+        "points": 5
+       },
+       {
+        "libelle": "Continent",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Continence urinaire",
+      "options": [
+       {
+        "libelle": "Incontinent ou sondé et incapable de gérer seul",
+        "points": 0
+       },
+       {
+        "libelle": "Accident occasionnel (maximum 1 par 24 h)",
+        "points": 5
+       },
+       {
+        "libelle": "Continent",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Utilisation des toilettes",
+      "options": [
+       {
+        "libelle": "Dépendant",
+        "points": 0
+       },
+       {
+        "libelle": "A besoin d'aide (équilibre, vêtements, papier)",
+        "points": 5
+       },
+       {
+        "libelle": "Indépendant",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Transferts lit-fauteuil",
+      "options": [
+       {
+        "libelle": "Incapable, pas d'équilibre assis",
+        "points": 0
+       },
+       {
+        "libelle": "Aide importante (une ou deux personnes), peut rester assis",
+        "points": 5
+       },
+       {
+        "libelle": "Aide mineure (verbale ou physique)",
+        "points": 10
+       },
+       {
+        "libelle": "Indépendant",
+        "points": 15
+       }
+      ]
+     },
+     {
+      "libelle": "Mobilité (surface plane)",
+      "options": [
+       {
+        "libelle": "Immobile ou moins de 50 m",
+        "points": 0
+       },
+       {
+        "libelle": "Indépendant en fauteuil roulant, y compris les angles, plus de 50 m",
+        "points": 5
+       },
+       {
+        "libelle": "Marche avec l'aide d'une personne (verbale ou physique), plus de 50 m",
+        "points": 10
+       },
+       {
+        "libelle": "Indépendant, plus de 50 m, avec n'importe quelle aide technique sauf déambulateur",
+        "points": 15
+       }
+      ]
+     },
+     {
+      "libelle": "Escaliers",
+      "options": [
+       {
+        "libelle": "Incapable",
+        "points": 0
+       },
+       {
+        "libelle": "A besoin d'aide (verbale, physique, port de l'aide technique)",
+        "points": 5
+       },
+       {
+        "libelle": "Indépendant",
+        "points": 10
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

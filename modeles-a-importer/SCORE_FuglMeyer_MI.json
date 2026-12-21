@@ -1,0 +1,334 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Fugl-Meyer membre inférieur – moteur",
+  "items": [
+   {
+    "libelle": "Fugl-Meyer membre inférieur (FMA-LE) – fonction motrice (/34)",
+    "type_code": "score",
+    "tags": "neuro,AVC,membre inférieur,Fugl-Meyer,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 34,
+     "description": "Fugl-Meyer, membre inférieur : volet moteur sur 34 points : E. fonction motrice (28) = réflexes (4), mouvements dans les synergies (14), synergies mélangées en position assise (4), peu ou pas de synergie en position debout (4), réflexes normaux (2, seulement si E-IV = 4) ; F. coordination et vitesse, talon-genou opposé les yeux fermés (6).\n\nCOMMENT REMPLIR\nChaque item : 0 impossible, 1 partiel, 2 complet, ou l'échelle propre à l'item. Le réflexe normal (E-V) ne se cote que si les deux items debout (E-IV) valent 2 ; sinon laisser 0. Volet moteur vérifié sur le manuel FMA-LE de l'Université de Göteborg (mai 2026).\n\nCALCUL (automatique)\nSomme de 17 items (0 à 34), avec sous-totaux.\n\nINTERPRÉTATION\nPlus le score est élevé, meilleure est la fonction motrice. Pas de seuils dans le protocole : non appliqués.\n\nSources : Fugl-Meyer AR et al., Scand J Rehabil Med 1975;7:13-31 ; protocoles FMA-UE et FMA-LE, University of Gothenburg (gu.se/en/neuroscience-physiology/fugl-meyer-assessment), libres d'usage clinique ou de recherche non commercial avec citation de l'article original et de la page ; lien fourni par Gigi. Formulations raccourcies et paraphrasées ; se référer au protocole et au manuel officiels pour les consignes détaillées."
+    },
+    "questions": [
+     {
+      "libelle": "E-I. Réflexe fléchisseur (genou)",
+      "options": [
+       {
+        "libelle": "0 – Réflexe non obtenu",
+        "points": 0
+       },
+       {
+        "libelle": "2 – Réflexe obtenu",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-I. Réflexe extenseur (rotulien ou achilléen, au moins un)",
+      "options": [
+       {
+        "libelle": "0 – Réflexe non obtenu",
+        "points": 0
+       },
+       {
+        "libelle": "2 – Réflexe obtenu",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-II. Synergie en flexion – Flexion de hanche",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Partiel",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Complet",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-II. Synergie en flexion – Flexion de genou",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Partiel",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Complet",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-II. Synergie en flexion – Dorsiflexion de cheville",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Partiel",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Complet",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-II. Synergie en extension – Extension de hanche",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Partiel",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Complet",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-II. Synergie en extension – Adduction de hanche",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Partiel",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Complet",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-II. Synergie en extension – Extension de genou",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Partiel",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Complet",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-II. Synergie en extension – Flexion plantaire de cheville",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Partiel",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Complet",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-III. Synergies mélangées (assis) – flexion du genou à partir du genou étendu",
+      "options": [
+       {
+        "libelle": "0 – Aucun mouvement actif",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Flexion active inférieure à 90°",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Flexion active supérieure à 90°",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-III. Synergies mélangées (assis) – dorsiflexion de cheville",
+      "options": [
+       {
+        "libelle": "0 – Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Limitée",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Complète (comparée au côté sain)",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-IV. Peu ou pas de synergie (debout) – flexion du genou à 90°",
+      "options": [
+       {
+        "libelle": "0 – Aucun mouvement actif ou flexion de hanche simultanée immédiate",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Moins de 90° et/ou flexion de hanche pendant le mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Au moins 90° sans flexion de hanche simultanée",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-IV. Peu ou pas de synergie (debout) – dorsiflexion de cheville",
+      "options": [
+       {
+        "libelle": "0 – Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Limitée",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Complète (comparée au côté sain)",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "E-V. Activité réflexe normale (seulement si E-IV = 4)",
+      "options": [
+       {
+        "libelle": "0 – Deux réflexes sur trois nettement hyperactifs",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un réflexe nettement hyperactif ou au moins deux vifs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Au plus un réflexe vif, aucun hyperactif",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "F. Coordination talon-genou opposé – tremblement",
+      "options": [
+       {
+        "libelle": "0 – Marqué",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Léger",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Aucun",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "F. Coordination – dysmétrie",
+      "options": [
+       {
+        "libelle": "0 – Prononcée ou non systématique",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Légère et systématique",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Aucune",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "F. Coordination – temps de 5 répétitions",
+      "options": [
+       {
+        "libelle": "0 – 6 s ou plus plus lent que le côté sain",
+        "points": 0
+       },
+       {
+        "libelle": "1 – 2,0 à 5,9 s plus lent",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Moins de 2 s de différence",
+        "points": 2
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "E. Fonction motrice (28)",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     },
+     {
+      "libelle": "F. Coordination et vitesse (6)",
+      "questions": [
+       14,
+       15,
+       16
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

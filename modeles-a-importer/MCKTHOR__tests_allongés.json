@@ -1,0 +1,453 @@
+{
+ "groupe": {
+  "parent_titre": "Tests allongés",
+  "titre": "McKenzie thoracique (bilan complet) – Tests allongés",
+  "items": [
+   {
+    "libelle": "Symptômes avant test (allongé)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension en procubitus – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension en procubitus – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension en procubitus – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Extension en procubitus – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension en procubitus – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension en procubitus – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension en procubitus – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension en procubitus – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Extension en procubitus – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension en procubitus – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension en décubitus – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension en décubitus – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension en décubitus – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Extension en décubitus – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension en décubitus – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension en décubitus – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension en décubitus – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension en décubitus – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Extension en décubitus – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Extension en décubitus – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   }
+  ]
+ }
+}

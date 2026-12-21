@@ -1,0 +1,216 @@
+{
+ "groupe": {
+  "parent_titre": "Plan personnalisé de prévention (PPP)",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Plan personnalisé de prévention (PPP)",
+  "items": [
+   {
+    "libelle": "Thématique de l'objectif prioritaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Activité physique"
+     },
+     {
+      "libelle": "Alimentation"
+     },
+     {
+      "libelle": "Bien-être mental"
+     },
+     {
+      "libelle": "Sommeil"
+     },
+     {
+      "libelle": "Addictions (tabac, alcool, autres)"
+     },
+     {
+      "libelle": "Santé sexuelle"
+     },
+     {
+      "libelle": "Vaccinations / dépistages"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectif prioritaire (formulation SMART)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Freins rencontrés",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Manque de temps"
+     },
+     {
+      "libelle": "Manque de motivation"
+     },
+     {
+      "libelle": "Fatigue"
+     },
+     {
+      "libelle": "Douleur"
+     },
+     {
+      "libelle": "Coût financier"
+     },
+     {
+      "libelle": "Contraintes familiales / professionnelles"
+     },
+     {
+      "libelle": "Manque d'information / de confiance en soi"
+     },
+     {
+      "libelle": "Contexte / environnement"
+     }
+    ]
+   },
+   {
+    "libelle": "Détails des freins",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Conseils et plan d'actions",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Orientation vers un professionnel / une structure",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Médecin traitant"
+     },
+     {
+      "libelle": "Chirurgien-dentiste"
+     },
+     {
+      "libelle": "Gynécologue / Sage-femme"
+     },
+     {
+      "libelle": "CeGIDD (dépistage IST)"
+     },
+     {
+      "libelle": "Diététicien(ne) / Nutritionniste"
+     },
+     {
+      "libelle": "Maison Sport-Santé / Activité physique adaptée"
+     },
+     {
+      "libelle": "Tabacologue"
+     },
+     {
+      "libelle": "Addictologue / CSAPA / Consultation Jeunes Consommateurs"
+     },
+     {
+      "libelle": "Psychologue / MonSoutienPsy"
+     },
+     {
+      "libelle": "Psychiatre"
+     },
+     {
+      "libelle": "Dispositif d'aide aux victimes de violences"
+     },
+     {
+      "libelle": "Conseiller en environnement intérieur (CMEI)"
+     },
+     {
+      "libelle": "Assistant(e) social(e)"
+     },
+     {
+      "libelle": "Aucune orientation"
+     }
+    ]
+   },
+   {
+    "libelle": "Ressources numériques recommandées",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tabac Info Service (3989)"
+     },
+     {
+      "libelle": "Alcool Info Service"
+     },
+     {
+      "libelle": "MangerBouger.fr / La Fabrique à menus"
+     },
+     {
+      "libelle": "Santé Mentale Info Service"
+     },
+     {
+      "libelle": "3114 – Prévention du suicide"
+     },
+     {
+      "libelle": "3919 – Violences Femmes Info"
+     },
+     {
+      "libelle": "Réseau Morphée (sommeil)"
+     },
+     {
+      "libelle": "Sexualités Info Santé"
+     },
+     {
+      "libelle": "Fil Santé Jeunes"
+     }
+    ]
+   },
+   {
+    "libelle": "Date de réévaluation (jj/mm/aaaa)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Consentement d'envoi au DMP",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Transmission au médecin traitant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

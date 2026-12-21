@@ -1,0 +1,267 @@
+{
+ "groupe": {
+  "parent_titre": "AVC – équilibre, transferts et marche",
+  "titre": "Neurologie (AVC, neuro centrale, SEP, Parkinson, neuro périphérique) – AVC – équilibre, transferts et marche",
+  "items": [
+   {
+    "libelle": "Possibilités de transfert (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Assis-debout"
+     },
+     {
+      "libelle": "Couché-assis"
+     },
+     {
+      "libelle": "Fauteuil-lit"
+     },
+     {
+      "libelle": "Fauteuil-toilette"
+     },
+     {
+      "libelle": "Possible par la droite"
+     },
+     {
+      "libelle": "Possible par la gauche"
+     },
+     {
+      "libelle": "Se relève de chute"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédent(s) de chute(s) (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Nombre de chutes (neuro)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Conditions de chutes (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Intérieur"
+     },
+     {
+      "libelle": "Extérieur"
+     },
+     {
+      "libelle": "Le jour"
+     },
+     {
+      "libelle": "La nuit"
+     }
+    ]
+   },
+   {
+    "libelle": "Réactions parachutes (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Absentes"
+     },
+     {
+      "libelle": "Partielles"
+     },
+     {
+      "libelle": "Complètes"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Fukuda – angle de spin (neuro, °)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Test de Romberg (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Romberg latéralisé D (vestibulaire)"
+     },
+     {
+      "libelle": "Romberg latéralisé G (vestibulaire)"
+     },
+     {
+      "libelle": "Romberg proprioceptif (neuro)"
+     },
+     {
+      "libelle": "Pieds joints impossible (neuro)"
+     },
+     {
+      "libelle": "Bras tendus impossible (neuro)"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (équilibre neuro)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Autonomie de la marche (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Marche autonome / indépendante"
+     },
+     {
+      "libelle": "Avec aide d'une tierce personne"
+     },
+     {
+      "libelle": "Avec surveillance d'un tiers"
+     }
+    ]
+   },
+   {
+    "libelle": "Marche (qualité, neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     },
+     {
+      "libelle": "Avec déficit de force"
+     },
+     {
+      "libelle": "Avec aide technique"
+     }
+    ]
+   },
+   {
+    "libelle": "Périmètre de marche (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun"
+     },
+     {
+      "libelle": "Quelques mètres"
+     },
+     {
+      "libelle": "Quelques dizaines de mètres"
+     },
+     {
+      "libelle": "Quelques centaines de mètres"
+     },
+     {
+      "libelle": "Plus d'un kilomètre"
+     }
+    ]
+   },
+   {
+    "libelle": "Distance de marche (< 100 m, neuro, mètres)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Vitesse de marche confortable (neuro, m/min)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Classification fonctionnelle de la marche (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Non fonctionnelle – impossible"
+     },
+     {
+      "libelle": "Dépendance niveau 2 (aide permanente)"
+     },
+     {
+      "libelle": "Dépendance niveau 1 (aide intermittente)"
+     },
+     {
+      "libelle": "Surveillée (soutien verbal sans contact)"
+     },
+     {
+      "libelle": "Autonome sur surface plane"
+     },
+     {
+      "libelle": "Entièrement autonome"
+     }
+    ]
+   },
+   {
+    "libelle": "Distance de marche (> 100 m, neuro, mètres)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (marche neuro)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

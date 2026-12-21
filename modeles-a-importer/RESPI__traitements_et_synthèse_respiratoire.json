@@ -1,0 +1,57 @@
+{
+ "groupe": {
+  "parent_titre": "Traitements et synthèse (respiratoire)",
+  "titre": "Respiratoire (bronchiolite, mucoviscidose, pneumologie, pédiatrie) – Traitements et synthèse (respiratoire)",
+  "items": [
+   {
+    "libelle": "Stratégie thérapeutique (respiratoire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Désobstruction nasale"
+     },
+     {
+      "libelle": "Augmentation du flux expiratoire (AFE)"
+     },
+     {
+      "libelle": "Toux provoquée"
+     },
+     {
+      "libelle": "Éducation familiale"
+     }
+    ]
+   },
+   {
+    "libelle": "Décision",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Poursuite de la kinésithérapie respiratoire"
+     },
+     {
+      "libelle": "Arrêt de la kinésithérapie respiratoire"
+     },
+     {
+      "libelle": "Adressage au médecin de l'enfant ou de garde"
+     },
+     {
+      "libelle": "Adressage aux urgences hospitalières"
+     }
+    ]
+   },
+   {
+    "libelle": "À noter (observations respiratoires)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

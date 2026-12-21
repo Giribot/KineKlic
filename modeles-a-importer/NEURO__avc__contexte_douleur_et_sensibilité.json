@@ -1,0 +1,143 @@
+{
+ "groupe": {
+  "parent_titre": "AVC – contexte, douleur et sensibilité",
+  "titre": "Neurologie (AVC, neuro centrale, SEP, Parkinson, neuro périphérique) – AVC – contexte, douleur et sensibilité",
+  "items": [
+   {
+    "libelle": "Positionnement GIR (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "GIR 1"
+     },
+     {
+      "libelle": "GIR 2"
+     },
+     {
+      "libelle": "GIR 3"
+     },
+     {
+      "libelle": "GIR 4"
+     },
+     {
+      "libelle": "GIR 5"
+     },
+     {
+      "libelle": "GIR 6"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur EVA (neuro)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Évolution de la douleur (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Beaucoup mieux"
+     },
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Pas de changement"
+     },
+     {
+      "libelle": "Moins bien"
+     },
+     {
+      "libelle": "Beaucoup moins bien"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (douleur neuro)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Problèmes sensitifs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Troubles sensitifs (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Ankylose péri-articulaire"
+     },
+     {
+      "libelle": "Dysesthésies"
+     },
+     {
+      "libelle": "Hypoesthésies"
+     },
+     {
+      "libelle": "Paresthésie"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficits sensitifs (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Cutanée thermique"
+     },
+     {
+      "libelle": "Cutanée douloureuse"
+     },
+     {
+      "libelle": "Cutanée tactile"
+     },
+     {
+      "libelle": "Proprioceptive"
+     },
+     {
+      "libelle": "Tactiles et proprioceptives"
+     },
+     {
+      "libelle": "Thermo-algiques"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (sensibilité neuro)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

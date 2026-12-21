@@ -1,0 +1,174 @@
+{
+ "groupe": {
+  "parent_titre": "Examen clinique (respiratoire)",
+  "titre": "Respiratoire (bronchiolite, mucoviscidose, pneumologie, pédiatrie) – Examen clinique (respiratoire)",
+  "items": [
+   {
+    "libelle": "Fréquence respiratoire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Anormale basse (FR < 20)"
+     },
+     {
+      "libelle": "Normale (20 < FR < 60)"
+     },
+     {
+      "libelle": "Anormale élevée (FR > 60)"
+     }
+    ]
+   },
+   {
+    "libelle": "Signes respiratoires",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dyspnée"
+     },
+     {
+      "libelle": "Polypnée"
+     },
+     {
+      "libelle": "Tachypnée"
+     },
+     {
+      "libelle": "Tirages"
+     },
+     {
+      "libelle": "Battement des ailes du nez"
+     },
+     {
+      "libelle": "Balancement thoraco-abdominal"
+     },
+     {
+      "libelle": "Geignement expiratoire"
+     }
+    ]
+   },
+   {
+    "libelle": "Apnées",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Rares"
+     },
+     {
+      "libelle": "Nombreuses"
+     }
+    ]
+   },
+   {
+    "libelle": "Signes de lutte",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Absents"
+     },
+     {
+      "libelle": "Modérés"
+     },
+     {
+      "libelle": "Intenses"
+     }
+    ]
+   },
+   {
+    "libelle": "Geignement expiratoire (intensité)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Absent"
+     },
+     {
+      "libelle": "Très léger"
+     },
+     {
+      "libelle": "Présent"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur (respiratoire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Absente"
+     },
+     {
+      "libelle": "Abdominale"
+     },
+     {
+      "libelle": "Thoracique"
+     }
+    ]
+   },
+   {
+    "libelle": "Tonus / vigilance",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normal"
+     },
+     {
+      "libelle": "Perturbé"
+     },
+     {
+      "libelle": "Hypotonie"
+     }
+    ]
+   },
+   {
+    "libelle": "Coloration",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rose"
+     },
+     {
+      "libelle": "Cyanose péribuccale"
+     },
+     {
+      "libelle": "Teint gris"
+     },
+     {
+      "libelle": "Pâleur extrême"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (examen respiratoire)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

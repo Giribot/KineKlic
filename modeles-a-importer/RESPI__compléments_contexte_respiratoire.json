@@ -1,0 +1,60 @@
+{
+ "groupe": {
+  "parent_titre": "Compléments contexte (respiratoire)",
+  "titre": "Respiratoire (bronchiolite, mucoviscidose, pneumologie, pédiatrie) – Compléments contexte (respiratoire)",
+  "items": [
+   {
+    "libelle": "Appareillage respiratoire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pari Boy"
+     },
+     {
+      "libelle": "Eflow"
+     },
+     {
+      "libelle": "Nébuliseur"
+     },
+     {
+      "libelle": "Chambre d'inhalation"
+     },
+     {
+      "libelle": "Sangle thoracique"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs de risque (respiratoire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Âge < 6 semaines"
+     },
+     {
+      "libelle": "Prématuré"
+     },
+     {
+      "libelle": "Cardiopathie"
+     },
+     {
+      "libelle": "Pathologie pulmonaire chronique"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur au test de précontrainte",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

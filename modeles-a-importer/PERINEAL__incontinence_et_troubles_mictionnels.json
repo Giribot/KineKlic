@@ -1,0 +1,239 @@
+{
+ "groupe": {
+  "parent_titre": "Incontinence et troubles mictionnels",
+  "titre": "Rééducation périnéale / uro-gynécologie – Incontinence et troubles mictionnels",
+  "items": [
+   {
+    "libelle": "Déclenchement des fuites",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Toux"
+     },
+     {
+      "libelle": "Rire"
+     },
+     {
+      "libelle": "Éternuement"
+     },
+     {
+      "libelle": "Port de charge"
+     },
+     {
+      "libelle": "Sport léger"
+     },
+     {
+      "libelle": "Sport intense"
+     },
+     {
+      "libelle": "Marche"
+     },
+     {
+      "libelle": "Changement de position"
+     }
+    ]
+   },
+   {
+    "libelle": "Évolution de l'incontinence",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "L'incontinence augmente"
+     },
+     {
+      "libelle": "L'incontinence diminue"
+     },
+     {
+      "libelle": "L'incontinence reste stable"
+     }
+    ]
+   },
+   {
+    "libelle": "Stimulation sensorielle",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bruits d'eau"
+     },
+     {
+      "libelle": "Froid"
+     },
+     {
+      "libelle": "Stress"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Fuites mixtes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Fuites après mictions"
+     },
+     {
+      "libelle": "Fuites par regorgement"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Type d'incontinence",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "D'effort"
+     },
+     {
+      "libelle": "Par impériosité"
+     },
+     {
+      "libelle": "Mixte"
+     }
+    ]
+   },
+   {
+    "libelle": "Fréquence des fuites",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Plusieurs fois par an"
+     },
+     {
+      "libelle": "Plusieurs fois par mois"
+     },
+     {
+      "libelle": "Plusieurs fois par semaine"
+     },
+     {
+      "libelle": "Plusieurs fois par jour"
+     }
+    ]
+   },
+   {
+    "libelle": "Calendrier mictionnel",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Nombre de protections diurnes",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Nombre de protections nocturnes",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Type de protection",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Changes complets"
+     },
+     {
+      "libelle": "Protections anatomiques"
+     },
+     {
+      "libelle": "Slips absorbants"
+     },
+     {
+      "libelle": "Slips de maintien / filets"
+     },
+     {
+      "libelle": "Alèses"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (incontinence)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Mictions journalières (par jour)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Mictions nocturnes (par nuit)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Volume de boisson",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 6.0,
+     "pas": 0.25,
+     "unite": "L/jour"
+    }
+   },
+   {
+    "libelle": "Mauvaises habitudes mictionnelles",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Poussée à la miction"
+     },
+     {
+      "libelle": "Miction de précaution"
+     }
+    ]
+   }
+  ]
+ }
+}

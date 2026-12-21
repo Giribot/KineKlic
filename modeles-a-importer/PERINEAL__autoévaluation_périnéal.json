@@ -1,0 +1,215 @@
+{
+ "groupe": {
+  "parent_titre": "Auto-évaluation (périnéal)",
+  "titre": "Rééducation périnéale / uro-gynécologie – Auto-évaluation (périnéal)",
+  "items": [
+   {
+    "libelle": "Taille (périnéal)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 50.0,
+     "valeur_max": 230.0,
+     "pas": 1.0,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Poids (périnéal)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 250.0,
+     "pas": 0.5,
+     "unite": "kg"
+    }
+   },
+   {
+    "libelle": "Situation professionnelle (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Actif"
+     },
+     {
+      "libelle": "Retraité"
+     },
+     {
+      "libelle": "Sans emploi"
+     }
+    ]
+   },
+   {
+    "libelle": "Profession (périnéal)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Type de travail (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sédentaire"
+     },
+     {
+      "libelle": "Posté"
+     },
+     {
+      "libelle": "Debout"
+     },
+     {
+      "libelle": "Charges lourdes"
+     },
+     {
+      "libelle": "Répétitif"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur EVA (périnéal)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Horaire de la douleur (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Matin"
+     },
+     {
+      "libelle": "Soir"
+     },
+     {
+      "libelle": "Diurne"
+     },
+     {
+      "libelle": "Nocturne"
+     }
+    ]
+   },
+   {
+    "libelle": "Impact professionnel (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mon travail est perturbé par la douleur"
+     },
+     {
+      "libelle": "Je ne peux plus travailler"
+     },
+     {
+      "libelle": "C'est sans impact"
+     }
+    ]
+   },
+   {
+    "libelle": "Sport(s) pratiqué(s) (périnéal)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Niveau de pratique (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sport loisir"
+     },
+     {
+      "libelle": "Compétition"
+     },
+     {
+      "libelle": "Sportif de haut niveau"
+     }
+    ]
+   },
+   {
+    "libelle": "Lieu de vie (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En maison"
+     },
+     {
+      "libelle": "En appartement"
+     },
+     {
+      "libelle": "En établissement médicalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Lieu de vie – niveau (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À l'étage"
+     },
+     {
+      "libelle": "En rez-de-chaussée"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs du patient (périnéal)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avoir moins mal"
+     },
+     {
+      "libelle": "Pouvoir reprendre le travail"
+     },
+     {
+      "libelle": "Pouvoir refaire du sport"
+     },
+     {
+      "libelle": "Pouvoir conduire à nouveau"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire du patient à son kiné (périnéal)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

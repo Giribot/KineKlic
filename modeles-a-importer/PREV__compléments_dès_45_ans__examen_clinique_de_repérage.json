@@ -1,0 +1,82 @@
+{
+ "groupe": {
+  "parent_titre": "Compléments dès 45 ans – examen clinique de repérage",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Compléments dès 45 ans – examen clinique de repérage",
+  "items": [
+   {
+    "libelle": "Débit expiratoire de pointe",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 50.0,
+     "valeur_max": 800.0,
+     "pas": 5.0,
+     "unite": "L/min"
+    }
+   },
+   {
+    "libelle": "Grille d'Amsler (dépistage DMLA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Anomalie œil droit"
+     },
+     {
+      "libelle": "Anomalie œil gauche"
+     },
+     {
+      "libelle": "Anomalie aux deux yeux"
+     }
+    ]
+   },
+   {
+    "libelle": "Repérage de la fragilité (ICOPE 1) – test des 3 mots, rappel",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Test des 5 levers de chaise – temps (prévention)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "s"
+    }
+   },
+   {
+    "libelle": "Timed Up and Go (prévention)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "s"
+    }
+   },
+   {
+    "libelle": "Questionnaires de repérage scorés (à compléter à part)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

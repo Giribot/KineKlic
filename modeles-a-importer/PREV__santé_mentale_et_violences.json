@@ -1,0 +1,216 @@
+{
+ "groupe": {
+  "parent_titre": "Santé mentale et violences",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Santé mentale et violences",
+  "items": [
+   {
+    "libelle": "Problèmes de sommeil",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, souvent"
+     },
+     {
+      "libelle": "Oui, parfois"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Prise de somnifères",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Durée de sommeil",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Moins de 6 h par nuit"
+     },
+     {
+      "libelle": "Entre 6 h et 10 h par nuit"
+     },
+     {
+      "libelle": "10 h ou plus par nuit"
+     }
+    ]
+   },
+   {
+    "libelle": "Nervosité / anxiété (2 semaines)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Jamais"
+     },
+     {
+      "libelle": "Plusieurs jours"
+     },
+     {
+      "libelle": "Plus de sept jours"
+     },
+     {
+      "libelle": "Presque tous les jours"
+     }
+    ]
+   },
+   {
+    "libelle": "Inquiétudes incontrôlables (2 semaines)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Jamais"
+     },
+     {
+      "libelle": "Plusieurs jours"
+     },
+     {
+      "libelle": "Plus de sept jours"
+     },
+     {
+      "libelle": "Presque tous les jours"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte d'intérêt / de plaisir (2 semaines)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Jamais"
+     },
+     {
+      "libelle": "Plusieurs jours"
+     },
+     {
+      "libelle": "Plus de sept jours"
+     },
+     {
+      "libelle": "Presque tous les jours"
+     }
+    ]
+   },
+   {
+    "libelle": "Tristesse / déprime (2 semaines)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Jamais"
+     },
+     {
+      "libelle": "Plusieurs jours"
+     },
+     {
+      "libelle": "Plus de sept jours"
+     },
+     {
+      "libelle": "Presque tous les jours"
+     }
+    ]
+   },
+   {
+    "libelle": "Idées noires / suicidaires",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, des idées noires / suicidaires"
+     },
+     {
+      "libelle": "Oui, une ou des tentatives de suicide"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Violences subies",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Je ne sais pas"
+     }
+    ]
+   },
+   {
+    "libelle": "Sujets à aborder en priorité",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mieux dormir"
+     },
+     {
+      "libelle": "Améliorer mon alimentation et bouger plus"
+     },
+     {
+      "libelle": "Réduire ou arrêter ma consommation de tabac"
+     },
+     {
+      "libelle": "Réduire ou arrêter ma consommation d'alcool"
+     },
+     {
+      "libelle": "Améliorer mon bien-être mental, réduire mon stress ou mon anxiété"
+     },
+     {
+      "libelle": "Passer moins de temps devant un écran"
+     },
+     {
+      "libelle": "Mieux m'informer sur les dépistages de ma tranche d'âge"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres sujets à aborder",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "groupe": {
+  "parent_titre": "Contexte et anamnèse",
+  "titre": "McKenzie thoracique (bilan complet) – Contexte et anamnèse",
+  "items": [
+   {
+    "libelle": "Contraintes mécaniques au travail",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Contraintes mécaniques aux loisirs",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Limitations fonctionnelles de l'épisode",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Arrêt de travail"
+     },
+     {
+      "libelle": "Toutes activités physiques"
+     },
+     {
+      "libelle": "Activité de loisirs"
+     }
+    ]
+   },
+   {
+    "libelle": "Morphostatique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Déviation du tronc"
+     },
+     {
+      "libelle": "Différence longueur MI"
+     },
+     {
+      "libelle": "Différence longueur MS"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres remarques",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Niveau d'invalidité",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Douleur EVA diurne",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA nocturne",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

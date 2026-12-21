@@ -1,0 +1,53 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Ashworth modifiée",
+  "items": [
+   {
+    "libelle": "Ashworth modifiée (MAS) – spasticité",
+    "type_code": "score",
+    "tags": "neuro,spasticité,Ashworth,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 5,
+     "description": "Échelle d'Ashworth modifiée (Bohannon & Smith) : résistance à l'étirement passif d'un groupe musculaire, 6 grades.\n\nCOMMENT REMPLIR\nMobiliser passivement le segment sur toute son amplitude, à vitesse contrôlée (environ 1 seconde), puis choisir le grade.\n\nCALCUL (automatique)\nPour pouvoir additionner ou comparer, les grades sont transformés en nombres : 0=0, 1=1, 1+=2, 2=3, 3=4, 4=5 (transformation usuelle dans les essais cliniques).\n\nINTERPRÉTATION\n0 = tonus normal ; 4 = segment rigide. L'échelle mesure la résistance au mouvement passif et non la spasticité seule ; la distinction 1 / 1+ reste ambiguë.\nSource : Bohannon RW, Smith MB. Phys Ther 1987;67:206-7."
+    },
+    "questions": [
+     {
+      "libelle": "Grade (groupe musculaire testé)",
+      "options": [
+       {
+        "libelle": "0 – pas d'augmentation du tonus",
+        "points": 0
+       },
+       {
+        "libelle": "1 – légère augmentation avec accrochage puis relâchement, ou résistance minime en fin d'amplitude",
+        "points": 1
+       },
+       {
+        "libelle": "1+ – légère augmentation avec accrochage suivi d'une résistance minime sur moins de la moitié de l'amplitude",
+        "points": 2
+       },
+       {
+        "libelle": "2 – augmentation plus marquée sur la plus grande partie de l'amplitude, segment mobilisé facilement",
+        "points": 3
+       },
+       {
+        "libelle": "3 – augmentation considérable, mobilisation passive difficile",
+        "points": 4
+       },
+       {
+        "libelle": "4 – segment rigide en flexion ou en extension",
+        "points": 5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

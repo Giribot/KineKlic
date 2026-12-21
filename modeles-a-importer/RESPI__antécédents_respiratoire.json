@@ -1,0 +1,123 @@
+{
+ "groupe": {
+  "parent_titre": "Antécédents (respiratoire)",
+  "titre": "Respiratoire (bronchiolite, mucoviscidose, pneumologie, pédiatrie) – Antécédents (respiratoire)",
+  "items": [
+   {
+    "libelle": "Épisodes obstructifs précédents",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "1"
+     },
+     {
+      "libelle": "2"
+     },
+     {
+      "libelle": "3"
+     },
+     {
+      "libelle": "4"
+     },
+     {
+      "libelle": "5"
+     },
+     {
+      "libelle": "6"
+     },
+     {
+      "libelle": "7 et +"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédents personnels (respiratoire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun"
+     },
+     {
+      "libelle": "RGO"
+     },
+     {
+      "libelle": "Asthme diagnostiqué"
+     },
+     {
+      "libelle": "Laryngo / trachéotomie"
+     },
+     {
+      "libelle": "Eczéma / allergies"
+     },
+     {
+      "libelle": "Mucoviscidose"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédents familiaux (respiratoire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun"
+     },
+     {
+      "libelle": "Asthme du père"
+     },
+     {
+      "libelle": "Asthme de la mère"
+     },
+     {
+      "libelle": "Asthme de la fratrie"
+     },
+     {
+      "libelle": "Allergies du père"
+     },
+     {
+      "libelle": "Allergies de la mère"
+     },
+     {
+      "libelle": "Allergies de la fratrie"
+     }
+    ]
+   },
+   {
+    "libelle": "Parents fumeurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Père"
+     },
+     {
+      "libelle": "Mère"
+     },
+     {
+      "libelle": "Les deux"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (antécédents respiratoires)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

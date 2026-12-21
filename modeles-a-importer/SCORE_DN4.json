@@ -1,0 +1,154 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "DN4",
+  "items": [
+   {
+    "libelle": "DN4 – douleur neuropathique (/10)",
+    "type_code": "score",
+    "tags": "douleur,neuro,DN4,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 10,
+     "description": "DN4 (Douleur Neuropathique en 4 questions) : questionnaire de dépistage d'une douleur neuropathique, 10 items oui/non (7 à l'interrogatoire, 3 à l'examen).\n\nCOMMENT REMPLIR\nQuestions 1 et 2 (items 1 à 7) : interrogatoire de la douleur. Questions 3 et 4 (items 8 à 10) : examen de la zone douloureuse. Oui = 1, non = 0.\n\nCALCUL (automatique)\nTotal sur 10.\n\nINTERPRÉTATION\nScore supérieur ou égal à 4 : douleur neuropathique probable. Outil de dépistage : il ne mesure pas l'intensité de la douleur.\nSource : Bouhassira D et al., Pain 2005;114:29-36."
+    },
+    "questions": [
+     {
+      "libelle": "Brûlure",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Sensation de froid douloureux",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Décharges électriques",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Fourmillements",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Picotements",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Engourdissements",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Démangeaisons",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Hypoesthésie au tact (dans la zone douloureuse)",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Hypoesthésie à la piqûre (dans la zone douloureuse)",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur provoquée ou augmentée par le frottement",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

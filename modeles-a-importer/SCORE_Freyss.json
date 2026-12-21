@@ -1,0 +1,234 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Freyss",
+  "items": [
+   {
+    "libelle": "Testing de Freyss – paralysie faciale (/30)",
+    "type_code": "score",
+    "tags": "paralysie faciale,facial,Freyss,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 30,
+     "description": "Testing de Freyss : cotation de la mobilité volontaire de 10 muscles de la face, de 0 à 3 chacun.\n\nCOMMENT REMPLIR\n0 : pas de contraction ; 1 : contraction minime ; 2 : contraction ample mais difficile et sans force ; 3 : mouvement volontaire normal.\n\nCALCUL (automatique)\nTotal sur 30.\n\nINTERPRÉTATION\n20-29 : paralysie faciale légère ; 10-19 : modérée ; 1-9 : sévère ; 0 : totale. Adapté à l'évaluation précoce : ne tient pas compte des syncinésies et séquelles spastiques.\nSource : Freyss G et al., 1971 ; synthèse Elsevier « Estimer la gravité d'une paralysie faciale »."
+    },
+    "questions": [
+     {
+      "libelle": "Frontal",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Sourcilier",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Orbiculaire des paupières",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Pyramidal (froncement du nez)",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Dilatateur des narines",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Orbiculaire des lèvres",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Risorius",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Grand zygomatique",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Buccinateur",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Carré du menton",
+      "options": [
+       {
+        "libelle": "0 – Pas de contraction",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Contraction minime",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Contraction ample mais difficile, sans force",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement normal",
+        "points": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "groupe": {
+  "parent_titre": "Antécédents (périnéal)",
+  "titre": "Rééducation périnéale / uro-gynécologie – Antécédents (périnéal)",
+  "items": [
+   {
+    "libelle": "Nombre d'enfants",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédents uro-gynéco",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Infection urinaire"
+     },
+     {
+      "libelle": "Obstacle urétéral"
+     },
+     {
+      "libelle": "Ménopause"
+     },
+     {
+      "libelle": "Hystérectomie"
+     },
+     {
+      "libelle": "Prolapsus"
+     },
+     {
+      "libelle": "Cure d'incontinence urinaire (IUV)"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédents obstétricaux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Voie basse"
+     },
+     {
+      "libelle": "Césarienne"
+     },
+     {
+      "libelle": "Éraillures"
+     },
+     {
+      "libelle": "Épisiotomie"
+     },
+     {
+      "libelle": "Déchirure 1er degré"
+     },
+     {
+      "libelle": "Déchirure 2e degré"
+     },
+     {
+      "libelle": "Déchirure complète"
+     },
+     {
+      "libelle": "Périnée intact"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédents chirurgicaux (périnéal)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   }
+  ]
+ }
+}

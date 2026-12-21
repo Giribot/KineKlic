@@ -1,0 +1,199 @@
+{
+ "groupe": {
+  "parent_titre": "Examen clinique",
+  "titre": "McKenzie thoracique (bilan complet) – Examen clinique",
+  "items": [
+   {
+    "libelle": "Posture assise",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Passable"
+     },
+     {
+      "libelle": "Mauvaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Posture debout",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Passable"
+     },
+     {
+      "libelle": "Mauvaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Lordose",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Passable"
+     },
+     {
+      "libelle": "Mauvaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Shift latéral",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À gauche"
+     },
+     {
+      "libelle": "À droite"
+     },
+     {
+      "libelle": "Aucun"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale assis",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Empiré"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale assis – pertinence",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mais non pertinent"
+     },
+     {
+      "libelle": "Et pertinent"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale debout",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Empiré"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale debout – pertinence",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mais non pertinent"
+     },
+     {
+      "libelle": "Et pertinent"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (posture)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Examen neurologique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Réalisé"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Inutile"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficit moteur",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Déficit sensitif",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Réflexes",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Neuro-méningé",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

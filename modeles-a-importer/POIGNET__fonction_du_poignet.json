@@ -1,0 +1,123 @@
+{
+ "groupe": {
+  "parent_titre": "Fonction du poignet",
+  "titre": "Poignet (éléments spécifiques ; scores DASH, QuickDASH, Cochin fournis à part) – Fonction du poignet",
+  "items": [
+   {
+    "libelle": "Gêne pour… (poignet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Manger"
+     },
+     {
+      "libelle": "Se laver"
+     },
+     {
+      "libelle": "S'habiller"
+     },
+     {
+      "libelle": "Écrire"
+     },
+     {
+      "libelle": "Attraper des objets légers"
+     },
+     {
+      "libelle": "Attraper des objets lourds"
+     },
+     {
+      "libelle": "Verser"
+     },
+     {
+      "libelle": "Visser"
+     },
+     {
+      "libelle": "Serrer"
+     },
+     {
+      "libelle": "Porter"
+     }
+    ]
+   },
+   {
+    "libelle": "Côté dominant (poignet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Droitier"
+     },
+     {
+      "libelle": "Gaucher"
+     }
+    ]
+   },
+   {
+    "libelle": "Fonctions / gestes impossibles (poignet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'habiller seul"
+     },
+     {
+      "libelle": "Manger seul"
+     },
+     {
+      "libelle": "Se laver seul"
+     },
+     {
+      "libelle": "Ouvrir un meuble haut"
+     },
+     {
+      "libelle": "Utiliser des objets lourds"
+     },
+     {
+      "libelle": "Utiliser des objets légers"
+     }
+    ]
+   },
+   {
+    "libelle": "Vie sociale (poignet)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Objectifs (gestes du membre supérieur) – poignet",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Enfiler un T-shirt"
+     },
+     {
+      "libelle": "Mettre ses chaussures"
+     },
+     {
+      "libelle": "Mettre une veste"
+     },
+     {
+      "libelle": "Ouvrir un meuble haut"
+     },
+     {
+      "libelle": "Se servir d'un couteau"
+     },
+     {
+      "libelle": "Se servir d'une carafe"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "groupe": {
+  "parent_titre": "Conduites addictives",
+  "titre": "Prévention (18-25 / 45-50 / 60-65 / 70-75 ans) – Conduites addictives",
+  "items": [
+   {
+    "libelle": "Consommation d'alcool (prévention)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Plus de 2 verres standards par jour"
+     },
+     {
+      "libelle": "Plus de 10 verres standards par semaine"
+     },
+     {
+      "libelle": "Pas de boissons alcoolisées au moins 2 jours dans la semaine"
+     }
+    ]
+   },
+   {
+    "libelle": "Alcoolisation rapide (ivresse)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Tabac / vapotage",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, je fume"
+     },
+     {
+      "libelle": "Oui, je vapote"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "J'ai arrêté"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres substances (12 mois)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, du cannabis"
+     },
+     {
+      "libelle": "Oui, d'autres drogues"
+     },
+     {
+      "libelle": "Oui, du protoxyde d'azote"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Jeux d'argent (12 mois)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, souvent"
+     },
+     {
+      "libelle": "Oui, de temps en temps"
+     },
+     {
+      "libelle": "Oui, rarement"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

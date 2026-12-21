@@ -1,0 +1,98 @@
+{
+ "groupe": {
+  "parent_titre": "Interrogatoire (respiratoire)",
+  "titre": "Respiratoire (bronchiolite, mucoviscidose, pneumologie, pédiatrie) – Interrogatoire (respiratoire)",
+  "items": [
+   {
+    "libelle": "Portion alimentaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "< 50 %"
+     },
+     {
+      "libelle": "> 50 %"
+     }
+    ]
+   },
+   {
+    "libelle": "Vomissements",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Température",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale (< 38,5°)"
+     },
+     {
+      "libelle": "Modérée (38,5° à 39°)"
+     },
+     {
+      "libelle": "Anormale (> 39°)"
+     }
+    ]
+   },
+   {
+    "libelle": "Sommeil (respiratoire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bon"
+     },
+     {
+      "libelle": "Perturbé"
+     },
+     {
+      "libelle": "Quasi impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Médicaments (respiratoire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Corticoïdes inhalés (Bécotide, Flixotide, Pulmicort...)"
+     },
+     {
+      "libelle": "Corticoïdes oraux (Célestène, Solupred)"
+     },
+     {
+      "libelle": "Bronchodilatateurs (Bricanyl, Ventoline)"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   }
+  ]
+ }
+}

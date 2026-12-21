@@ -1,0 +1,148 @@
+{
+ "groupe": {
+  "parent_titre": "Évaluation musculaire du périnée",
+  "titre": "Rééducation périnéale / uro-gynécologie – Évaluation musculaire du périnée",
+  "items": [
+   {
+    "libelle": "Contracture des élévateurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Sévère"
+     }
+    ]
+   },
+   {
+    "libelle": "Gâchette – faisceaux des élévateurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Sévère"
+     }
+    ]
+   },
+   {
+    "libelle": "Gâchette – muscle obturateur interne",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Sévère"
+     }
+    ]
+   },
+   {
+    "libelle": "Gâchette – muscles du périnée superficiel",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Sévère"
+     }
+    ]
+   },
+   {
+    "libelle": "Canal pudendal : gâchette / Tinel",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Sévère"
+     }
+    ]
+   },
+   {
+    "libelle": "Testing – périnée",
+    "type_code": "testing",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Testing – releveurs de l'anus",
+    "type_code": "testing",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Testing – bulbo-spongieux",
+    "type_code": "testing",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions des releveurs de l'anus",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Tenue des releveurs de l'anus (secondes)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

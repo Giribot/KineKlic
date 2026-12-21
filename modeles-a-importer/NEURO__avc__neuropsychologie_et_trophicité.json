@@ -1,0 +1,274 @@
+{
+ "groupe": {
+  "parent_titre": "AVC – neuro-psychologie et trophicité",
+  "titre": "Neurologie (AVC, neuro centrale, SEP, Parkinson, neuro périphérique) – AVC – neuro-psychologie et trophicité",
+  "items": [
+   {
+    "libelle": "Orientation temporelle",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune altération"
+     },
+     {
+      "libelle": "Début d'altération"
+     },
+     {
+      "libelle": "Altération modérée"
+     },
+     {
+      "libelle": "Altération majeure"
+     }
+    ]
+   },
+   {
+    "libelle": "Orientation spatiale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune altération"
+     },
+     {
+      "libelle": "Début d'altération"
+     },
+     {
+      "libelle": "Altération modérée"
+     },
+     {
+      "libelle": "Altération majeure"
+     }
+    ]
+   },
+   {
+    "libelle": "Compréhension (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune altération"
+     },
+     {
+      "libelle": "Début d'altération"
+     },
+     {
+      "libelle": "Altération modérée"
+     },
+     {
+      "libelle": "Altération majeure"
+     }
+    ]
+   },
+   {
+    "libelle": "Mémoire (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune altération"
+     },
+     {
+      "libelle": "Début d'altération"
+     },
+     {
+      "libelle": "Altération modérée"
+     },
+     {
+      "libelle": "Altération majeure"
+     }
+    ]
+   },
+   {
+    "libelle": "Langage",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune altération"
+     },
+     {
+      "libelle": "Début d'altération"
+     },
+     {
+      "libelle": "Altération modérée"
+     },
+     {
+      "libelle": "Altération majeure"
+     }
+    ]
+   },
+   {
+    "libelle": "Troubles cognitifs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aphasie"
+     },
+     {
+      "libelle": "Apraxie"
+     },
+     {
+      "libelle": "Acalculie"
+     }
+    ]
+   },
+   {
+    "libelle": "Problèmes dermatologiques",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Trophicité (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Œdème"
+     },
+     {
+      "libelle": "Épanchement"
+     },
+     {
+      "libelle": "Hématome"
+     },
+     {
+      "libelle": "Chaleur"
+     },
+     {
+      "libelle": "Rougeur"
+     },
+     {
+      "libelle": "Lésion cutanée"
+     },
+     {
+      "libelle": "Cicatrice"
+     },
+     {
+      "libelle": "Trouble de la sudation"
+     }
+    ]
+   },
+   {
+    "libelle": "Problèmes dermatologiques – détail",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Macérations cutanées"
+     },
+     {
+      "libelle": "Eczéma variqueux"
+     },
+     {
+      "libelle": "Érysipèle"
+     },
+     {
+      "libelle": "Type de dermite ocre"
+     },
+     {
+      "libelle": "Hypodermite rétractile"
+     }
+    ]
+   },
+   {
+    "libelle": "Localisation de l'œdème – membre supérieur (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Main"
+     },
+     {
+      "libelle": "Poignet"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Coude"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Épaule"
+     },
+     {
+      "libelle": "Membre supérieur entier"
+     }
+    ]
+   },
+   {
+    "libelle": "Localisation de l'œdème – membre inférieur (neuro)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pied"
+     },
+     {
+      "libelle": "Cheville"
+     },
+     {
+      "libelle": "Jambe"
+     },
+     {
+      "libelle": "Genou"
+     },
+     {
+      "libelle": "Cuisse"
+     },
+     {
+      "libelle": "Membre inférieur entier"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (trophicité neuro)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (spasticité)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "groupe": {
+  "parent_titre": "Grossesse – avant-dernière grossesse",
+  "titre": "Rééducation périnéale / uro-gynécologie – Grossesse – avant-dernière grossesse",
+  "items": [
+   {
+    "libelle": "Date de grossesse – Avant-dernière grossesse (jj/mm/aaaa)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Intervenant – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gynécologue"
+     },
+     {
+      "libelle": "Sage-femme"
+     }
+    ]
+   },
+   {
+    "libelle": "Sexe du bébé – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Garçon"
+     },
+     {
+      "libelle": "Fille"
+     }
+    ]
+   },
+   {
+    "libelle": "Naissance gémellaire – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Faux jumeaux"
+     },
+     {
+      "libelle": "Jumeaux"
+     }
+    ]
+   },
+   {
+    "libelle": "Prise pondérale / perte – Avant-dernière grossesse (kg)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Déroulement de la grossesse – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normal"
+     },
+     {
+      "libelle": "Complications"
+     }
+    ]
+   },
+   {
+    "libelle": "Incontinence pendant la grossesse – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Voie d'accouchement – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Naturelle"
+     },
+     {
+      "libelle": "Césarienne"
+     }
+    ]
+   },
+   {
+    "libelle": "Temps d'accouchement – Avant-dernière grossesse (min)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Extraction instrumentale – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Forceps"
+     },
+     {
+      "libelle": "Ventouse"
+     }
+    ]
+   },
+   {
+    "libelle": "Épisiotomie – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Déchirure – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Poids du bébé – Avant-dernière grossesse (kg)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Allaitement – Avant-dernière grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

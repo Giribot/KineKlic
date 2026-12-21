@@ -1,0 +1,89 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Algoplus",
+  "items": [
+   {
+    "libelle": "Algoplus – douleur aiguë de la personne âgée non communicante (/5)",
+    "type_code": "score",
+    "tags": "gériatrie,douleur,Algoplus,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 5,
+     "description": "Algoplus : échelle comportementale d'hétéro-évaluation de la douleur aiguë chez la personne âgée ayant des troubles de la communication verbale. 5 items cotés oui/non.\n\nCOMMENT REMPLIR\nObserver la personne, si possible lors d'une mobilisation. La présence d'un seul comportement dans le domaine suffit pour coter « oui ». Cotation : oui = 1, non = 0.\n\nCALCUL (automatique)\nTotal sur 5.\n\nINTERPRÉTATION\nScore supérieur ou égal à 2 : douleur probable, prise en charge à mettre en place ; réévaluer après traitement.\nSource : Rat P et al., Eur J Pain 2011 ; fiche SFAP / HUG Réseau douleur."
+    },
+    "questions": [
+     {
+      "libelle": "Visage – Froncement des sourcils, grimaces, crispation, mâchoires serrées, visage figé",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Regard – Regard inattentif, fixe, lointain ou suppliant, pleurs, yeux fermés",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Plaintes – « Aïe », « ouille », « j'ai mal », gémissements, cris",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Corps – Retrait ou protection d'une zone, refus de mobilisation, attitudes figées ou antalgiques",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Comportements – Agitation ou agressivité, agrippement",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

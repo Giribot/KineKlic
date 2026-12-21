@@ -1,0 +1,132 @@
+{
+ "groupe": {
+  "parent_titre": "Fonction, objectifs et traitements du rachis",
+  "titre": "Rachis (cervical / dorso-lombaire ; scores EIFEL, Oswestry, Dallas, Québec fournis à part) – Fonction, objectifs et traitements du rachis",
+  "items": [
+   {
+    "libelle": "Fonctions / gestes impossibles (rachis)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'habiller seul"
+     },
+     {
+      "libelle": "Manger seul"
+     },
+     {
+      "libelle": "Se laver seul"
+     },
+     {
+      "libelle": "Écrire"
+     },
+     {
+      "libelle": "Ouvrir un meuble haut"
+     },
+     {
+      "libelle": "Utiliser des objets lourds"
+     },
+     {
+      "libelle": "Utiliser des objets légers"
+     }
+    ]
+   },
+   {
+    "libelle": "Vie sociale (rachis)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Objectifs (rachis) – détail",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Agir contre la raideur rachidienne"
+     },
+     {
+      "libelle": "Agir contre le déficit musculaire"
+     },
+     {
+      "libelle": "Agir contre les troubles de la statique rachidienne"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs (fonctionnels) – rachis",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Améliorer les capacités fonctionnelles"
+     },
+     {
+      "libelle": "Amélioration de l'équilibre"
+     },
+     {
+      "libelle": "Gain de proprioception"
+     }
+    ]
+   },
+   {
+    "libelle": "Techniques (rachis I)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Assouplissements rachidiens"
+     },
+     {
+      "libelle": "Chaînes musculaires"
+     },
+     {
+      "libelle": "École du dos"
+     },
+     {
+      "libelle": "Éducation posturale"
+     },
+     {
+      "libelle": "Apprentissage du verrouillage lombaire"
+     },
+     {
+      "libelle": "Allongement axial actif"
+     }
+    ]
+   },
+   {
+    "libelle": "Techniques (rachis II)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mobilisation passive du tronc"
+     },
+     {
+      "libelle": "Mobilisation active du tronc"
+     },
+     {
+      "libelle": "Tractions vertébrales"
+     },
+     {
+      "libelle": "Travail musculaire isométrique"
+     },
+     {
+      "libelle": "Travail musculaire isotonique"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "groupe": {
+  "parent_titre": "Uro-gynéco – compléments",
+  "titre": "Rééducation périnéale / uro-gynécologie – Uro-gynéco – compléments",
+  "items": [
+   {
+    "libelle": "Type de grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Simple"
+     },
+     {
+      "libelle": "Gémellaire"
+     },
+     {
+      "libelle": "Multiple"
+     }
+    ]
+   },
+   {
+    "libelle": "Grossesse – déroulement détaillé",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Alitée"
+     },
+     {
+      "libelle": "Possible accouchement prématuré"
+     },
+     {
+      "libelle": "Ouverture prématurée du col"
+     },
+     {
+      "libelle": "Cerclage du col"
+     },
+     {
+      "libelle": "Placenta praevia"
+     },
+     {
+      "libelle": "Placenta accreta"
+     }
+    ]
+   },
+   {
+    "libelle": "Incontinence urinaire pendant la grossesse (trimestre)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Au 1er trimestre"
+     },
+     {
+      "libelle": "Au 2e trimestre"
+     },
+     {
+      "libelle": "Au 3e trimestre"
+     }
+    ]
+   },
+   {
+    "libelle": "Bilan urodynamique",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Mictions (uro-gynéco)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Perturbation des activités de vie quotidienne (uro-gynéco)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités professionnelles (uro-gynéco)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités de loisir (uro-gynéco)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités sportives (uro-gynéco)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

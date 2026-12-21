@@ -1,0 +1,624 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Examen analytique musculaire de la face",
+  "items": [
+   {
+    "libelle": "Examen analytique de la fonction musculaire faciale (/96)",
+    "type_code": "score",
+    "tags": "neuro,maxillo-facial,paralysie faciale,testing,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 96,
+     "description": "Examen analytique de la fonction musculaire de la face : 24 testings musculaires cotés de 0 à 4, score global indicatif de 0 (fonction musculaire nulle) à 96 (fonction musculaire complète).\n\nCOMMENT REMPIR\nPour chaque muscle ou signe, choisir la cotation : 0 aucune mobilité du grain de la peau visible à l'œil nu ou en lumière rasante à la terminaison cutanée profonde du muscle ; 1 mobilité du grain de la peau à la commande du mouvement ; 2 mouvement réalisé 5 fois, amplitude incomplète et asynchrone par rapport au côté sain ; 3 mouvement réalisé 8 à 10 fois, amplitude complète mais asynchrone ; 4 mouvement synchrone et symétrique, intégré dans la mimique volontaire.\n\nCALCUL (automatique)\nSomme des 24 cotations (0 à 96). Le score est indicatif.\n\nINTERPRÉTATION\nPas de seuil publié. Utile en suivi évolutif de la récupération.\nSource : légende de cotation et liste des 24 items issues de la description du formulaire ; formulations paraphrasées."
+    },
+    "questions": [
+     {
+      "libelle": "Occipito-frontal (étonnement)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Corrugateur (sourciller – sévérité, désapprobation)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Orbiculaire des paupières, faisceau orbitaire (occlusion palpébrale)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Orbiculaire des paupières, faisceau palpébral (occlusion forcée)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Signe de Charles Bell (« fermez les yeux »)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Inocclusion palpébrale",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Ectropion",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Signe de Dupuis-Dutemps et Cestans (« baissez la tête et fermez les yeux »)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Signe des cils de Souques (fermer les yeux le plus fort possible)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Procérus / pyramidal (menace, agression)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Nasal, faisceau transverse (« sniff test »)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Nasal, faisceau alaire (dilatation narinaire)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Orbiculaire des lèvres, faisceau horizontal (occlusion labiale)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Orbiculaire des lèvres, faisceau oblique (cul de poule, bisou)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Élévateur de l'angle de la bouche (moquerie, ricanement)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Élévateur de la lèvre supérieure / myrtiforme",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Petit zygomatique (chagrin, pleur modéré)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Grand zygomatique (rire, large sourire)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Risorius (sourire de la Joconde)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Buccinateur (moue, sifflement)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Abaisseur de l'angle de la bouche / triangulaire",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Abaisseur de la lèvre inférieure / carré du menton",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Mentonnier (lippe, éversion de la lèvre inférieure)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Platysma (effroi)",
+      "options": [
+       {
+        "libelle": "0 – Aucune mobilité du grain de la peau (œil nu ou lumière rasante)",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Mobilité du grain de la peau à la commande du mouvement",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Mouvement 5 fois, amplitude incomplète et asynchrone du côté sain",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Mouvement 8 à 10 fois, amplitude complète mais asynchrone",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Mouvement synchrone et symétrique, intégré dans la mimique volontaire",
+        "points": 4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

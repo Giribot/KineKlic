@@ -1,0 +1,546 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Cochin main",
+  "items": [
+   {
+    "libelle": "Cochin – incapacité fonctionnelle de la main",
+    "type_code": "score",
+    "tags": "main,poignet,Cochin,Duruöz,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 90,
+     "description": "Échelle de Cochin (Duruöz) : 18 gestes de la main (cuisine, habillage, hygiène, bureau, divers) cotés de 0 (sans difficulté) à 5 (impossible).\n\nCOMMENT REMPLIR\nLe patient indique la difficulté pour chaque geste, sans aide technique.\n\nCALCUL (automatique)\nSomme des 18 items (0 à 90). Plus le score est élevé, plus l'incapacité est importante.\n\nINTERPRÉTATION\nPas de seuil universel ; suivi dans le temps chez un même patient.\nSource : Duruöz MT et al. J Rheumatol 1996;23:1167-72 ; Poiraudeau S et al. Arthritis Rheum 2001."
+    },
+    "questions": [
+     {
+      "libelle": "Tenir un bol",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Saisir et soulever une bouteille pleine",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Tenir une assiette pleine",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Verser un liquide d'une bouteille dans un verre",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Dévisser le couvercle d'un pot déjà ouvert",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Couper de la viande avec un couteau",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Piquer avec une fourchette",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Éplucher un fruit",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Boutonner une chemise",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Ouvrir et fermer une fermeture éclair",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Presser un tube de dentifrice plein",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Tenir fermement une brosse à dents",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Écrire une courte phrase avec un stylo",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Écrire une lettre avec un stylo",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Tourner un bouton de porte rond",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Couper du papier avec des ciseaux",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Ramasser des pièces de monnaie sur une table",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Tourner une clé dans une serrure",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Avec un peu de difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec une certaine difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 3
+       },
+       {
+        "libelle": "Presque impossible",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
