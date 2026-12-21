@@ -23,6 +23,21 @@ Remplacer les bilans papier, les tableurs et les documents Word recopiés à cha
 
 > Aide intégrée : ouvrez `aide.html` (mode d'emploi). KinéKlic est un outil d'aide à la saisie : il ne remplace ni le jugement clinique ni les obligations légales de conservation des dossiers.
 
+
+## Installation (5 minutes)
+1. **Télécharger** : sur la page GitHub du projet, cliquez sur le bouton vert **Code**, puis sur **Download ZIP**.
+2. **Décompresser** : faites un clic droit sur le fichier `.zip` téléchargé, puis **Extraire tout…** (Windows) ou double-cliquez dessus (Mac). Vous obtenez un dossier `KineKlic-main`.
+3. **Ranger le dossier** à l'endroit où vous voulez garder vos données : sur le disque du PC, ou sur une clé USB (par exemple `E:\KinéKlic`). Évitez la racine de la clé et les dossiers synchronisés dans le cloud. Vous pouvez renommer le dossier.
+4. **Ouvrir** `index.html` avec **Google Chrome** ou **Microsoft Edge** (double-clic, ou glisser le fichier dans la fenêtre du navigateur). Firefox et Safari ne conviennent pas : ils ne peuvent pas écrire dans le dossier.
+5. **Autoriser le dossier** : au premier lancement, cliquez sur **Choisir le dossier KinéKlic…**, sélectionnez le dossier qui contient `index.html`, puis acceptez que le site **modifie les fichiers**.
+6. **Créer la base** : la page propose de créer une base neuve (fichier `gsaisie.json`). Créez ensuite votre fiche praticien, puis votre premier patient.
+
+Pas besoin d'installer quoi que ce soit d'autre : ni serveur, ni logiciel, ni Internet.
+
+**Pour mettre à jour** : téléchargez à nouveau le ZIP, puis remplacez `index.html`, `aide.html`, `js/`, `img/` et `modeles-a-importer/` par les nouveaux, **sans toucher à `gsaisie.json`, à `sauvegardes/` ni à `image/`** (vos données).
+
+**Bon à savoir** : n'utilisez pas la navigation privée, ouvrez un seul onglet à la fois, et faites régulièrement une **sauvegarde complète** (bouton « Données »). Les données de santé ne sont pas chiffrées : sur une clé USB, un chiffrement (BitLocker To Go, par exemple) est recommandé. Le détail est plus bas, et le mode d'emploi est dans `aide.html`.
+
 ---
 
 ## Utilisation (v6)
