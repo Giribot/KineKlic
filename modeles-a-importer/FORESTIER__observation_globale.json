@@ -1,0 +1,208 @@
+{
+ "groupe": {
+  "parent_titre": "Observation globale",
+  "titre": "Méthode Michèle Forestier (bilan du jeune enfant) – Observation globale",
+  "items": [
+   {
+    "libelle": "Vigilance et interaction",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Exploration de l'environnement pertinente"
+     },
+     {
+      "libelle": "Sourire réponse"
+     },
+     {
+      "libelle": "Bébé passif"
+     },
+     {
+      "libelle": "Pas d'entrée en contact"
+     }
+    ]
+   },
+   {
+    "libelle": "Observations dans les bras",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Observation sur le tapis",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Déformation crânienne",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Plagiocéphalie (score en commentaire)"
+     },
+     {
+      "libelle": "Brachycéphalie (score en commentaire)"
+     },
+     {
+      "libelle": "Dolichocéphalie"
+     },
+     {
+      "libelle": "Craniosténose"
+     }
+    ]
+   },
+   {
+    "libelle": "Tronc",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Scoliose"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Membres supérieurs – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Membres supérieurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pouce adductus"
+     },
+     {
+      "libelle": "Fracture de clavicule"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Membres inférieurs – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Membres inférieurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dysplasie de hanche"
+     },
+     {
+      "libelle": "Malpositions des pieds"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Poursuite oculaire spontanée – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Poursuite oculaire spontanée",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Limitée d'un côté"
+     }
+    ]
+   },
+   {
+    "libelle": "Stimulation auditive (réagit aux bruits) – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Stimulation auditive (réagit aux bruits)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

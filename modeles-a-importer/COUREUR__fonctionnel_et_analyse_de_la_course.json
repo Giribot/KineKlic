@@ -1,0 +1,284 @@
+{
+ "groupe": {
+  "parent_titre": "Fonctionnel et analyse de la course",
+  "titre": "Coureur à pied – Fonctionnel et analyse de la course",
+  "items": [
+   {
+    "libelle": "Squat bipodal (synthèse)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complet"
+     },
+     {
+      "libelle": "Partiel"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Squat bipodal douloureux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Squat unipodal (synthèse)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complet"
+     },
+     {
+      "libelle": "Partiel"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Squat unipodal douloureux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Saut bipodal",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complet"
+     },
+     {
+      "libelle": "Partiel"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Saut bipodal douloureux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Saut unipodal",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complet"
+     },
+     {
+      "libelle": "Partiel"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Saut unipodal douloureux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Squat bipodal (amplitude)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "EVA squat bipodal",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Squat unipodal (amplitude)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "EVA squat unipodal",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Cinématique frontale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pronation"
+     },
+     {
+      "libelle": "Supination"
+     },
+     {
+      "libelle": "Valgus dynamique"
+     },
+     {
+      "libelle": "Drop du bassin"
+     }
+    ]
+   },
+   {
+    "libelle": "Cinématique latérale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Attaque talon"
+     },
+     {
+      "libelle": "Attaque médio-pied"
+     },
+     {
+      "libelle": "Attaque avant-pied"
+     }
+    ]
+   },
+   {
+    "libelle": "Cadence de course",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 100.0,
+     "valeur_max": 220.0,
+     "pas": 1.0,
+     "unite": "pas/min"
+    }
+   },
+   {
+    "libelle": "Impact au sol",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Lourd"
+     },
+     {
+      "libelle": "Léger"
+     },
+     {
+      "libelle": "Moyen"
+     }
+    ]
+   },
+   {
+    "libelle": "Oscillations verticales",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avant"
+     },
+     {
+      "libelle": "Arrière"
+     },
+     {
+      "libelle": "Avant + arrière"
+     },
+     {
+      "libelle": "Droite"
+     },
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droite + gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques sur la course",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,663 @@
+{
+ "groupe": {
+  "parent_titre": "Examen de la main",
+  "titre": "Main (éléments spécifiques ; scores Cochin et QuickDASH fournis à part) – Examen de la main",
+  "items": [
+   {
+    "libelle": "Mobilité de la main (synthèse)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité du membre supérieur (synthèse)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Localisation de l'œdème (main)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Poignet"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Coude"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Épaule"
+     },
+     {
+      "libelle": "Membre supérieur entier"
+     }
+    ]
+   },
+   {
+    "libelle": "Problèmes sensitifs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Ankylose péri-articulaire"
+     },
+     {
+      "libelle": "Dysesthésies"
+     },
+     {
+      "libelle": "Hypoesthésies"
+     },
+     {
+      "libelle": "Paresthésies"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficits sensitifs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Cutanée thermique"
+     },
+     {
+      "libelle": "Cutanée douloureuse"
+     },
+     {
+      "libelle": "Cutanée tactile"
+     },
+     {
+      "libelle": "Proprioceptive"
+     },
+     {
+      "libelle": "Tactiles et proprioceptives"
+     },
+     {
+      "libelle": "Thermo-algiques"
+     }
+    ]
+   },
+   {
+    "libelle": "Opposition du pouce – DPPD du 2",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 120.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Opposition du pouce – DPPD du 3",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 120.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Opposition du pouce – DPPD du 4",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 120.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Opposition du pouce – DPPD du 5",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 120.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Opposition pouce-V possible (passif)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pouce – IPD du V"
+     },
+     {
+      "libelle": "Pouce – IPP du V"
+     },
+     {
+      "libelle": "Pouce – MP du V"
+     },
+     {
+      "libelle": "Pouce – pli palmaire du V"
+     }
+    ]
+   },
+   {
+    "libelle": "Opposition pouce-V possible (actif)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pouce – IPD du V"
+     },
+     {
+      "libelle": "Pouce – IPP du V"
+     },
+     {
+      "libelle": "Pouce – MP du V"
+     },
+     {
+      "libelle": "Pouce – pli palmaire du V"
+     }
+    ]
+   },
+   {
+    "libelle": "Angle d'écartement du pouce",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation spinale du pouce",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion MP du pouce",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension MP du pouce",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion IP du pouce",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension IP du pouce",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion IPD du II",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension IPD du II",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion IPP du II",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension IPP du II",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion MCP du II",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension MCP du II",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion IPD du III",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension IPD du III",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion IPP du III",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension IPP du III",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion MCP du III",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension MCP du III",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion IPD du IV",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension IPD du IV",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion IPP du IV",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension IPP du IV",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion MCP du IV",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension MCP du IV",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion IPD du V",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension IPD du V",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion IPP du V",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension IPP du V",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion MCP du V",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension MCP du V",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Contracture du poignet",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Grand palmaire"
+     },
+     {
+      "libelle": "Petit palmaire"
+     },
+     {
+      "libelle": "Cubital antérieur"
+     },
+     {
+      "libelle": "Cubital postérieur"
+     },
+     {
+      "libelle": "Premier radial"
+     },
+     {
+      "libelle": "Deuxième radial"
+     }
+    ]
+   },
+   {
+    "libelle": "Amyotrophie du poignet",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Grand palmaire"
+     },
+     {
+      "libelle": "Petit palmaire"
+     },
+     {
+      "libelle": "Cubital antérieur"
+     },
+     {
+      "libelle": "Cubital postérieur"
+     },
+     {
+      "libelle": "Premier radial"
+     },
+     {
+      "libelle": "Deuxième radial"
+     }
+    ]
+   }
+  ]
+ }
+}

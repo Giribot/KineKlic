@@ -1,0 +1,118 @@
+{
+ "groupe": {
+  "parent_titre": "Synthèse et traitement",
+  "titre": "Méthode McKenzie (cervical / thoracique / lombaire) – Synthèse et traitement",
+  "items": [
+   {
+    "libelle": "Éducation",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Thérapie mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Aide ergonomique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Principe d'extension",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Principe de flexion",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Principe latéral",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Classification provisoire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dérangement"
+     },
+     {
+      "libelle": "Dysfonction"
+     },
+     {
+      "libelle": "Postural"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Préférence directionnelle",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Postérieure"
+     },
+     {
+      "libelle": "Antérieure"
+     },
+     {
+      "libelle": "Latérale droite"
+     },
+     {
+      "libelle": "Latérale gauche"
+     },
+     {
+      "libelle": "Rotation"
+     }
+    ]
+   },
+   {
+    "libelle": "Localisation de la douleur",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

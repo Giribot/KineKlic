@@ -1,0 +1,154 @@
+{
+ "groupe": {
+  "parent_titre": "Équilibre, transferts et chutes",
+  "titre": "Gériatrie – Équilibre, transferts et chutes",
+  "items": [
+   {
+    "libelle": "Possibilités de transfert",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Assis-debout"
+     },
+     {
+      "libelle": "Couché-assis"
+     },
+     {
+      "libelle": "Fauteuil-lit"
+     },
+     {
+      "libelle": "Fauteuil-toilette"
+     },
+     {
+      "libelle": "Possible par la droite"
+     },
+     {
+      "libelle": "Possible par la gauche"
+     },
+     {
+      "libelle": "Se relève de chute"
+     }
+    ]
+   },
+   {
+    "libelle": "Appui unipodal (qualité)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     }
+    ]
+   },
+   {
+    "libelle": "Appui unipodal – durée (gériatrie, secondes)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (équilibre)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédent(s) de chute(s)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Nombre de chutes",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Conditions de chutes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Intérieur"
+     },
+     {
+      "libelle": "Extérieur"
+     },
+     {
+      "libelle": "Le jour"
+     },
+     {
+      "libelle": "La nuit"
+     }
+    ]
+   },
+   {
+    "libelle": "Réactions parachutes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Absentes"
+     },
+     {
+      "libelle": "Partielles"
+     },
+     {
+      "libelle": "Complètes"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (chutes)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Test de Fukuda – angle de spin (°)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "groupe": {
+  "parent_titre": "Fonction et objectifs",
+  "titre": "Coude (éléments spécifiques ; le reste via SOCLE) – Fonction et objectifs",
+  "items": [
+   {
+    "libelle": "Fonctions / gestes impossibles",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'habiller seul"
+     },
+     {
+      "libelle": "Manger seul"
+     },
+     {
+      "libelle": "Se laver seul"
+     },
+     {
+      "libelle": "Écrire"
+     },
+     {
+      "libelle": "Ouvrir un meuble haut"
+     },
+     {
+      "libelle": "Utiliser des objets lourds"
+     },
+     {
+      "libelle": "Utiliser des objets légers"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs (gestes du membre supérieur)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'habiller"
+     },
+     {
+      "libelle": "Enfiler un T-shirt"
+     },
+     {
+      "libelle": "Mettre ses chaussures"
+     },
+     {
+      "libelle": "Mettre une veste"
+     },
+     {
+      "libelle": "Ouvrir un meuble haut"
+     },
+     {
+      "libelle": "Se servir d'un couteau"
+     },
+     {
+      "libelle": "Se servir d'une carafe"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "groupe": {
+  "parent_titre": "Paralysie faciale – contexte, antécédents et sensibilité",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Paralysie faciale – contexte, antécédents et sensibilité",
+  "items": [
+   {
+    "libelle": "Arrêt de travail (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Côté(s) atteint(s) (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Droit"
+     },
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Bilatéral"
+     }
+    ]
+   },
+   {
+    "libelle": "Phase de la paralysie (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Flasque"
+     },
+     {
+      "libelle": "En cours de récupération"
+     },
+     {
+      "libelle": "Séquelles"
+     },
+     {
+      "libelle": "Hypertonies"
+     },
+     {
+      "libelle": "Syncinésies"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (anamnèse) (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Suivi dentaire (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En cours"
+     },
+     {
+      "libelle": "Récent"
+     },
+     {
+      "libelle": "À venir"
+     }
+    ]
+   },
+   {
+    "libelle": "Suivi ophtalmologique (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En cours"
+     },
+     {
+      "libelle": "Récent"
+     },
+     {
+      "libelle": "Traitement anti-sécheresse"
+     },
+     {
+      "libelle": "À prévoir"
+     }
+    ]
+   },
+   {
+    "libelle": "Syndrome neurologique (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédents médicaux (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédents familiaux (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédents chirurgicaux (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Questionnaire DN4 – résultat (paralysie faciale)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": "/10"
+    }
+   },
+   {
+    "libelle": "Zone du nerf ophtalmique (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyposensibilité"
+     },
+     {
+      "libelle": "Hypersensibilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Zone du nerf maxillaire (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyposensibilité"
+     },
+     {
+      "libelle": "Hypersensibilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Zone du nerf mandibulaire (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyposensibilité"
+     },
+     {
+      "libelle": "Hypersensibilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Zone du nerf du plexus cervical (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyposensibilité"
+     },
+     {
+      "libelle": "Hypersensibilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Zone du nerf frontal (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyposensibilité"
+     },
+     {
+      "libelle": "Hypersensibilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Zone du nerf lacrymal (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyposensibilité"
+     },
+     {
+      "libelle": "Hypersensibilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Zone du nerf sous-orbitaire (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyposensibilité"
+     },
+     {
+      "libelle": "Hypersensibilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Zone du nerf nasal interne (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyposensibilité"
+     },
+     {
+      "libelle": "Hypersensibilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Zone du nerf nasal externe (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyposensibilité"
+     },
+     {
+      "libelle": "Hypersensibilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Position de repos de la langue (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Fonctionnelle"
+     },
+     {
+      "libelle": "Dysfonctionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Déglutition (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Fonctionnelle"
+     },
+     {
+      "libelle": "Dysfonctionnelle"
+     }
+    ]
+   }
+  ]
+ }
+}

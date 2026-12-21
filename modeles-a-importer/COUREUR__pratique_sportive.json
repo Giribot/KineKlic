@@ -1,0 +1,205 @@
+{
+ "groupe": {
+  "parent_titre": "Pratique sportive",
+  "titre": "Coureur à pied – Pratique sportive",
+  "items": [
+   {
+    "libelle": "Années de course à pied",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 60.0,
+     "pas": 1.0,
+     "unite": "ans"
+    }
+   },
+   {
+    "libelle": "Distance habituelle par sortie",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 0.5,
+     "unite": "km"
+    }
+   },
+   {
+    "libelle": "Nombre de sorties hebdomadaires",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 14.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Meilleur temps au 10 km",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 20.0,
+     "valeur_max": 120.0,
+     "pas": 1.0,
+     "unite": "min"
+    }
+   },
+   {
+    "libelle": "Meilleur temps de course par distance",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Parcours habituel",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Route"
+     },
+     {
+      "libelle": "Nature"
+     },
+     {
+      "libelle": "Montagne"
+     },
+     {
+      "libelle": "Sable"
+     }
+    ]
+   },
+   {
+    "libelle": "Spécialité",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "3000"
+     },
+     {
+      "libelle": "5000"
+     },
+     {
+      "libelle": "Semi"
+     },
+     {
+      "libelle": "Marathon"
+     },
+     {
+      "libelle": "Trail"
+     },
+     {
+      "libelle": "Ultra"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres sports pratiqués",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Chaussures – indice de performance",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Niveau des chaussures",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Extrême"
+     },
+     {
+      "libelle": "Performance"
+     },
+     {
+      "libelle": "Régulier"
+     },
+     {
+      "libelle": "Occasionnel +"
+     },
+     {
+      "libelle": "Occasionnel -"
+     },
+     {
+      "libelle": "Non adaptées"
+     }
+    ]
+   },
+   {
+    "libelle": "Usure des chaussures",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Orthèse plantaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Semelle intérieure supplémentaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

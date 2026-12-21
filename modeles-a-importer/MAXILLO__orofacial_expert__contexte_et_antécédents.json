@@ -1,0 +1,270 @@
+{
+ "groupe": {
+  "parent_titre": "Oro-facial expert – contexte et antécédents",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Oro-facial expert – contexte et antécédents",
+  "items": [
+   {
+    "libelle": "Suivi paramédical (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Orthophoniste"
+     },
+     {
+      "libelle": "Podologue"
+     },
+     {
+      "libelle": "Ophtalmologue"
+     },
+     {
+      "libelle": "Orthoptiste"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Suivi dentaire (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En cours"
+     },
+     {
+      "libelle": "Récent"
+     },
+     {
+      "libelle": "À venir"
+     }
+    ]
+   },
+   {
+    "libelle": "Suivi ophtalmologique (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En cours"
+     },
+     {
+      "libelle": "Récent"
+     },
+     {
+      "libelle": "Traitement anti-sécheresse"
+     },
+     {
+      "libelle": "À prévoir"
+     }
+    ]
+   },
+   {
+    "libelle": "Parafonctions – succion (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pouce"
+     },
+     {
+      "libelle": "Doudou"
+     },
+     {
+      "libelle": "Doigt"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Bruxisme (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Diurne centré"
+     },
+     {
+      "libelle": "Nocturne centré"
+     },
+     {
+      "libelle": "Nocturne excentré"
+     }
+    ]
+   },
+   {
+    "libelle": "Mastication unilatérale (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres parafonctions (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Onychophagie"
+     },
+     {
+      "libelle": "Mordillement des lèvres"
+     },
+     {
+      "libelle": "Chewing-gums (> 1 par jour)"
+     }
+    ]
+   },
+   {
+    "libelle": "Manifestations faciales (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bruits articulaires"
+     },
+     {
+      "libelle": "Acouphènes"
+     },
+     {
+      "libelle": "Otalgies"
+     },
+     {
+      "libelle": "Oreille bouchée"
+     },
+     {
+      "libelle": "Manifestations linguales"
+     },
+     {
+      "libelle": "Manifestations pharyngées"
+     },
+     {
+      "libelle": "Larmoiements"
+     },
+     {
+      "libelle": "Douleurs sus- et rétro-orbitaires"
+     },
+     {
+      "libelle": "Céphalées / migraines"
+     },
+     {
+      "libelle": "Rhinorrhées"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédents médicaux (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédents familiaux (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédents chirurgicaux (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédents traumatiques (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Choc sur le menton"
+     },
+     {
+      "libelle": "Choc nasal"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Évaluation du rachis cervical (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleurs"
+     },
+     {
+      "libelle": "Limitations des mobilités"
+     },
+     {
+      "libelle": "Contractures musculaires"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur EVA (oro-facial)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Horaire de la douleur (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Matin"
+     },
+     {
+      "libelle": "Soir"
+     },
+     {
+      "libelle": "Diurne"
+     },
+     {
+      "libelle": "Nocturne"
+     }
+    ]
+   }
+  ]
+ }
+}

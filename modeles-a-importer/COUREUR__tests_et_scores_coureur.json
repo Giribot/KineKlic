@@ -1,0 +1,203 @@
+{
+ "groupe": {
+  "parent_titre": "Tests et scores (coureur)",
+  "titre": "Coureur à pied – Tests et scores (coureur)",
+  "items": [
+   {
+    "libelle": "Test de Hoffa (genou)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Hoffa (tendon d'Achille)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Critères d'Ottawa (genou)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleur à la palpation"
+     },
+     {
+      "libelle": "Douleur à la palpation de la tête de la fibula"
+     },
+     {
+      "libelle": "Incapacité de mise en charge post-blessure"
+     },
+     {
+      "libelle": "Incapacité de flexion à plus de 90°"
+     }
+    ]
+   },
+   {
+    "libelle": "Critères d'Ottawa (cheville)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleur à la palpation des 6 premiers cm de la malléole externe"
+     },
+     {
+      "libelle": "Douleur à la palpation des 6 premiers cm de la malléole médiale"
+     },
+     {
+      "libelle": "Incapacité de mise en charge immédiatement post-blessure"
+     },
+     {
+      "libelle": "Douleur à la palpation de la base du 5e métatarsien"
+     },
+     {
+      "libelle": "Douleur à la palpation de l'os naviculaire"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion plantaire en charge",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune douleur"
+     },
+     {
+      "libelle": "Douloureux"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Thomas",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Garrick",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "ASLR résisté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Lunge test",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Thessaly",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Noble",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Renne",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   }
+  ]
+ }
+}

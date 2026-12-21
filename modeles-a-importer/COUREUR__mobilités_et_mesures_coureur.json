@@ -1,0 +1,281 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités et mesures (coureur)",
+  "titre": "Coureur à pied – Mobilités et mesures (coureur)",
+  "items": [
+   {
+    "libelle": "Doigt-sol (coureur)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": -30.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Doigt-sol latéral (coureur)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": -30.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Flexion de hanche (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension de hanche (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction de hanche (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction de hanche (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale de hanche (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale de hanche (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extensibilité des ischio-jambiers – angle (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extensibilité des fléchisseurs de hanche (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion du genou (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du genou (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale du genou (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale du genou (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion de cheville (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension de cheville (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Éversion de cheville (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Inversion de cheville (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Supination de l'avant-pied (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pronation de l'avant-pied (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation interne de l'avant-pied (coureur)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   }
+  ]
+ }
+}

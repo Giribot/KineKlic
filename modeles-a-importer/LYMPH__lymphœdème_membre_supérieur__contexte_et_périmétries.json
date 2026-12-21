@@ -1,0 +1,266 @@
+{
+ "groupe": {
+  "parent_titre": "Lymphœdème membre supérieur – contexte et périmétries",
+  "titre": "Lymphœdème (membres inf. / sup. / cancer du sein) – Lymphœdème membre supérieur – contexte et périmétries",
+  "items": [
+   {
+    "libelle": "Chirurgies et traitements (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Chirurgie axillaire"
+     },
+     {
+      "libelle": "Chirurgie mammaire"
+     }
+    ]
+   },
+   {
+    "libelle": "Date d'apparition du lymphœdème (membre sup., jj/mm/aaaa)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Lymphœdème primaire ou secondaire (membre sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Primaire"
+     },
+     {
+      "libelle": "Secondaire"
+     }
+    ]
+   },
+   {
+    "libelle": "Périmètre du bras à +15 cm du coude (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 70.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du bras à +10 cm du coude (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 70.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du bras à +5 cm du coude (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 70.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du coude (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de l'avant-bras à -5 cm du coude (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de l'avant-bras à +15 cm du poignet (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de l'avant-bras à +10 cm du poignet (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de l'avant-bras à +5 cm du poignet (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du poignet (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 8.0,
+     "valeur_max": 40.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre palmaire (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 40.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de la main – métacarpes (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 40.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de la main – doigts (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 40.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du pouce (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 3.0,
+     "valeur_max": 15.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre IPP du II (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 3.0,
+     "valeur_max": 15.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre IPP du III (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 3.0,
+     "valeur_max": 15.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre IPP du IV (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 3.0,
+     "valeur_max": 15.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre IPP du V (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 3.0,
+     "valeur_max": 15.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   }
+  ]
+ }
+}

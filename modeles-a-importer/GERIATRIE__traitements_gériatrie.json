@@ -1,0 +1,298 @@
+{
+ "groupe": {
+  "parent_titre": "Traitements (gériatrie)",
+  "titre": "Gériatrie – Traitements (gériatrie)",
+  "items": [
+   {
+    "libelle": "Techniques de base (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Massage"
+     },
+     {
+      "libelle": "Physiothérapie"
+     },
+     {
+      "libelle": "Techniques mobilisatrices"
+     },
+     {
+      "libelle": "Renforcement musculaire"
+     },
+     {
+      "libelle": "Extensibilité musculaire"
+     },
+     {
+      "libelle": "Travail fonctionnel"
+     },
+     {
+      "libelle": "Rééducation neuro-musculaire"
+     },
+     {
+      "libelle": "Rééducation proprioceptive"
+     },
+     {
+      "libelle": "Éducation et conseils"
+     }
+    ]
+   },
+   {
+    "libelle": "Exercices spécifiques personne âgée",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Équilibration posturale classique"
+     },
+     {
+      "libelle": "Équilibration posturale dynamique"
+     },
+     {
+      "libelle": "Dissociation des ceintures"
+     },
+     {
+      "libelle": "Coordination motrice"
+     },
+     {
+      "libelle": "Renforcement de la force musculaire des membres inférieurs"
+     },
+     {
+      "libelle": "Amélioration de la longueur et de la hauteur du pas"
+     },
+     {
+      "libelle": "Apprentissage du relevé du sol"
+     }
+    ]
+   },
+   {
+    "libelle": "Exercices de marche (base)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Marche sur une ligne"
+     },
+     {
+      "libelle": "Marche de part et d'autre de la ligne"
+     },
+     {
+      "libelle": "Marche en levant les genoux"
+     },
+     {
+      "libelle": "Marche sur tapis mou"
+     },
+     {
+      "libelle": "Marche sur la pointe des pieds"
+     },
+     {
+      "libelle": "Marche sur les talons"
+     },
+     {
+      "libelle": "Arrêts, départs, demi-tours, changements de direction"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilisations (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mobilisations passives"
+     },
+     {
+      "libelle": "Mobilisations actives"
+     },
+     {
+      "libelle": "Mobilisations activo-passives"
+     },
+     {
+      "libelle": "Mobilisations spécifiques"
+     },
+     {
+      "libelle": "Postures"
+     },
+     {
+      "libelle": "Tractions axiales"
+     },
+     {
+      "libelle": "Contracté-relâché"
+     }
+    ]
+   },
+   {
+    "libelle": "Étirements (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Étirements musculaires"
+     },
+     {
+      "libelle": "Stretching"
+     },
+     {
+      "libelle": "Auto-étirements"
+     }
+    ]
+   },
+   {
+    "libelle": "Exercices de marche complémentaires",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Marche silencieuse (éviter l'escamotage)"
+     },
+     {
+      "libelle": "Marche avant, arrière, latérale"
+     },
+     {
+      "libelle": "Passage d'obstacles"
+     },
+     {
+      "libelle": "Cerceaux"
+     },
+     {
+      "libelle": "Plans inclinés"
+     },
+     {
+      "libelle": "Plateau de Freeman"
+     },
+     {
+      "libelle": "Parcours extérieurs, terrains variés"
+     }
+    ]
+   },
+   {
+    "libelle": "Physiothérapie (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Électro-antalgique"
+     },
+     {
+      "libelle": "Électrostimulation musculaire"
+     },
+     {
+      "libelle": "Cryothérapie"
+     },
+     {
+      "libelle": "Thermothérapie"
+     },
+     {
+      "libelle": "Ultrasons"
+     },
+     {
+      "libelle": "Ondes de choc"
+     },
+     {
+      "libelle": "Pressothérapie"
+     },
+     {
+      "libelle": "Balnéothérapie"
+     }
+    ]
+   },
+   {
+    "libelle": "Contre la douleur et l'œdème (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bandage compressif"
+     },
+     {
+      "libelle": "Contention adhésive"
+     },
+     {
+      "libelle": "Orthèse semi-rigide"
+     },
+     {
+      "libelle": "Cryothérapie (œdème)"
+     },
+     {
+      "libelle": "Massage antalgique"
+     },
+     {
+      "libelle": "Pressothérapie (œdème)"
+     },
+     {
+      "libelle": "DLM"
+     },
+     {
+      "libelle": "Basses fréquences"
+     },
+     {
+      "libelle": "Autres techniques"
+     }
+    ]
+   },
+   {
+    "libelle": "Reprogrammation neuro-musculaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Stimulation éversion / inversion"
+     },
+     {
+      "libelle": "Travail global"
+     },
+     {
+      "libelle": "Exercices fonctionnels"
+     },
+     {
+      "libelle": "Travail statique"
+     },
+     {
+      "libelle": "Travail dynamique"
+     },
+     {
+      "libelle": "Travail proprioceptif"
+     },
+     {
+      "libelle": "Travail sur plan incliné"
+     },
+     {
+      "libelle": "Autres exercices RNM"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres traitements (gériatrie)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "À noter (observations)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

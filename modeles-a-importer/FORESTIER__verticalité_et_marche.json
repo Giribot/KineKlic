@@ -1,0 +1,623 @@
+{
+ "groupe": {
+  "parent_titre": "Verticalité et marche",
+  "titre": "Méthode Michèle Forestier (bilan du jeune enfant) – Verticalité et marche",
+  "items": [
+   {
+    "libelle": "S'installe assis seul",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À partir du plat dos"
+     },
+     {
+      "libelle": "En passage assis latéral à droite"
+     },
+     {
+      "libelle": "En passage assis latéral à gauche"
+     },
+     {
+      "libelle": "À partir de la position sur le côté à droite"
+     },
+     {
+      "libelle": "À partir de la position sur le côté à gauche"
+     },
+     {
+      "libelle": "À partir du 4 pattes par la droite"
+     },
+     {
+      "libelle": "À partir du 4 pattes par la gauche"
+     },
+     {
+      "libelle": "En grand écart à partir du plat ventre"
+     },
+     {
+      "libelle": "En W uniquement"
+     }
+    ]
+   },
+   {
+    "libelle": "Installation assise – spontanéité",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Spontanéité"
+     },
+     {
+      "libelle": "Absence de spontanéité"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire sur la qualité de l'installation assise",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Commentaire sur ce qui gêne l'installation assise",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Sortie de la position assise",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Par la droite"
+     },
+     {
+      "libelle": "Par la gauche"
+     },
+     {
+      "libelle": "Par l'avant"
+     },
+     {
+      "libelle": "Bloqué assis"
+     },
+     {
+      "libelle": "Spontanéité à droite"
+     },
+     {
+      "libelle": "Absence de spontanéité à droite"
+     },
+     {
+      "libelle": "Spontanéité à gauche"
+     },
+     {
+      "libelle": "Absence de spontanéité à gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire sur la qualité de la sortie assise",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Commentaire sur ce qui gêne la sortie assise",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Qualité du maintien en position assise",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Qualité de la position assis-talon avec appui",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Stratégie pour sortir de la position assis-talon avec appui",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Qualité de la position à genoux dressés avec appui",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Stratégie pour sortir de la position à genoux dressés",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Déplacement sur les fesses",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Type de déplacement sur les fesses",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "S'installe seul debout",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "En chevalier servant à droite"
+     },
+     {
+      "libelle": "En chevalier servant à gauche"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     },
+     {
+      "libelle": "Les 2 pieds simultanément"
+     },
+     {
+      "libelle": "Par traction des MS"
+     },
+     {
+      "libelle": "Malposition du pied droit"
+     },
+     {
+      "libelle": "Malposition du pied gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaires sur la qualité de l'installation debout",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Se met debout avec appui sur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Support bas horizontal"
+     },
+     {
+      "libelle": "Support haut horizontal"
+     },
+     {
+      "libelle": "Support vertical"
+     },
+     {
+      "libelle": "À partir du sol"
+     }
+    ]
+   },
+   {
+    "libelle": "Maintien de la position debout",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec appui horizontal"
+     },
+     {
+      "libelle": "Avec appui vertical"
+     },
+     {
+      "libelle": "Avec appui du tronc"
+     },
+     {
+      "libelle": "Sans appui"
+     },
+     {
+      "libelle": "Membres inférieurs relâchés et mobiles"
+     },
+     {
+      "libelle": "Membres inférieurs verrouillés (genoux)"
+     },
+     {
+      "libelle": "Pieds en position physiologique"
+     },
+     {
+      "libelle": "Pieds mal positionnés"
+     },
+     {
+      "libelle": "Joue en position debout"
+     },
+     {
+      "libelle": "Ne joue pas en position debout"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaires sur la qualité de la position debout",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Sortie de la position debout",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En chevalier servant à droite"
+     },
+     {
+      "libelle": "En chevalier servant à gauche"
+     },
+     {
+      "libelle": "Accroupissement"
+     },
+     {
+      "libelle": "Se laisse tomber"
+     },
+     {
+      "libelle": "Bloqué debout"
+     }
+    ]
+   },
+   {
+    "libelle": "Sortie du debout à partir d'un support",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Horizontal"
+     },
+     {
+      "libelle": "Vertical"
+     },
+     {
+      "libelle": "Mobile"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire sur la qualité de la sortie du debout",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Escalade les escaliers",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Monte avec aide"
+     },
+     {
+      "libelle": "Monte seul symétrie"
+     },
+     {
+      "libelle": "Monte seul absence de symétrie (préciser en commentaire)"
+     },
+     {
+      "libelle": "Descend avec aide"
+     },
+     {
+      "libelle": "Descend seul symétrie"
+     },
+     {
+      "libelle": "Descend seul absence de symétrie (préciser en commentaire)"
+     }
+    ]
+   },
+   {
+    "libelle": "Déplacement latéral le long d'un support horizontal",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrie"
+     },
+     {
+      "libelle": "Asymétrie"
+     }
+    ]
+   },
+   {
+    "libelle": "Passage de l'angle",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrie"
+     },
+     {
+      "libelle": "Asymétrie"
+     }
+    ]
+   },
+   {
+    "libelle": "Passe d'un support à un autre",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrie"
+     },
+     {
+      "libelle": "Asymétrie"
+     }
+    ]
+   },
+   {
+    "libelle": "Se déplace le long d'un support vertical",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrie"
+     },
+     {
+      "libelle": "Asymétrie"
+     }
+    ]
+   },
+   {
+    "libelle": "Se déplace avec un support qui glisse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Change de direction"
+     },
+     {
+      "libelle": "Ne change pas de direction"
+     },
+     {
+      "libelle": "Recule"
+     }
+    ]
+   },
+   {
+    "libelle": "Se déplace avec un support qui roule",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Change de direction"
+     },
+     {
+      "libelle": "Ne change pas de direction"
+     },
+     {
+      "libelle": "Recule"
+     }
+    ]
+   },
+   {
+    "libelle": "Se met debout au milieu de la pièce",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Investit l'espace en marchant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaires sur les déplacements debout",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Commentaires sur la qualité de la marche",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Canapé",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Monte sur le canapé"
+     },
+     {
+      "libelle": "Ne monte pas sur le canapé"
+     },
+     {
+      "libelle": "Descend du canapé en se retournant"
+     },
+     {
+      "libelle": "Ne descend pas du canapé"
+     }
+    ]
+   },
+   {
+    "libelle": "Chaise",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'installe seul sur une chaise symétrie"
+     },
+     {
+      "libelle": "S'installe seul sur une chaise absence de symétrie"
+     },
+     {
+      "libelle": "Ne s'installe pas seul sur une chaise"
+     },
+     {
+      "libelle": "Descend seul d'une chaise symétrie"
+     },
+     {
+      "libelle": "Descend seul d'une chaise absence de symétrie"
+     },
+     {
+      "libelle": "Ne descend pas seul d'une chaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Enjambement",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Enjambe un banc"
+     },
+     {
+      "libelle": "N'enjambe pas un banc"
+     },
+     {
+      "libelle": "Enjambe une poutre"
+     },
+     {
+      "libelle": "N'enjambe pas une poutre"
+     },
+     {
+      "libelle": "S'installe seul – symétrie"
+     },
+     {
+      "libelle": "S'installe seul – absence de symétrie"
+     },
+     {
+      "libelle": "Sort seul – symétrie"
+     },
+     {
+      "libelle": "Sort seul – absence de symétrie"
+     }
+    ]
+   }
+  ]
+ }
+}

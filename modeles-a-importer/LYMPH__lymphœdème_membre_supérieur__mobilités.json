@@ -1,0 +1,464 @@
+{
+ "groupe": {
+  "parent_titre": "Lymphœdème membre supérieur – mobilités",
+  "titre": "Lymphœdème (membres inf. / sup. / cancer du sein) – Lymphœdème membre supérieur – mobilités",
+  "items": [
+   {
+    "libelle": "Mobilité de l'épaule (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité du coude (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité du poignet (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité de la main (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité du membre supérieur (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion de l'épaule (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension de l'épaule (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction de l'épaule (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction de l'épaule (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale R1 de l'épaule (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale R1 de l'épaule (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale R2 de l'épaule à 90° d'abduction (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale R2 de l'épaule à 90° d'abduction (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction horizontale de l'épaule (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction horizontale de l'épaule (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion du coude (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du coude (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pronation de l'avant-bras (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Supination de l'avant-bras (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion du poignet (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du poignet (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pronation du poignet (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Supination du poignet (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction du poignet (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction du poignet (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pouce – rotation spinale (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pouce – angle d'écartement (lymphœdème sup.)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pouce – opposition (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "DPPD du 2 (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "DPPD du 3 (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "DPPD du 4 (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "DPPD du 5 (lymphœdème sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   }
+  ]
+ }
+}

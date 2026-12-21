@@ -1,0 +1,291 @@
+{
+ "groupe": {
+  "parent_titre": "Anamnèse",
+  "titre": "Méthode McKenzie (cervical / thoracique / lombaire) – Anamnèse",
+  "items": [
+   {
+    "libelle": "Niveau d'invalidité",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Symptômes actuels",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Symptômes depuis (jours)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Évolution des symptômes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'améliorent"
+     },
+     {
+      "libelle": "Stationnaires"
+     },
+     {
+      "libelle": "Se détériorent"
+     }
+    ]
+   },
+   {
+    "libelle": "Symptômes constants",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Main"
+     }
+    ]
+   },
+   {
+    "libelle": "Symptômes intermittents",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Main"
+     }
+    ]
+   },
+   {
+    "libelle": "Fonctions empirées",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Penché"
+     },
+     {
+      "libelle": "Assis"
+     },
+     {
+      "libelle": "Se lever"
+     },
+     {
+      "libelle": "Station debout"
+     },
+     {
+      "libelle": "Tourner la tête"
+     }
+    ]
+   },
+   {
+    "libelle": "Moments empirés",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Matin"
+     },
+     {
+      "libelle": "Journée"
+     },
+     {
+      "libelle": "Soir"
+     },
+     {
+      "libelle": "Nuit"
+     }
+    ]
+   },
+   {
+    "libelle": "Fonctions améliorées",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Marche"
+     },
+     {
+      "libelle": "Allongé"
+     },
+     {
+      "libelle": "Mouvement"
+     },
+     {
+      "libelle": "Repos"
+     }
+    ]
+   },
+   {
+    "libelle": "Sommeil perturbé",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Toujours"
+     },
+     {
+      "libelle": "Parfois"
+     },
+     {
+      "libelle": "Jamais"
+     }
+    ]
+   },
+   {
+    "libelle": "Position la nuit",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Décubitus"
+     },
+     {
+      "libelle": "Procubitus"
+     },
+     {
+      "libelle": "Côté gauche"
+     },
+     {
+      "libelle": "Côté droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Literie",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dure"
+     },
+     {
+      "libelle": "Moyenne"
+     },
+     {
+      "libelle": "Molle"
+     }
+    ]
+   },
+   {
+    "libelle": "Épisodes antérieurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun"
+     },
+     {
+      "libelle": "1 à 5"
+     },
+     {
+      "libelle": "6 à 9"
+     },
+     {
+      "libelle": "10 ou plus"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur lors de",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Toux"
+     },
+     {
+      "libelle": "Éternuement"
+     },
+     {
+      "libelle": "Effort"
+     }
+    ]
+   },
+   {
+    "libelle": "Signaux d'alerte",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleur nocturne"
+     },
+     {
+      "libelle": "Perte de poids inattendue"
+     },
+     {
+      "libelle": "Accident"
+     },
+     {
+      "libelle": "Chirurgie récente"
+     }
+    ]
+   },
+   {
+    "libelle": "Contraintes mécaniques au travail et aux loisirs",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

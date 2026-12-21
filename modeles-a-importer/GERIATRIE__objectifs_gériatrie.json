@@ -1,0 +1,150 @@
+{
+ "groupe": {
+  "parent_titre": "Objectifs (gériatrie)",
+  "titre": "Gériatrie – Objectifs (gériatrie)",
+  "items": [
+   {
+    "libelle": "Agir contre (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "La douleur"
+     },
+     {
+      "libelle": "La raideur articulaire"
+     },
+     {
+      "libelle": "La raideur musculaire"
+     },
+     {
+      "libelle": "La déformation orthopédique"
+     },
+     {
+      "libelle": "Les anomalies de ventilation"
+     },
+     {
+      "libelle": "Les défauts de circulation"
+     },
+     {
+      "libelle": "L'œdème"
+     }
+    ]
+   },
+   {
+    "libelle": "Améliorer (gériatrie I)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mobilité articulaire"
+     },
+     {
+      "libelle": "Force musculaire"
+     },
+     {
+      "libelle": "Autonomie"
+     },
+     {
+      "libelle": "Capacités AVQ"
+     },
+     {
+      "libelle": "Montée d'escaliers"
+     },
+     {
+      "libelle": "Vitesse de marche"
+     },
+     {
+      "libelle": "Passage d'obstacles"
+     }
+    ]
+   },
+   {
+    "libelle": "Améliorer (gériatrie II)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Équilibre"
+     },
+     {
+      "libelle": "Capacités motrices"
+     },
+     {
+      "libelle": "Capacités de transfert"
+     },
+     {
+      "libelle": "Attitude statique"
+     },
+     {
+      "libelle": "Attitude dynamique"
+     },
+     {
+      "libelle": "Périmètre de déplacements"
+     },
+     {
+      "libelle": "Endurance"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs fonctionnels (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Améliorer les capacités fonctionnelles"
+     },
+     {
+      "libelle": "Amélioration de l'équilibre"
+     },
+     {
+      "libelle": "Gain proprioceptif"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs fonctionnels – lutter contre",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Les vertiges"
+     },
+     {
+      "libelle": "L'anxiété"
+     },
+     {
+      "libelle": "Les troubles locomoteurs"
+     },
+     {
+      "libelle": "Les acouphènes"
+     },
+     {
+      "libelle": "Réduire les risques de chutes"
+     },
+     {
+      "libelle": "Améliorer la qualité de vie"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs (gériatrie)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

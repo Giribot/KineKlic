@@ -1,0 +1,88 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités par articulation",
+  "titre": "Mobilités – Poignet",
+  "items": [
+   {
+    "libelle": "Mobilité globale – Poignet",
+    "type_code": "choix",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion – Poignet (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 80,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension – Poignet (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 70,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Inclinaison radiale – Poignet (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 25,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Inclinaison ulnaire – Poignet (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 45,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Remarques mobilité – Poignet",
+    "type_code": "texte",
+    "tags": "mobilite,articulation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

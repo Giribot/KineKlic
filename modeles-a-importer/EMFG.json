@@ -1,0 +1,4943 @@
+{
+ "groupe": {
+  "parent_titre": "Équilibre et transferts",
+  "titre": "EMFG – Mesure de la fonction motrice globale (GMFM-88/66)",
+  "items": [
+   {
+    "libelle": "EMFG-88 (GMFM-88) – sans aides techniques",
+    "type_code": "score",
+    "tags": "EMFG,GMFM,paralysie cérébrale,annexe",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "pourcentage",
+     "formule": "moyenne : A, B, C, D, E",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "EMFG / GMFM-88 (Gross Motor Function Measure) : mesure de la fonction motrice globale de l'enfant paralysé cérébral (88 items, 5 rubriques A à E). Conçue pour mesurer le CHANGEMENT chez un même enfant, pas pour comparer des enfants.\n\nCOMMENT REMPLIR\nPour chaque item, appliquer les consignes de cotation du manuel GMFM, puis choisir : accomplit (3), accomplit partiellement (2), ébauche (1), n'ébauche pas (0), ou « NT – non testé ». Un item non coté compte 0. Les items marqués ★ forment l'EMFG-66.\nPassation sans aides techniques / orthèses (item « EMFG-88 »), puis éventuellement avec aides (item « EMFG-88 avec aides »). Préciser dans les items voisins le niveau GMFCS, les aides et orthèses utilisées et les conditions d'examen.\n\nCALCUL (automatique)\nPour chaque rubrique : somme des points ÷ (3 × nombre d'items testés), en %. Les items NT sont exclus du dénominateur ; un item non coté compte 0. Le score total EMFG-88 est la MOYENNE des pourcentages des 5 rubriques (A à E). La ligne « EMFG-66 » est la somme brute des items ★ en % du maximum : le score EMFG-66 définitif s'obtient avec le logiciel GMAE (à saisir dans l'item « EMFG-66 : score GMAE »).\n\nSeuils d'interprétation du total (lus par l'application) :\nscore <= 0 : aucun item ébauché\nscore > 0 : acquisition très limitée\nscore >= 20 : acquisition limitée\nscore >= 40 : acquisition intermédiaire\nscore >= 60 : bonne acquisition, maîtrise encore partielle\nscore >= 80 : très bonne maîtrise, il reste peu d'items à acquérir\nscore >= 99.95 : maîtrise complète\n\nSource : Russell D.J. et al., Gross Motor Function Measure (GMFM-88 et GMFM-66), Mac Keith Press ; traduction française EMFG. Libellés des items repris de la grille EMFG fournie par le kinésithérapeute."
+    },
+    "questions": [
+     {
+      "libelle": "Tourne la tête en gardant les extrémités symétriques  [Décubitus dorsal, tête en ligne médiane]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Amène les mains en ligne médiane, doigts qui se touchent  [Décubitus dorsal]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Soulève la tête à 45°  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Fléchit la hanche et le genou D dans toute l'amplitude  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Fléchit la hanche et le genou G dans toute l'amplitude  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Tend le membre supérieur D, la main franchit la ligne médiane en direction d'un jouet  [Décubitus dorsal]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Tend le membre supérieur G, la main franchit la ligne médiane en direction d'un jouet  [Décubitus dorsal]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se retourne en décubitus ventral en passant par le côté D  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se retourne en décubitus ventral en passant par le côté G  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève la tête droite  [Décubitus ventral]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève la tête droite, coude en extension, poitrine décollée du sol  [Décubitus ventral en appui sur les avant-bras]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Poids du corps sur l'avant-bras D, tend complètement le M.S. opposé vers l'avant  [Décubitus ventral en appui sur les avant-bras]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Poids du corps sur l'avant-bras G, tend complètement le M.S. opposé vers l'avant  [Décubitus ventral en appui sur les avant-bras]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se retourne en décubitus dorsal en passant par le côté D  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se retourne en décubitus dorsal en passant par le côté G  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Pivote à D sur 90° en se servant de ses extrémités  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Pivote à G sur 90° en se servant de ses extrémités  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se tire jusqu'à la position assise avec contrôle de la tête  [Décubitus dorsal, mains tenues par l'examinateur]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se tourne sur le côté D, atteint la position assise  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se tourne sur le côté G, atteint la position assise  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève la tête droite, maintient la position 3 secondes  [Assis sur tapis, soutenu au niveau du thorax par le thérapeute]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève la tête en ligne médiane, maintient la position 10 secondes  [Assis sur tapis, soutenu au niveau du thorax par le thérapeute]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position 5 secondes  [Assis sur tapis, membre(s) supérieur(s) en appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position sans appui des membres supérieurs, 3 secondes  [Assis sur tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se penche en avant, touche le jouet, se redresse sans appui des M.S.  [Assis sur tapis, un petit jouet devant lui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Touche un jouet placé à 45° derrière son côté D, puis revient au point de départ  [Assis sur tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Touche un jouet placé à 45° derrière son côté G, puis revient au point de départ  [Assis sur tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, sans appui des membres supérieurs, 5 secondes  [Assis latéral D]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, sans appui des membres supérieurs, 5 secondes  [Assis latéral G]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se couche en décubitus ventral avec contrôle du mouvement  [Assis sur tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le 4 points d'appui en passant par la D  [Assis sur tapis, pieds en avant]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le 4 points d'appui en passant par la G  [Assis sur tapis, pieds en avant]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Pivote sur 90° sans l'aide des membres supérieurs  [Assis sur tapis]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, membres supérieurs et pieds libres, 10 secondes  [Assis sur un banc]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position assise sur un petit banc  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position assise sur un petit banc  [Au sol]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position assise sur un grand banc  [Au sol]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Rampe en avant sur 1 m 80  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient le poids du corps sur les mains et les genoux 10 secondes  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position assise, sans appui des membres supérieurs  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le 4 points d'appui, poids du corps sur les mains et les genoux  [Décubitus ventral]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Tend le membre supérieur D en avant, la main au-dessus du niveau de l'épaule  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Tend le membre supérieur G en avant, la main au-dessus du niveau de l'épaule  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Avance à 4 pattes ou par à-coups sur 1 m 80  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Avance à 4 pattes avec mouvements alternés sur 1 m 80  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Monte 4 marches sur les mains et les genoux/pieds  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Descend en arrière 4 marches sur les mains et les genoux/pieds  [4 points d'appui]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se met à genoux en s'aidant des M.S. puis maintient la position, sans appui des M.S., 10 secondes  [Assis sur le tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le chevalier servant, genou G en avant, en s'aidant des M.S. puis maintient la position sans appui des M.S., 10 secondes  [À genoux]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le chevalier servant, genou D en avant, en s'aidant des M.S. puis maintient la position sans appui des M.S., 10 secondes  [À genoux]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Avance de 10 pas sur les genoux, sans appui des membres supérieurs  [À genoux]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se hisse debout en se tenant à un grand banc  [Au sol]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, sans appui des membres supérieurs, 3 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "En se tenant à un grand banc d'une main, lève le pied D, 3 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "En se tenant à un grand banc d'une main, lève le pied G, 3 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, sans appui des membres supérieurs, 20 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève le pied G, sans appui des membres supérieurs, 10 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève le pied D, sans appui des membres supérieurs, 10 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la station debout sans s'aider des membres supérieurs  [Assis sur un petit banc]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la station debout en passant par le chevalier servant, genou G en avant, sans s'aider des M.S.  [À genoux]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la station debout en passant par le chevalier servant, genou D en avant, sans s'aider des M.S.  [À genoux]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se baisse jusqu'à la position assise au sol avec contrôle des mouvements, sans appui des M.S.  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position accroupie, sans appui des membres supérieurs  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Ramasse un objet au sol, sans appui des membres supérieurs, revient en station debout  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se déplace latéralement, 5 pas sur la D  [Debout, 2 mains sur un grand banc]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se déplace latéralement, 5 pas sur la G  [Debout, 2 mains sur un grand banc]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant  [Debout, 2 mains tenues]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant  [Debout, 1 main tenue]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant, s'arrête, tourne de 180°, revient  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en arrière  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant en portant un gros objet des 2 mains  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche en avant 10 pas enchaînés entre 2 lignes parallèles espacées de 20 cm  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche en avant 10 pas enchaînés sur une ligne droite large de 2 cm  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Enjambe un bâton à hauteur de genou, en commençant par le pied D  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Enjambe un bâton à hauteur de genou, en commençant par le pied G  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Court sur 4 m 50, s'arrête puis revient  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Donne un coup de pied dans un ballon avec le pied D  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Donne un coup de pied dans un ballon avec le pied G  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute 30 cm en hauteur, les deux pieds simultanément  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute en avant 30 cm, les deux pieds simultanément  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute à cloche-pied sur le pied D 10 fois à l'intérieur d'un cercle de 60 cm  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute à cloche-pied sur le pied G 10 fois à l'intérieur d'un cercle de 60 cm  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Monte 4 marches en se tenant à une rampe, en alternant ses pas  [Debout en se tenant à une rampe]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Descend 4 marches en se tenant à une rampe, en alternant ses pas  [Debout en se tenant à une rampe]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Monte 4 marches, en alternant ses pas  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Descend 4 marches, en alternant ses pas  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute de la marche, les deux pieds simultanément  [Debout sur une marche de 15 cm de haut]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "A. Couché et retournements",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ]
+     },
+     {
+      "libelle": "B. Position assise",
+      "questions": [
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36
+      ]
+     },
+     {
+      "libelle": "C. Quatre pattes et à genoux",
+      "questions": [
+       37,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49,
+       50
+      ]
+     },
+     {
+      "libelle": "D. Station debout",
+      "questions": [
+       51,
+       52,
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59,
+       60,
+       61,
+       62,
+       63
+      ]
+     },
+     {
+      "libelle": "E. Marche, course et saut",
+      "questions": [
+       64,
+       65,
+       66,
+       67,
+       68,
+       69,
+       70,
+       71,
+       72,
+       73,
+       74,
+       75,
+       76,
+       77,
+       78,
+       79,
+       80,
+       81,
+       82,
+       83,
+       84,
+       85,
+       86,
+       87
+      ]
+     },
+     {
+      "libelle": "EMFG-66 (items ★, % de la somme brute)",
+      "questions": [
+       1,
+       5,
+       6,
+       9,
+       17,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       29,
+       30,
+       31,
+       33,
+       34,
+       35,
+       36,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       47,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59,
+       60,
+       61,
+       62,
+       63,
+       64,
+       65,
+       66,
+       67,
+       68,
+       69,
+       70,
+       71,
+       72,
+       73,
+       74,
+       75,
+       76,
+       77,
+       78,
+       79,
+       80,
+       81,
+       82,
+       83,
+       84,
+       85,
+       86,
+       87
+      ]
+     }
+    ]
+   },
+   {
+    "libelle": "EMFG – Niveau de sévérité GMFCS",
+    "type_code": "choix",
+    "tags": "EMFG,GMFM",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Niveau I : marche sans restriction, limitation des habiletés motrices avancées"
+     },
+     {
+      "libelle": "Niveau II : marche sans aide technique, limitations en extérieur et dans la communauté"
+     },
+     {
+      "libelle": "Niveau III : marche avec aide technique ; fauteuil roulant pour les longues distances"
+     },
+     {
+      "libelle": "Niveau IV : mobilité autonome limitée, fauteuil (souvent motorisé) à l'extérieur"
+     },
+     {
+      "libelle": "Niveau V : mobilité très limitée, même avec technologies d'assistance"
+     }
+    ]
+   },
+   {
+    "libelle": "EMFG – Conditions d'examen (salle, heure, vêtements, personnes présentes)",
+    "type_code": "texte",
+    "tags": "EMFG,GMFM",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EMFG-88 (GMFM-88) – avec aides techniques / orthèses (facultatif)",
+    "type_code": "score",
+    "tags": "EMFG,GMFM,paralysie cérébrale,annexe",
+    "bilateral": 0,
+    "masque_express": 1,
+    "parametre": {
+     "calcul": "pourcentage",
+     "formule": "moyenne : A, B, C, D, E",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "EMFG / GMFM-88 (Gross Motor Function Measure) : mesure de la fonction motrice globale de l'enfant paralysé cérébral (88 items, 5 rubriques A à E). Conçue pour mesurer le CHANGEMENT chez un même enfant, pas pour comparer des enfants.\n\nCOMMENT REMPLIR\nPour chaque item, appliquer les consignes de cotation du manuel GMFM, puis choisir : accomplit (3), accomplit partiellement (2), ébauche (1), n'ébauche pas (0), ou « NT – non testé ». Un item non coté compte 0. Les items marqués ★ forment l'EMFG-66.\nPassation sans aides techniques / orthèses (item « EMFG-88 »), puis éventuellement avec aides (item « EMFG-88 avec aides »). Préciser dans les items voisins le niveau GMFCS, les aides et orthèses utilisées et les conditions d'examen.\n\nCALCUL (automatique)\nPour chaque rubrique : somme des points ÷ (3 × nombre d'items testés), en %. Les items NT sont exclus du dénominateur ; un item non coté compte 0. Le score total EMFG-88 est la MOYENNE des pourcentages des 5 rubriques (A à E). La ligne « EMFG-66 » est la somme brute des items ★ en % du maximum : le score EMFG-66 définitif s'obtient avec le logiciel GMAE (à saisir dans l'item « EMFG-66 : score GMAE »).\n\nSeuils d'interprétation du total (lus par l'application) :\nscore <= 0 : aucun item ébauché\nscore > 0 : acquisition très limitée\nscore >= 20 : acquisition limitée\nscore >= 40 : acquisition intermédiaire\nscore >= 60 : bonne acquisition, maîtrise encore partielle\nscore >= 80 : très bonne maîtrise, il reste peu d'items à acquérir\nscore >= 99.95 : maîtrise complète\n\nSource : Russell D.J. et al., Gross Motor Function Measure (GMFM-88 et GMFM-66), Mac Keith Press ; traduction française EMFG. Libellés des items repris de la grille EMFG fournie par le kinésithérapeute."
+    },
+    "questions": [
+     {
+      "libelle": "Tourne la tête en gardant les extrémités symétriques  [Décubitus dorsal, tête en ligne médiane]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Amène les mains en ligne médiane, doigts qui se touchent  [Décubitus dorsal]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Soulève la tête à 45°  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Fléchit la hanche et le genou D dans toute l'amplitude  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Fléchit la hanche et le genou G dans toute l'amplitude  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Tend le membre supérieur D, la main franchit la ligne médiane en direction d'un jouet  [Décubitus dorsal]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Tend le membre supérieur G, la main franchit la ligne médiane en direction d'un jouet  [Décubitus dorsal]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se retourne en décubitus ventral en passant par le côté D  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se retourne en décubitus ventral en passant par le côté G  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève la tête droite  [Décubitus ventral]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève la tête droite, coude en extension, poitrine décollée du sol  [Décubitus ventral en appui sur les avant-bras]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Poids du corps sur l'avant-bras D, tend complètement le M.S. opposé vers l'avant  [Décubitus ventral en appui sur les avant-bras]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Poids du corps sur l'avant-bras G, tend complètement le M.S. opposé vers l'avant  [Décubitus ventral en appui sur les avant-bras]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se retourne en décubitus dorsal en passant par le côté D  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se retourne en décubitus dorsal en passant par le côté G  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Pivote à D sur 90° en se servant de ses extrémités  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Pivote à G sur 90° en se servant de ses extrémités  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se tire jusqu'à la position assise avec contrôle de la tête  [Décubitus dorsal, mains tenues par l'examinateur]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se tourne sur le côté D, atteint la position assise  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se tourne sur le côté G, atteint la position assise  [Décubitus dorsal]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève la tête droite, maintient la position 3 secondes  [Assis sur tapis, soutenu au niveau du thorax par le thérapeute]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève la tête en ligne médiane, maintient la position 10 secondes  [Assis sur tapis, soutenu au niveau du thorax par le thérapeute]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position 5 secondes  [Assis sur tapis, membre(s) supérieur(s) en appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position sans appui des membres supérieurs, 3 secondes  [Assis sur tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se penche en avant, touche le jouet, se redresse sans appui des M.S.  [Assis sur tapis, un petit jouet devant lui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Touche un jouet placé à 45° derrière son côté D, puis revient au point de départ  [Assis sur tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Touche un jouet placé à 45° derrière son côté G, puis revient au point de départ  [Assis sur tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, sans appui des membres supérieurs, 5 secondes  [Assis latéral D]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, sans appui des membres supérieurs, 5 secondes  [Assis latéral G]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se couche en décubitus ventral avec contrôle du mouvement  [Assis sur tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le 4 points d'appui en passant par la D  [Assis sur tapis, pieds en avant]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le 4 points d'appui en passant par la G  [Assis sur tapis, pieds en avant]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Pivote sur 90° sans l'aide des membres supérieurs  [Assis sur tapis]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, membres supérieurs et pieds libres, 10 secondes  [Assis sur un banc]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position assise sur un petit banc  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position assise sur un petit banc  [Au sol]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position assise sur un grand banc  [Au sol]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Rampe en avant sur 1 m 80  [Décubitus ventral]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient le poids du corps sur les mains et les genoux 10 secondes  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position assise, sans appui des membres supérieurs  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le 4 points d'appui, poids du corps sur les mains et les genoux  [Décubitus ventral]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Tend le membre supérieur D en avant, la main au-dessus du niveau de l'épaule  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Tend le membre supérieur G en avant, la main au-dessus du niveau de l'épaule  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Avance à 4 pattes ou par à-coups sur 1 m 80  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Avance à 4 pattes avec mouvements alternés sur 1 m 80  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Monte 4 marches sur les mains et les genoux/pieds  [4 points d'appui]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Descend en arrière 4 marches sur les mains et les genoux/pieds  [4 points d'appui]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se met à genoux en s'aidant des M.S. puis maintient la position, sans appui des M.S., 10 secondes  [Assis sur le tapis]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le chevalier servant, genou G en avant, en s'aidant des M.S. puis maintient la position sans appui des M.S., 10 secondes  [À genoux]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint le chevalier servant, genou D en avant, en s'aidant des M.S. puis maintient la position sans appui des M.S., 10 secondes  [À genoux]",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Avance de 10 pas sur les genoux, sans appui des membres supérieurs  [À genoux]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se hisse debout en se tenant à un grand banc  [Au sol]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, sans appui des membres supérieurs, 3 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "En se tenant à un grand banc d'une main, lève le pied D, 3 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "En se tenant à un grand banc d'une main, lève le pied G, 3 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Maintient la position, sans appui des membres supérieurs, 20 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève le pied G, sans appui des membres supérieurs, 10 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Lève le pied D, sans appui des membres supérieurs, 10 secondes  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la station debout sans s'aider des membres supérieurs  [Assis sur un petit banc]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la station debout en passant par le chevalier servant, genou G en avant, sans s'aider des M.S.  [À genoux]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la station debout en passant par le chevalier servant, genou D en avant, sans s'aider des M.S.  [À genoux]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se baisse jusqu'à la position assise au sol avec contrôle des mouvements, sans appui des M.S.  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Atteint la position accroupie, sans appui des membres supérieurs  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Ramasse un objet au sol, sans appui des membres supérieurs, revient en station debout  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se déplace latéralement, 5 pas sur la D  [Debout, 2 mains sur un grand banc]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Se déplace latéralement, 5 pas sur la G  [Debout, 2 mains sur un grand banc]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant  [Debout, 2 mains tenues]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant  [Debout, 1 main tenue]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant, s'arrête, tourne de 180°, revient  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en arrière  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche 10 pas en avant en portant un gros objet des 2 mains  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche en avant 10 pas enchaînés entre 2 lignes parallèles espacées de 20 cm  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Marche en avant 10 pas enchaînés sur une ligne droite large de 2 cm  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Enjambe un bâton à hauteur de genou, en commençant par le pied D  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Enjambe un bâton à hauteur de genou, en commençant par le pied G  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Court sur 4 m 50, s'arrête puis revient  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Donne un coup de pied dans un ballon avec le pied D  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Donne un coup de pied dans un ballon avec le pied G  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute 30 cm en hauteur, les deux pieds simultanément  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute en avant 30 cm, les deux pieds simultanément  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute à cloche-pied sur le pied D 10 fois à l'intérieur d'un cercle de 60 cm  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute à cloche-pied sur le pied G 10 fois à l'intérieur d'un cercle de 60 cm  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Monte 4 marches en se tenant à une rampe, en alternant ses pas  [Debout en se tenant à une rampe]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Descend 4 marches en se tenant à une rampe, en alternant ses pas  [Debout en se tenant à une rampe]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Monte 4 marches, en alternant ses pas  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Descend 4 marches, en alternant ses pas  [Debout]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     },
+     {
+      "libelle": "Saute de la marche, les deux pieds simultanément  [Debout sur une marche de 15 cm de haut]  ★ EMFG-66",
+      "options": [
+       {
+        "libelle": "Accomplit",
+        "points": 3
+       },
+       {
+        "libelle": "Accomplit partiellement",
+        "points": 2
+       },
+       {
+        "libelle": "Ébauche",
+        "points": 1
+       },
+       {
+        "libelle": "N'ébauche pas",
+        "points": 0
+       },
+       {
+        "libelle": "NT – non testé",
+        "points": null
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "A. Couché et retournements",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ]
+     },
+     {
+      "libelle": "B. Position assise",
+      "questions": [
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36
+      ]
+     },
+     {
+      "libelle": "C. Quatre pattes et à genoux",
+      "questions": [
+       37,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49,
+       50
+      ]
+     },
+     {
+      "libelle": "D. Station debout",
+      "questions": [
+       51,
+       52,
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59,
+       60,
+       61,
+       62,
+       63
+      ]
+     },
+     {
+      "libelle": "E. Marche, course et saut",
+      "questions": [
+       64,
+       65,
+       66,
+       67,
+       68,
+       69,
+       70,
+       71,
+       72,
+       73,
+       74,
+       75,
+       76,
+       77,
+       78,
+       79,
+       80,
+       81,
+       82,
+       83,
+       84,
+       85,
+       86,
+       87
+      ]
+     },
+     {
+      "libelle": "EMFG-66 (items ★, % de la somme brute)",
+      "questions": [
+       1,
+       5,
+       6,
+       9,
+       17,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       29,
+       30,
+       31,
+       33,
+       34,
+       35,
+       36,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       47,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59,
+       60,
+       61,
+       62,
+       63,
+       64,
+       65,
+       66,
+       67,
+       68,
+       69,
+       70,
+       71,
+       72,
+       73,
+       74,
+       75,
+       76,
+       77,
+       78,
+       79,
+       80,
+       81,
+       82,
+       83,
+       84,
+       85,
+       86,
+       87
+      ]
+     }
+    ]
+   },
+   {
+    "libelle": "EMFG – Aides techniques utilisées (passation avec aides)",
+    "type_code": "choix",
+    "tags": "EMFG,GMFM",
+    "bilateral": 0,
+    "masque_express": 1,
+    "options": [
+     {
+      "libelle": "Rollator"
+     },
+     {
+      "libelle": "Marchette"
+     },
+     {
+      "libelle": "Cannes automatiques"
+     },
+     {
+      "libelle": "Cannes canadiennes"
+     },
+     {
+      "libelle": "Cannes quadripode"
+     },
+     {
+      "libelle": "Canne simple"
+     },
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Autre (préciser dans les commentaires)"
+     }
+    ]
+   },
+   {
+    "libelle": "EMFG – Orthèses utilisées (passation avec aides)",
+    "type_code": "choix",
+    "tags": "EMFG,GMFM",
+    "bilateral": 0,
+    "masque_express": 1,
+    "options": [
+     {
+      "libelle": "Pelvi-pédieuse"
+     },
+     {
+      "libelle": "Cruro-pédieuse"
+     },
+     {
+      "libelle": "Sous condylienne"
+     },
+     {
+      "libelle": "Pédieuse"
+     },
+     {
+      "libelle": "Chaussures"
+     },
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Autre (préciser dans les commentaires)"
+     }
+    ]
+   },
+   {
+    "libelle": "EMFG-66 : score GMAE (logiciel)",
+    "type_code": "numerique",
+    "tags": "EMFG,GMFM",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EMFG-66 : IC 95 % – minimum",
+    "type_code": "numerique",
+    "tags": "EMFG,GMFM",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EMFG-66 : IC 95 % – maximum",
+    "type_code": "numerique",
+    "tags": "EMFG,GMFM",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EMFG – Passation conforme aux conditions standard",
+    "type_code": "ouinon",
+    "tags": "EMFG,GMFM",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EMFG – Commentaires",
+    "type_code": "texte",
+    "tags": "EMFG,GMFM",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

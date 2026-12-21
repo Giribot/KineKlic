@@ -1,0 +1,101 @@
+{
+ "groupe": {
+  "parent_titre": "Lymphœdème membre supérieur – vie quotidienne et traitements",
+  "titre": "Lymphœdème (membres inf. / sup. / cancer du sein) – Lymphœdème membre supérieur – vie quotidienne et traitements",
+  "items": [
+   {
+    "libelle": "Activités de vie quotidienne impossibles (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Monter et descendre des escaliers"
+     },
+     {
+      "libelle": "Marcher en pente et en descente"
+     },
+     {
+      "libelle": "Marche en terrain inégal"
+     },
+     {
+      "libelle": "Travail"
+     },
+     {
+      "libelle": "Sport"
+     },
+     {
+      "libelle": "Loisirs"
+     },
+     {
+      "libelle": "Conduite"
+     }
+    ]
+   },
+   {
+    "libelle": "Complications et prévention (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Diminuer l'incidence des complications infectieuses"
+     },
+     {
+      "libelle": "Diminuer l'incidence des complications rhumatologiques"
+     },
+     {
+      "libelle": "Augmenter l'autonomie du patient"
+     }
+    ]
+   },
+   {
+    "libelle": "Traitements spécifiques I (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Thérapie décongestive complexe"
+     },
+     {
+      "libelle": "DLM"
+     },
+     {
+      "libelle": "Bandes"
+     },
+     {
+      "libelle": "Bas compressifs"
+     },
+     {
+      "libelle": "Manchons compressifs"
+     },
+     {
+      "libelle": "Orthèse de compression"
+     },
+     {
+      "libelle": "Pressothérapie"
+     },
+     {
+      "libelle": "Exercices physiques sous bandage"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilisations active et passive (lymphœdème sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mobilisations active et passive"
+     }
+    ]
+   }
+  ]
+ }
+}

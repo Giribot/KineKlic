@@ -1,0 +1,105 @@
+{
+ "groupe": {
+  "parent_titre": "Marche (gériatrie)",
+  "titre": "Gériatrie – Marche (gériatrie)",
+  "items": [
+   {
+    "libelle": "Autonomie de la marche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Marche autonome / indépendante"
+     },
+     {
+      "libelle": "Avec aide d'une tierce personne"
+     },
+     {
+      "libelle": "Avec surveillance d'un tiers"
+     }
+    ]
+   },
+   {
+    "libelle": "Classification fonctionnelle de la marche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Non fonctionnelle – impossible"
+     },
+     {
+      "libelle": "Dépendance niveau 2 (aide permanente)"
+     },
+     {
+      "libelle": "Dépendance niveau 1 (aide intermittente)"
+     },
+     {
+      "libelle": "Surveillée (soutien verbal sans contact)"
+     },
+     {
+      "libelle": "Autonome sur surface plane"
+     },
+     {
+      "libelle": "Entièrement autonome"
+     }
+    ]
+   },
+   {
+    "libelle": "Périmètre de marche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun"
+     },
+     {
+      "libelle": "Quelques mètres"
+     },
+     {
+      "libelle": "Quelques dizaines de mètres"
+     },
+     {
+      "libelle": "Quelques centaines de mètres"
+     },
+     {
+      "libelle": "Plus d'un kilomètre"
+     }
+    ]
+   },
+   {
+    "libelle": "Vitesse de marche confortable (m/min)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Distance de marche (< 100 m, mètres)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Distance de marche (> 100 m, mètres)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (marche)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

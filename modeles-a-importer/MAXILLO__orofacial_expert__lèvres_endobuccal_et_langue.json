@@ -1,0 +1,309 @@
+{
+ "groupe": {
+  "parent_titre": "Oro-facial expert – lèvres, endobuccal et langue",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Oro-facial expert – lèvres, endobuccal et langue",
+  "items": [
+   {
+    "libelle": "Compétence labiale (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Compétence labiale"
+     },
+     {
+      "libelle": "Incompétence labiale"
+     }
+    ]
+   },
+   {
+    "libelle": "Lèvre supérieure (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Courte"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Force du muscle orbiculaire des lèvres (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne tonicité"
+     },
+     {
+      "libelle": "Déficit de tonicité"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (lèvres) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Classe d'angle osseuse (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "I"
+     },
+     {
+      "libelle": "II"
+     },
+     {
+      "libelle": "III"
+     }
+    ]
+   },
+   {
+    "libelle": "Dysharmonies dento-maxillaires (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rétroalvéolie"
+     },
+     {
+      "libelle": "Proalvéolie"
+     },
+     {
+      "libelle": "Exoalvéolie"
+     },
+     {
+      "libelle": "Endoalvéolie"
+     },
+     {
+      "libelle": "Infraalvéolie"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Béance (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antérieure"
+     },
+     {
+      "libelle": "Latérale G"
+     },
+     {
+      "libelle": "Latérale D"
+     }
+    ]
+   },
+   {
+    "libelle": "Frein labial (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normal"
+     },
+     {
+      "libelle": "Court"
+     },
+     {
+      "libelle": "Coupé"
+     }
+    ]
+   },
+   {
+    "libelle": "Examen endobuccal (autre) (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Diastème"
+     },
+     {
+      "libelle": "Indentations"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (endobuccal) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Position de repos de la langue (selon le patient) (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Incisives inférieures"
+     },
+     {
+      "libelle": "Interincisive"
+     },
+     {
+      "libelle": "Incisives supérieures"
+     },
+     {
+      "libelle": "Papilles rétro-palatines"
+     },
+     {
+      "libelle": "Arrière"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Position de repos de la langue (selon le kiné) (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Incisives inférieures"
+     },
+     {
+      "libelle": "Interincisive"
+     },
+     {
+      "libelle": "Incisives supérieures"
+     },
+     {
+      "libelle": "Papilles rétro-palatines"
+     },
+     {
+      "libelle": "Arrière"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Contacts latéraux de la langue (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Ressentis par le patient"
+     },
+     {
+      "libelle": "Vus par le kiné"
+     },
+     {
+      "libelle": "Indentations"
+     }
+    ]
+   },
+   {
+    "libelle": "Ouverture buccale, langue au palais (oro-facial)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Mesure effectuée entre (langue au palais) (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "2 incisives normales"
+     },
+     {
+      "libelle": "2 dents de lait"
+     },
+     {
+      "libelle": "Absence de dents"
+     },
+     {
+      "libelle": "Dents en cours de croissance"
+     }
+    ]
+   },
+   {
+    "libelle": "Hauteur de mobilité linguale (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Déficiente"
+     },
+     {
+      "libelle": "Déficiente et gênera la rééducation"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité linguale volontaire (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Déficit de coordination"
+     },
+     {
+      "libelle": "Bonne coordination"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (langue) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

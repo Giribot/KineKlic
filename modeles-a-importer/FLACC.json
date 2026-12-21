@@ -1,0 +1,115 @@
+{
+ "groupe": {
+  "parent_titre": "Douleur",
+  "items": [
+   {
+    "libelle": "FLACC – Échelle douleur (version handicap)",
+    "type_code": "score",
+    "tags": "douleur,polyhandicap,FLACC,annexe",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 10,
+     "description": "Échelle FLACC modifiée (Face – Legs – Activity – Cry – Consolability : Visage – Jambes – Activité – Cris – Consolabilité), version pour la personne en situation de handicap, de 0 à 18 ans. Hétéro-évaluation de la douleur aiguë, postopératoire ou induite par un soin, par observation d'un soignant.\n\nCOMMENT REMPLIR\n1. Observer la personne au calme : au moins 2 à 5 minutes si elle est éveillée, au moins 5 minutes si elle dort. Jambes et corps découverts.\n2. Si possible, la repositionner, observer sa motricité, toucher le corps pour apprécier la raideur et le tonus. La consoler si nécessaire (cela sert à coter la consolabilité).\n3. Pour chacun des 5 critères, choisir le niveau qui décrit le mieux ce qui est observé : 0 (visage 🙂, pas de signe), 1 (visage 😕, signe modéré ou occasionnel), 2 (visage 😣, signe net, fréquent ou permanent). Les descriptions entre parenthèses sont les ajouts propres au handicap.\n4. Le total (0 à 10) est calculé automatiquement. Coter si possible avant, pendant puis après le soin (trois bilans successifs) et noter dans « Observations ».\n5. Associer à l'auto-évaluation chaque fois que c'est possible. Si la personne a des signes de douleur qui lui sont propres, les noter dans l'item « Comportements propres à la personne » et en tenir compte (version r-FLACC).\n\nINTERPRÉTATION DU SCORE TOTAL\nscore <= 0 : détendu et confortable\nscore > 0 : inconfort léger (1 à 3)\nscore > 3 : douleur modérée (4 à 6)\nscore > 6 : douleur sévère ou inconfort majeur (7 à 10)\nLe seuil habituel de traitement est de 3/10.\n\nLIMITES\nL'immobilité, l'atonie, l'inertie psychomotrice, le retrait ne sont pas pris en compte : une personne atone, inexpressive, prostrée ou qui ne pleure pas peut avoir mal avec un score bas. Pour la douleur chronique ou l'évaluation sur de longues périodes, préférer la DESS San Salvadour. Réévaluer régulièrement.\n\nSource : Merkel S., Voepel-Lewis T., Malviya S. et al., University of Michigan Health System, 2006 (FLACC modifiée, Malviya, Paediatr Anaesth 2006). Traduction française : unité douleur du CHU Robert Debré, Paris ; diffusée par le Réseau douleur HUG et la SFETD."
+    },
+    "questions": [
+     {
+      "libelle": "Visage",
+      "options": [
+       {
+        "libelle": "🙂 Pas d'expression particulière ou sourire",
+        "points": 0
+       },
+       {
+        "libelle": "😕 Grimace ou froncement occasionnel des sourcils, retrait, désintéressé (semble triste ou inquiet)",
+        "points": 1
+       },
+       {
+        "libelle": "😣 Froncements fréquents à permanents, mâchoires serrées, menton qui tremble (visage affligé, expression d'effroi ou de panique)",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Jambes",
+      "options": [
+       {
+        "libelle": "🙂 Position habituelle ou détendue",
+        "points": 0
+       },
+       {
+        "libelle": "😕 Mal à l'aise, agitées, tendues (tremblements occasionnels)",
+        "points": 1
+       },
+       {
+        "libelle": "😣 Coups de pied ou jambes recroquevillées (augmentation marquée de la spasticité, tremblements ou sursauts permanents)",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Activité",
+      "options": [
+       {
+        "libelle": "🙂 Allongé calmement, position habituelle, bouge facilement",
+        "points": 0
+       },
+       {
+        "libelle": "😕 Se tortille, se balance d'avant en arrière, est tendu (hésite à bouger, corps contracté, respiration superficielle, soupirs)",
+        "points": 1
+       },
+       {
+        "libelle": "😣 Arc-bouté, figé ou sursaute (agitation sévère, se cogne la tête, tremblements non rigides, retient sa respiration, halète ou respiration très saccadée)",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Cris",
+      "options": [
+       {
+        "libelle": "🙂 Pas de cris (éveillé ou endormi)",
+        "points": 0
+       },
+       {
+        "libelle": "😕 Gémissements ou pleurs, plainte occasionnelle (explosion verbale ou grognement occasionnel)",
+        "points": 1
+       },
+       {
+        "libelle": "😣 Pleurs ou cris constants, hurlements ou sanglots, plaintes fréquentes (explosions verbales répétées ou grognements constants)",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Consolabilité",
+      "options": [
+       {
+        "libelle": "🙂 Content, détendu",
+        "points": 0
+       },
+       {
+        "libelle": "😕 Rassuré occasionnellement par le toucher, l'étreinte ou la parole, peut être distrait",
+        "points": 1
+       },
+       {
+        "libelle": "😣 Difficile à consoler ou à réconforter (repousse le soignant, s'oppose aux soins ou aux gestes de confort)",
+        "points": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "libelle": "FLACC – Comportements de douleur propres à la personne",
+    "type_code": "texte",
+    "tags": "douleur,polyhandicap,FLACC",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

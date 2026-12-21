@@ -1,0 +1,485 @@
+{
+ "groupe": {
+  "parent_titre": "Anamnèse",
+  "titre": "Méthode Michèle Forestier (bilan du jeune enfant) – Anamnèse",
+  "items": [
+   {
+    "libelle": "En conclusion",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Date de naissance",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Âge corrigé",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Grossesse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Primiparité"
+     },
+     {
+      "libelle": "Prématurité"
+     },
+     {
+      "libelle": "Gémellité"
+     },
+     {
+      "libelle": "Période d'alitement prolongé"
+     },
+     {
+      "libelle": "Fausse couche ou ITG"
+     },
+     {
+      "libelle": "Complications"
+     }
+    ]
+   },
+   {
+    "libelle": "Échographie (en commentaire si problème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Accouchement",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Voie basse"
+     },
+     {
+      "libelle": "Péridurale"
+     },
+     {
+      "libelle": "Rapide"
+     },
+     {
+      "libelle": "Long"
+     },
+     {
+      "libelle": "Présentation sommet"
+     },
+     {
+      "libelle": "Présentation siège"
+     },
+     {
+      "libelle": "Césarienne programmée"
+     },
+     {
+      "libelle": "Césarienne en urgence"
+     },
+     {
+      "libelle": "Ventouses/Forceps"
+     }
+    ]
+   },
+   {
+    "libelle": "Terme d'accouchement",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 22.0,
+     "valeur_max": 43.0,
+     "pas": 1.0,
+     "unite": "SA"
+    }
+   },
+   {
+    "libelle": "Poids de naissance (g)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Taille de naissance (cm)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Score d'Apgar",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Déformation crânienne à la naissance",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Examens complémentaires",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Échographie des hanches"
+     },
+     {
+      "libelle": "ETF"
+     },
+     {
+      "libelle": "EEG"
+     },
+     {
+      "libelle": "IRM"
+     },
+     {
+      "libelle": "Contrôle orthoptique"
+     },
+     {
+      "libelle": "Contrôle ophtalmo"
+     },
+     {
+      "libelle": "ORL"
+     },
+     {
+      "libelle": "Autre (préciser en commentaire)"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres prises en soin",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Psychomotricité"
+     },
+     {
+      "libelle": "Orthophonie"
+     },
+     {
+      "libelle": "Orthoptie"
+     },
+     {
+      "libelle": "Ergothérapie"
+     },
+     {
+      "libelle": "Autre (préciser en commentaire)"
+     }
+    ]
+   },
+   {
+    "libelle": "Place dans la fratrie",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédents familiaux",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Antécédents personnels",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Mode de garde",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Les parents"
+     },
+     {
+      "libelle": "Assistante maternelle/MAM"
+     },
+     {
+      "libelle": "Crèche/Micro-crèche"
+     },
+     {
+      "libelle": "Autre (préciser en commentaire)"
+     }
+    ]
+   },
+   {
+    "libelle": "Contexte familial",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Alimentation",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Allaitement"
+     },
+     {
+      "libelle": "Biberon"
+     },
+     {
+      "libelle": "Mixte"
+     },
+     {
+      "libelle": "Diversification alimentaire"
+     },
+     {
+      "libelle": "DME"
+     },
+     {
+      "libelle": "Mange des morceaux"
+     },
+     {
+      "libelle": "Boit seul le biberon"
+     },
+     {
+      "libelle": "Mange seul à la cuillère"
+     }
+    ]
+   },
+   {
+    "libelle": "Reflux gastro-œsophagien",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Absent"
+     },
+     {
+      "libelle": "Faible"
+     },
+     {
+      "libelle": "Modéré"
+     },
+     {
+      "libelle": "Sévère"
+     }
+    ]
+   },
+   {
+    "libelle": "Traitement du reflux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Transit",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Position dans le sommeil",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dos"
+     },
+     {
+      "libelle": "Côté"
+     },
+     {
+      "libelle": "Ventre"
+     }
+    ]
+   },
+   {
+    "libelle": "Installation lors du sommeil (nuit)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Installation lors du sommeil (siestes)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Mouvements spontanés dans le sommeil",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Habitudes liées au sommeil",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tétine"
+     },
+     {
+      "libelle": "Pouce"
+     },
+     {
+      "libelle": "Doudou"
+     },
+     {
+      "libelle": "Cododo"
+     },
+     {
+      "libelle": "Emmaillotage"
+     }
+    ]
+   },
+   {
+    "libelle": "Endormissement",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     }
+    ]
+   },
+   {
+    "libelle": "Qualité des moments d'éveil",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Mode de portage et habitudes de vie",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Type de support proposé sur les moments d'éveil",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tapis"
+     },
+     {
+      "libelle": "Arche"
+     },
+     {
+      "libelle": "Transat"
+     },
+     {
+      "libelle": "Domoo"
+     },
+     {
+      "libelle": "Cocoonababy"
+     },
+     {
+      "libelle": "Balancelle"
+     },
+     {
+      "libelle": "Coussins"
+     }
+    ]
+   },
+   {
+    "libelle": "Positions proposées sur les temps d'éveil",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dos"
+     },
+     {
+      "libelle": "Côtés"
+     },
+     {
+      "libelle": "Ventre"
+     }
+    ]
+   },
+   {
+    "libelle": "Autonomie motrice au domicile",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

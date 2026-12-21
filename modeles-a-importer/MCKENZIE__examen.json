@@ -1,0 +1,302 @@
+{
+ "groupe": {
+  "parent_titre": "Examen",
+  "titre": "Méthode McKenzie (cervical / thoracique / lombaire) – Examen",
+  "items": [
+   {
+    "libelle": "Posture assise",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Passable"
+     },
+     {
+      "libelle": "Mauvaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Posture debout",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Passable"
+     },
+     {
+      "libelle": "Mauvaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Tête en avant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale assise",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Empiré"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale debout",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Empiré"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Examen neurologique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Réalisé"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Inutile"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficit moteur",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Déficit sensitif",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Réflexes",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Perte en protrusion",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en flexion",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en rétraction",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en extension",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en inclinaison droite",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en inclinaison gauche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en rotation droite",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en rotation gauche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   }
+  ]
+ }
+}

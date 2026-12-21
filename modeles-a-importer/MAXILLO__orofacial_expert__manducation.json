@@ -1,0 +1,405 @@
+{
+ "groupe": {
+  "parent_titre": "Oro-facial expert – manducation",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Oro-facial expert – manducation",
+  "items": [
+   {
+    "libelle": "Amplitude d'ouverture buccale (oro-facial)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Mesure de l'ouverture buccale effectuée entre (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "2 incisives normales"
+     },
+     {
+      "libelle": "2 dents de lait"
+     },
+     {
+      "libelle": "Absence de dents"
+     },
+     {
+      "libelle": "Dents en cours de croissance"
+     }
+    ]
+   },
+   {
+    "libelle": "Arrêt de la mesure d'ouverture buccale par (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleur"
+     },
+     {
+      "libelle": "Peur du craquement"
+     },
+     {
+      "libelle": "Arrêt articulaire"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Claquements à l'ouverture buccale (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au début"
+     },
+     {
+      "libelle": "Au milieu"
+     },
+     {
+      "libelle": "À la fin"
+     }
+    ]
+   },
+   {
+    "libelle": "Craquements à l'ouverture buccale (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au début"
+     },
+     {
+      "libelle": "Au milieu"
+     },
+     {
+      "libelle": "À la fin"
+     }
+    ]
+   },
+   {
+    "libelle": "Crépitations à l'ouverture buccale (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au début"
+     },
+     {
+      "libelle": "Au milieu"
+     },
+     {
+      "libelle": "À la fin"
+     }
+    ]
+   },
+   {
+    "libelle": "Cinétique mandibulaire à l'ouverture (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rectiligne"
+     },
+     {
+      "libelle": "Déviation G"
+     },
+     {
+      "libelle": "Déviation D"
+     },
+     {
+      "libelle": "Baïonnette G"
+     },
+     {
+      "libelle": "Baïonnette D"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (ouverture) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Claquements à la fermeture buccale (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au début"
+     },
+     {
+      "libelle": "Au milieu"
+     },
+     {
+      "libelle": "À la fin"
+     }
+    ]
+   },
+   {
+    "libelle": "Craquements à la fermeture buccale (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au début"
+     },
+     {
+      "libelle": "Au milieu"
+     },
+     {
+      "libelle": "À la fin"
+     }
+    ]
+   },
+   {
+    "libelle": "Crépitations à la fermeture buccale (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au début"
+     },
+     {
+      "libelle": "Au milieu"
+     },
+     {
+      "libelle": "À la fin"
+     }
+    ]
+   },
+   {
+    "libelle": "Cinétique mandibulaire à la fermeture (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rectiligne"
+     },
+     {
+      "libelle": "Déviation G"
+     },
+     {
+      "libelle": "Déviation D"
+     },
+     {
+      "libelle": "Baïonnette G"
+     },
+     {
+      "libelle": "Baïonnette D"
+     }
+    ]
+   },
+   {
+    "libelle": "Position dentaire en propulsion (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bord à bord dentaire"
+     },
+     {
+      "libelle": "Pas de bord à bord dentaire"
+     }
+    ]
+   },
+   {
+    "libelle": "Décalage dentaire (mesure en propulsion) (oro-facial)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 20.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Mesure de propulsion effectuée entre (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "2 incisives normales"
+     },
+     {
+      "libelle": "2 dents de lait"
+     },
+     {
+      "libelle": "Absence de dents"
+     },
+     {
+      "libelle": "Dents en cours de croissance"
+     }
+    ]
+   },
+   {
+    "libelle": "Arrêt de la mesure de propulsion par (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleur"
+     },
+     {
+      "libelle": "Peur du craquement"
+     },
+     {
+      "libelle": "Arrêt articulaire"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Claquements à la propulsion (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au début"
+     },
+     {
+      "libelle": "Au milieu"
+     },
+     {
+      "libelle": "À la fin"
+     }
+    ]
+   },
+   {
+    "libelle": "Craquements à la propulsion (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au début"
+     },
+     {
+      "libelle": "Au milieu"
+     },
+     {
+      "libelle": "À la fin"
+     }
+    ]
+   },
+   {
+    "libelle": "Crépitations à la propulsion (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au début"
+     },
+     {
+      "libelle": "Au milieu"
+     },
+     {
+      "libelle": "À la fin"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (propulsion) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Diduction gauche (oro-facial)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 20.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Diduction droite (oro-facial)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 20.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Symétrie de la diduction (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (diduction) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

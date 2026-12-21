@@ -1,0 +1,77 @@
+{
+ "groupe": {
+  "parent_titre": "Cancer du sein – antécédents chirurgicaux",
+  "titre": "Lymphœdème (membres inf. / sup. / cancer du sein) – Cancer du sein – antécédents chirurgicaux",
+  "items": [
+   {
+    "libelle": "Antécédents chirurgicaux (sein)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Chirurgie axillaire"
+     },
+     {
+      "libelle": "Chirurgie mammaire"
+     },
+     {
+      "libelle": "Biopsie"
+     },
+     {
+      "libelle": "Radiothérapie"
+     },
+     {
+      "libelle": "Chimiothérapie"
+     }
+    ]
+   },
+   {
+    "libelle": "Date de la première opération (sein)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Date de la deuxième opération (sein)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Chirurgies et traitements – côté (sein)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Chirurgie axillaire"
+     },
+     {
+      "libelle": "Chirurgie mammaire"
+     },
+     {
+      "libelle": "Biopsie"
+     },
+     {
+      "libelle": "Radiothérapie"
+     },
+     {
+      "libelle": "Chimiothérapie"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (cancer du sein)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

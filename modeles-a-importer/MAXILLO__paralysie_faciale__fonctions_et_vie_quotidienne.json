@@ -1,0 +1,366 @@
+{
+ "groupe": {
+  "parent_titre": "Paralysie faciale – fonctions et vie quotidienne",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Paralysie faciale – fonctions et vie quotidienne",
+  "items": [
+   {
+    "libelle": "Gêne pour parler (FAC) (paralysie faciale)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": "/10"
+    }
+   },
+   {
+    "libelle": "Examen de l'élocution (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Hémiagueusie des 2/3 antérieurs de la langue (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Gustométrie chimique (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hémiagueusie spontanée"
+     },
+     {
+      "libelle": "Acide"
+     },
+     {
+      "libelle": "Doux / sucré"
+     },
+     {
+      "libelle": "Salé"
+     },
+     {
+      "libelle": "Amer"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (goût) (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Hypoacousie (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Hyperacousie douloureuse (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (audition) (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Éruption (Ramsay-Hunt) (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (sensibilité Ramsay-Hunt) (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Sécrétion lacrymale spontanée (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Éblouissement lié à la luminosité (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Syndrome des larmes de crocodile (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Résultat du test de Schirmer (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Humidification normale"
+     },
+     {
+      "libelle": "Humidification limitée"
+     },
+     {
+      "libelle": "Pas d'humidification"
+     }
+    ]
+   },
+   {
+    "libelle": "État de la cornée (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bon"
+     },
+     {
+      "libelle": "Rougeurs"
+     },
+     {
+      "libelle": "Sécheresse"
+     },
+     {
+      "libelle": "Kératite"
+     },
+     {
+      "libelle": "Accidents"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (vue) (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Sécrétion salivaire spontanée (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Blatt (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (fonction salivaire) (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Gênes fonctionnelles (max) (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Boire"
+     },
+     {
+      "libelle": "Mastiquer"
+     },
+     {
+      "libelle": "Déglutir"
+     },
+     {
+      "libelle": "Expression orale"
+     },
+     {
+      "libelle": "Expression faciale"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Bavage (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Côté droit"
+     },
+     {
+      "libelle": "Côté gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Trouble du langage (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aphasie"
+     },
+     {
+      "libelle": "Dysarthrie"
+     },
+     {
+      "libelle": "Bégaiement"
+     }
+    ]
+   },
+   {
+    "libelle": "Alimentation (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Fausses routes"
+     },
+     {
+      "libelle": "Bave"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Exposition émotionnelle (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Faible"
+     },
+     {
+      "libelle": "Moyenne"
+     },
+     {
+      "libelle": "Forte"
+     }
+    ]
+   }
+  ]
+ }
+}

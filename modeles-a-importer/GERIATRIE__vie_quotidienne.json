@@ -1,0 +1,72 @@
+{
+ "groupe": {
+  "parent_titre": "Vie quotidienne",
+  "titre": "Gériatrie – Vie quotidienne",
+  "items": [
+   {
+    "libelle": "Positionnement GIR",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "GIR 1"
+     },
+     {
+      "libelle": "GIR 2"
+     },
+     {
+      "libelle": "GIR 3"
+     },
+     {
+      "libelle": "GIR 4"
+     },
+     {
+      "libelle": "GIR 5"
+     },
+     {
+      "libelle": "GIR 6"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités de vie quotidienne",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités de loisir",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (vie quotidienne)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

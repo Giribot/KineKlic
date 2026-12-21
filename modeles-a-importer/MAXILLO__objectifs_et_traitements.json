@@ -1,0 +1,86 @@
+{
+ "groupe": {
+  "parent_titre": "Objectifs et traitements",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Objectifs et traitements",
+  "items": [
+   {
+    "libelle": "Objectifs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgiques"
+     },
+     {
+      "libelle": "Récupération dynamique mandibulaire"
+     },
+     {
+      "libelle": "Gestion des bruits articulaires"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Moyens et techniques",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Épargnes articulaires"
+     },
+     {
+      "libelle": "Massage intrabuccal"
+     },
+     {
+      "libelle": "Massage extrabuccal"
+     },
+     {
+      "libelle": "Mobilisation active"
+     },
+     {
+      "libelle": "Mobilisation passive spécifique"
+     },
+     {
+      "libelle": "Travail postural"
+     },
+     {
+      "libelle": "Relaxation"
+     },
+     {
+      "libelle": "Plaque occlusale (gouttière de relaxation)"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres techniques",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "À noter – observations",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

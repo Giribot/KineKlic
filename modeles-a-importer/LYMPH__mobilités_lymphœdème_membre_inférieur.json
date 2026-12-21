@@ -1,0 +1,281 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités (lymphœdème membre inférieur)",
+  "titre": "Lymphœdème (membres inf. / sup. / cancer du sein) – Mobilités (lymphœdème membre inférieur)",
+  "items": [
+   {
+    "libelle": "Mobilité du membre inférieur (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité de hanche (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité du genou (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité de cheville (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion de hanche (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension de hanche (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction de hanche (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction de hanche (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale de hanche (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale de hanche (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion du genou (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du genou (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale du genou (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale du genou (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion de cheville (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension de cheville (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Inversion de cheville (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Éversion de cheville (lymphœdème)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Remarques (mobilités lymphœdème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

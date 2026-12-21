@@ -1,0 +1,456 @@
+{
+ "groupe": {
+  "parent_titre": "Tests allongés",
+  "titre": "McKenzie cervical (bilan complet) – Tests allongés",
+  "items": [
+   {
+    "libelle": "Symptômes avant test (allongé)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Rétraction"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction (allongé) – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction (allongé) – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction (allongé) – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Rétraction (allongé) – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction (allongé) – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction (allongé) – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction (allongé) – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction (allongé) – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Rétraction (allongé) – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction (allongé) – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-extension (allongé) – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-extension (allongé) – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-extension (allongé) – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Rétraction-extension (allongé) – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-extension (allongé) – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension (allongé) – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension (allongé) – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension (allongé) – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension (allongé) – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension (allongé) – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   }
+  ]
+ }
+}

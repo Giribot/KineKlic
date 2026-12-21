@@ -1,0 +1,64 @@
+{
+ "groupe": {
+  "parent_titre": "Membre inférieur – compléments",
+  "titre": "Bilans complets (compléments) – Membre inférieur – compléments",
+  "items": [
+   {
+    "libelle": "Distance de marche inférieure à 100 m (complet)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Distance de marche supérieure à 100 m (complet)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Appui unipodal sur la pointe du pied possible (complet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation interne de l'avant-pied (complet)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Périmètre articulation de Chopart (complet)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Périmètre du coup de pied (complet)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "groupe": {
+  "parent_titre": "Paralysie faciale – examen musculaire et tests",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Paralysie faciale – examen musculaire et tests",
+  "items": [
+   {
+    "libelle": "Rides frontales (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Abolition"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Exagération"
+     }
+    ]
+   },
+   {
+    "libelle": "Pointe du sourcil (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Abaissement"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Élévation"
+     }
+    ]
+   },
+   {
+    "libelle": "Fossette sourcilière (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Effacement"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Exagération"
+     }
+    ]
+   },
+   {
+    "libelle": "Nez (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dévié vers le côté sain"
+     },
+     {
+      "libelle": "Centré"
+     },
+     {
+      "libelle": "Dévié vers le côté lésé"
+     }
+    ]
+   },
+   {
+    "libelle": "Sillon nasogénien (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Abolition"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Exagération"
+     }
+    ]
+   },
+   {
+    "libelle": "Commissure labiale (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Affaissée et/ou déviée vers le côté sain"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Attraction en haut et en dehors"
+     }
+    ]
+   },
+   {
+    "libelle": "Lèvre supérieure (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avalée"
+     },
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Relevée"
+     }
+    ]
+   },
+   {
+    "libelle": "Joue (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Affaissée (pendant un sac)"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Relevée en sourire"
+     }
+    ]
+   },
+   {
+    "libelle": "Menton (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Lisse"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Moucheté"
+     }
+    ]
+   },
+   {
+    "libelle": "Platysma (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Lisse"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Hypertonie antérieure"
+     },
+     {
+      "libelle": "Hypertonie postérieure"
+     }
+    ]
+   },
+   {
+    "libelle": "Testing musculaire de Freyss – résultat (paralysie faciale)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 30.0,
+     "pas": 1.0,
+     "unite": "/30"
+    }
+   },
+   {
+    "libelle": "Classification de Portmann – résultat (paralysie faciale)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 20.0,
+     "pas": 1.0,
+     "unite": "/20"
+    }
+   },
+   {
+    "libelle": "Échelle de House et Brackmann (grade) (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Grade I (normal)"
+     },
+     {
+      "libelle": "Grade II"
+     },
+     {
+      "libelle": "Grade III"
+     },
+     {
+      "libelle": "Grade IV"
+     },
+     {
+      "libelle": "Grade V"
+     },
+     {
+      "libelle": "Grade VI (pas de contraction visible)"
+     }
+    ]
+   },
+   {
+    "libelle": "Examen analytique de la fonction musculaire faciale – résultat (paralysie faciale)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 96.0,
+     "pas": 1.0,
+     "unite": "/96"
+    }
+   },
+   {
+    "libelle": "Tonus (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Syncinésies émotionnelles (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Présentes"
+     },
+     {
+      "libelle": "Absentes"
+     }
+    ]
+   },
+   {
+    "libelle": "Syncinésies bouche/œil (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Présentes"
+     },
+     {
+      "libelle": "Absentes"
+     }
+    ]
+   },
+   {
+    "libelle": "Syncinésies œil/bouche (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Présentes"
+     },
+     {
+      "libelle": "Absentes"
+     }
+    ]
+   },
+   {
+    "libelle": "Syncinésies éventuelles (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

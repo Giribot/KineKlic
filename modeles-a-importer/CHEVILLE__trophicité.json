@@ -1,0 +1,132 @@
+{
+ "groupe": {
+  "parent_titre": "Trophicité",
+  "titre": "Cheville (bilan détaillé) – Trophicité",
+  "items": [
+   {
+    "libelle": "Aspect cutané",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Œdème"
+     },
+     {
+      "libelle": "Hématome"
+     },
+     {
+      "libelle": "Rougeur"
+     },
+     {
+      "libelle": "Chaleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques sur l'aspect cutané",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Œdème – signe du godet",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Périmètre bimalléolaire",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 600.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Périmètre en 8 de la cheville",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 600.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Type d'œdème",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Chaud"
+     },
+     {
+      "libelle": "Froid"
+     }
+    ]
+   },
+   {
+    "libelle": "Localisation de l'œdème",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pied"
+     },
+     {
+      "libelle": "Cheville"
+     },
+     {
+      "libelle": "Jambe"
+     },
+     {
+      "libelle": "Genou"
+     },
+     {
+      "libelle": "Cuisse"
+     },
+     {
+      "libelle": "Membre inférieur entier"
+     }
+    ]
+   },
+   {
+    "libelle": "Périmètre articulation de Chopart",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 600.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   }
+  ]
+ }
+}

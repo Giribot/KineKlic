@@ -1,0 +1,484 @@
+{
+ "groupe": {
+  "parent_titre": "Examen clinique",
+  "titre": "McKenzie cervical (bilan complet) – Examen clinique",
+  "items": [
+   {
+    "libelle": "Posture assise",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Passable"
+     },
+     {
+      "libelle": "Mauvaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Posture debout",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Passable"
+     },
+     {
+      "libelle": "Mauvaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Tête en avant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale assis",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Empiré"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale assis – pertinence",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mais non pertinent"
+     },
+     {
+      "libelle": "Et pertinent"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale debout",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Empiré"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Correction posturale debout – pertinence",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mais non pertinent"
+     },
+     {
+      "libelle": "Et pertinent"
+     }
+    ]
+   },
+   {
+    "libelle": "Torticolis",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droite"
+     },
+     {
+      "libelle": "Aucun"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (posture)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Examen neurologique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Réalisé"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Inutile"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficit moteur",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Déficit sensitif",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Réflexes",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Neuro-méningé",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Perte en protrusion (cervical)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en protrusion (cervical) – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en flexion (cervical)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en flexion (cervical) – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en rétraction (cervical)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en rétraction (cervical) – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en extension (cervical)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en extension (cervical) – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en inclinaison latérale droite (cervical)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en inclinaison latérale droite (cervical) – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en inclinaison latérale gauche (cervical)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en inclinaison latérale gauche (cervical) – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en rotation droite (cervical)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en rotation droite (cervical) – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en rotation gauche (cervical)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte en rotation gauche (cervical) – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   }
+  ]
+ }
+}

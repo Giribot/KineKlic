@@ -1,0 +1,114 @@
+{
+ "groupe": {
+  "parent_titre": "Neuro et psychologie",
+  "titre": "Gériatrie – Neuro et psychologie",
+  "items": [
+   {
+    "libelle": "Capacité de compréhension",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Faible"
+     },
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Parfaite"
+     }
+    ]
+   },
+   {
+    "libelle": "Troubles de la mémoire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Rares"
+     },
+     {
+      "libelle": "Fréquents"
+     }
+    ]
+   },
+   {
+    "libelle": "Désorientation spatiale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Parfois"
+     }
+    ]
+   },
+   {
+    "libelle": "Désorientation temporelle",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Parfois"
+     }
+    ]
+   },
+   {
+    "libelle": "Cohérence",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Parfois"
+     },
+     {
+      "libelle": "Souvent"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (neuro et psychologie)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

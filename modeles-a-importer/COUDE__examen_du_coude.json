@@ -1,0 +1,318 @@
+{
+ "groupe": {
+  "parent_titre": "Examen du coude",
+  "titre": "Coude (éléments spécifiques ; le reste via SOCLE) – Examen du coude",
+  "items": [
+   {
+    "libelle": "Trophicité (coude)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Épanchement"
+     },
+     {
+      "libelle": "Lésion cutanée"
+     },
+     {
+      "libelle": "Cicatrice"
+     },
+     {
+      "libelle": "Trouble de sudation"
+     }
+    ]
+   },
+   {
+    "libelle": "Localisation de l'œdème (membre supérieur)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Main"
+     },
+     {
+      "libelle": "Poignet"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Coude"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Épaule"
+     },
+     {
+      "libelle": "Membre supérieur entier"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité du coude (synthèse)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité du membre supérieur (synthèse)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Gestes impossibles",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Main-tête"
+     },
+     {
+      "libelle": "Main-bouche"
+     },
+     {
+      "libelle": "Main-nuque"
+     },
+     {
+      "libelle": "Main-dos"
+     },
+     {
+      "libelle": "Main-sacrum"
+     },
+     {
+      "libelle": "Main-oreille opposée"
+     },
+     {
+      "libelle": "Toucher ses mains dans le dos (côté lésé en haut)"
+     },
+     {
+      "libelle": "Toucher ses mains dans le dos (côté lésé en bas)"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion du coude",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension du coude",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Pronation de l'avant-bras",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Supination de l'avant-bras",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Fléchisseurs du coude",
+    "type_code": "testing",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Extenseurs du coude",
+    "type_code": "testing",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Pronateurs du coude",
+    "type_code": "testing",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Supinateurs du coude",
+    "type_code": "testing",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Périmètre du bras à +15 cm du coude",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du bras à +10 cm du coude",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du bras à +5 cm du coude",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du coude",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de l'avant-bras à -5 cm du coude",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de l'avant-bras à +15 cm du poignet",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de l'avant-bras à +10 cm du poignet",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de l'avant-bras à +5 cm du poignet",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "groupe": {
+  "parent_titre": "Traitements",
+  "titre": "Cheville (bilan détaillé) – Traitements",
+  "items": [
+   {
+    "libelle": "Techniques (base)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Massage"
+     },
+     {
+      "libelle": "Physiothérapie"
+     },
+     {
+      "libelle": "Techniques mobilisatrices"
+     },
+     {
+      "libelle": "Renforcement musculaire"
+     },
+     {
+      "libelle": "Extensibilité musculaire"
+     },
+     {
+      "libelle": "Travail fonctionnel"
+     },
+     {
+      "libelle": "Rééducation neuro-musculaire"
+     },
+     {
+      "libelle": "Rééducation proprioceptive"
+     },
+     {
+      "libelle": "Éducation et conseils"
+     }
+    ]
+   },
+   {
+    "libelle": "Massages",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgique"
+     },
+     {
+      "libelle": "Décontracturant"
+     },
+     {
+      "libelle": "Circulatoire"
+     },
+     {
+      "libelle": "Défibrosant"
+     },
+     {
+      "libelle": "Transverse profond"
+     },
+     {
+      "libelle": "Palper-rouler"
+     },
+     {
+      "libelle": "DLM"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilisations",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mobilisations passives"
+     },
+     {
+      "libelle": "Mobilisations actives"
+     },
+     {
+      "libelle": "Mobilisations activo-passives"
+     },
+     {
+      "libelle": "Mobilisations spécifiques"
+     },
+     {
+      "libelle": "Postures"
+     },
+     {
+      "libelle": "Tractions axiales"
+     },
+     {
+      "libelle": "Contracté-relâché"
+     },
+     {
+      "libelle": "Étirements musculaires"
+     },
+     {
+      "libelle": "Stretching"
+     },
+     {
+      "libelle": "Auto-étirements"
+     }
+    ]
+   },
+   {
+    "libelle": "Reprogrammation neuro-musculaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Stimulation éversion/inversion"
+     },
+     {
+      "libelle": "Travail global"
+     },
+     {
+      "libelle": "Exercices fonctionnels"
+     },
+     {
+      "libelle": "Travail statique"
+     },
+     {
+      "libelle": "Travail dynamique"
+     },
+     {
+      "libelle": "Travail proprioceptif"
+     },
+     {
+      "libelle": "Travail sur plan incliné"
+     },
+     {
+      "libelle": "Autres exercices RNM"
+     }
+    ]
+   },
+   {
+    "libelle": "Physiothérapie",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Électro-antalgique"
+     },
+     {
+      "libelle": "Électrostimulation musculaire"
+     },
+     {
+      "libelle": "Cryothérapie"
+     },
+     {
+      "libelle": "Thermothérapie"
+     },
+     {
+      "libelle": "Ultrasons"
+     },
+     {
+      "libelle": "Ondes de choc"
+     },
+     {
+      "libelle": "Pressothérapie"
+     },
+     {
+      "libelle": "Balnéothérapie"
+     }
+    ]
+   },
+   {
+    "libelle": "Appareillage",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bandage compressif"
+     },
+     {
+      "libelle": "Orthèse"
+     },
+     {
+      "libelle": "Contention"
+     },
+     {
+      "libelle": "Strapping"
+     }
+    ]
+   },
+   {
+    "libelle": "Contre la douleur et l'œdème",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bandage compressif"
+     },
+     {
+      "libelle": "Contention adhésive"
+     },
+     {
+      "libelle": "Orthèse semi-rigide"
+     },
+     {
+      "libelle": "Cryothérapie"
+     },
+     {
+      "libelle": "Massage antalgique"
+     },
+     {
+      "libelle": "Pressothérapie"
+     },
+     {
+      "libelle": "DLM"
+     },
+     {
+      "libelle": "Basses fréquences"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres techniques",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Autres traitements",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "À noter – observations",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

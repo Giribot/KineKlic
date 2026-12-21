@@ -1,0 +1,51 @@
+{
+ "groupe": {
+  "parent_titre": "Rachis – compléments",
+  "titre": "Bilans complets (compléments) – Rachis – compléments",
+  "items": [
+   {
+    "libelle": "Statique sagittale – insuffisance de courbure (complet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Insuffisance de courbure et dos plat"
+     },
+     {
+      "libelle": "Insuffisance de courbure et dos creux"
+     }
+    ]
+   },
+   {
+    "libelle": "Extensibilité des ischio-jambiers – angle (complet)",
+    "type_code": "angle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Techniques rachis – apprentissage (complet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Apprentissage du verrouillage lombaire"
+     },
+     {
+      "libelle": "Allongement axial actif"
+     }
+    ]
+   }
+  ]
+ }
+}

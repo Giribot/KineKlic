@@ -1,0 +1,114 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités par articulation",
+  "titre": "Mobilités – Épaule",
+  "items": [
+   {
+    "libelle": "Mobilité globale – Épaule",
+    "type_code": "choix",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion – Épaule (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension – Épaule (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 60,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Abduction – Épaule (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 180,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Adduction – Épaule (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 40,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation latérale – Épaule (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 90,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Rotation médiale – Épaule (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 90,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Remarques mobilité – Épaule",
+    "type_code": "texte",
+    "tags": "mobilite,articulation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

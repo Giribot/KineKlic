@@ -1,0 +1,95 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités par articulation",
+  "titre": "Mobilités – Main et doigts",
+  "items": [
+   {
+    "libelle": "Mobilité globale – Main",
+    "type_code": "choix",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion des MCP – Main (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 90,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension des MCP – Main (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 45,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion des IPP – Main (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 110,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Distance pulpe-paume (cm) – Main",
+    "type_code": "numerique",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Opposition du pouce (Kapandji, 0 à 10) – Main",
+    "type_code": "regle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Remarques mobilité – Main",
+    "type_code": "texte",
+    "tags": "mobilite,articulation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

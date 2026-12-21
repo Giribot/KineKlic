@@ -1,0 +1,152 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités synthétiques",
+  "titre": "Coureur à pied – Mobilités synthétiques",
+  "items": [
+   {
+    "libelle": "Mouvements du tronc",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complet sur tous les axes"
+     },
+     {
+      "libelle": "Rotation gauche diminuée"
+     },
+     {
+      "libelle": "Rotation droite diminuée"
+     },
+     {
+      "libelle": "Flexion diminuée"
+     },
+     {
+      "libelle": "Extension diminuée"
+     },
+     {
+      "libelle": "Inclinaison gauche diminuée"
+     },
+     {
+      "libelle": "Inclinaison droite diminuée"
+     }
+    ]
+   },
+   {
+    "libelle": "Mouvements du tronc douloureux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Mouvements du membre inférieur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complets"
+     },
+     {
+      "libelle": "Flexion diminuée"
+     },
+     {
+      "libelle": "Extension diminuée"
+     }
+    ]
+   },
+   {
+    "libelle": "Mouvements du membre inférieur douloureux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Mouvements du membre supérieur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complets"
+     },
+     {
+      "libelle": "Incomplets"
+     },
+     {
+      "libelle": "Balancement diminué"
+     },
+     {
+      "libelle": "Écartement diminué"
+     }
+    ]
+   },
+   {
+    "libelle": "Mouvements du membre supérieur douloureux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Fente avant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Réalisée sans limitation"
+     },
+     {
+      "libelle": "Réalisée avec limitation"
+     }
+    ]
+   },
+   {
+    "libelle": "Fente avant douloureuse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

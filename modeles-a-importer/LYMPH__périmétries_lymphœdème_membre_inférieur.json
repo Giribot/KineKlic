@@ -1,0 +1,177 @@
+{
+ "groupe": {
+  "parent_titre": "Périmétries (lymphœdème membre inférieur)",
+  "titre": "Lymphœdème (membres inf. / sup. / cancer du sein) – Périmétries (lymphœdème membre inférieur)",
+  "items": [
+   {
+    "libelle": "Périmètre de cuisse à +20 cm de la patella (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 120.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de cuisse à +15 cm de la patella (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 120.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de cuisse à +10 cm de la patella (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 120.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de cuisse à +5 cm de la patella (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 120.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du genou (patella, lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 100.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de jambe à -5 cm de la patella (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 100.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de jambe à -10 cm de la patella (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 100.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de jambe à -15 cm de la patella (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 100.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre à +10 cm des malléoles (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre à +5 cm des malléoles (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre malléolaire (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre du cou-de-pied (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre en 8 de la cheville (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 80.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   }
+  ]
+ }
+}

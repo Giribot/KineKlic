@@ -1,0 +1,249 @@
+{
+ "groupe": {
+  "parent_titre": "Anamnèse et lymphœdème (spécifique)",
+  "titre": "Lymphœdème (membres inf. / sup. / cancer du sein) – Anamnèse et lymphœdème (spécifique)",
+  "items": [
+   {
+    "libelle": "IMC (lymphœdème)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.1,
+     "unite": "kg/m²"
+    }
+   },
+   {
+    "libelle": "Chirurgie et traitements (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Chirurgie ganglionnaire inguinale"
+     },
+     {
+      "libelle": "Biopsie"
+     },
+     {
+      "libelle": "Radiothérapie"
+     },
+     {
+      "libelle": "Chimiothérapie"
+     }
+    ]
+   },
+   {
+    "libelle": "Détails morphostatiques (lymphœdème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Date d'apparition du lymphœdème (jj/mm/aaaa)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Étiologie du lymphœdème",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Primaire"
+     },
+     {
+      "libelle": "Secondaire"
+     }
+    ]
+   },
+   {
+    "libelle": "Localisation du lymphœdème",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Distal"
+     },
+     {
+      "libelle": "Suspendu"
+     },
+     {
+      "libelle": "Proximal"
+     },
+     {
+      "libelle": "Généralisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Chronologie du lymphœdème",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Congénital (syndrome de Milroy)"
+     },
+     {
+      "libelle": "Précoce (syndrome de Meige)"
+     },
+     {
+      "libelle": "Adulte ou tardif"
+     }
+    ]
+   },
+   {
+    "libelle": "Évolution (stade du lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Stade I"
+     },
+     {
+      "libelle": "Stade II"
+     },
+     {
+      "libelle": "Stade II avancé"
+     },
+     {
+      "libelle": "Stade III"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs aggravants (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surinfection"
+     },
+     {
+      "libelle": "Phlébite"
+     },
+     {
+      "libelle": "Affection tumorale"
+     },
+     {
+      "libelle": "Récidive cancéreuse"
+     },
+     {
+      "libelle": "Radiculalgie"
+     },
+     {
+      "libelle": "Artérite"
+     },
+     {
+      "libelle": "Sténose veineuse"
+     },
+     {
+      "libelle": "Insuffisance veineuse"
+     },
+     {
+      "libelle": "Surpoids"
+     },
+     {
+      "libelle": "Obésité"
+     }
+    ]
+   },
+   {
+    "libelle": "Complications (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleur"
+     },
+     {
+      "libelle": "Fièvre"
+     },
+     {
+      "libelle": "Signes locaux inflammatoires"
+     },
+     {
+      "libelle": "Érysipèle"
+     },
+     {
+      "libelle": "Lymphangite"
+     },
+     {
+      "libelle": "Fasciite nécrosante"
+     },
+     {
+      "libelle": "Fibrose cutanée"
+     },
+     {
+      "libelle": "Hyperkératose"
+     }
+    ]
+   },
+   {
+    "libelle": "Précisions étiologiques (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aplasie"
+     },
+     {
+      "libelle": "Unilatéral"
+     },
+     {
+      "libelle": "Bilatéral distal"
+     },
+     {
+      "libelle": "Hypoplasie lymphatique"
+     },
+     {
+      "libelle": "Insuffisance veineuse chronique"
+     },
+     {
+      "libelle": "Filariose"
+     },
+     {
+      "libelle": "Infection récurrente"
+     },
+     {
+      "libelle": "Lésion chirurgicale"
+     },
+     {
+      "libelle": "Tumeur maligne"
+     },
+     {
+      "libelle": "Traumatisme"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (anamnèse lymphœdème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "groupe": {
+  "parent_titre": "Vie quotidienne, objectifs et traitements (lymphœdème)",
+  "titre": "Lymphœdème (membres inf. / sup. / cancer du sein) – Vie quotidienne, objectifs et traitements (lymphœdème)",
+  "items": [
+   {
+    "libelle": "Perturbation des activités de vie quotidienne (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Activités de vie quotidienne impossibles (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Monter et descendre des escaliers"
+     },
+     {
+      "libelle": "Marcher en pente et en descente"
+     },
+     {
+      "libelle": "Marche en terrain inégal"
+     },
+     {
+      "libelle": "Travail"
+     },
+     {
+      "libelle": "Sport"
+     },
+     {
+      "libelle": "Loisirs"
+     },
+     {
+      "libelle": "Conduite"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités professionnelles (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités de loisirs (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Vie sociale (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Possible"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (vie quotidienne lymphœdème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Objectifs volumétriques",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Réduire le volume de l'œdème"
+     },
+     {
+      "libelle": "Augmenter la réduction obtenue"
+     },
+     {
+      "libelle": "Maintenir la réduction obtenue"
+     }
+    ]
+   },
+   {
+    "libelle": "Complications et prévention",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Diminuer l'incidence des complications infectieuses"
+     },
+     {
+      "libelle": "Diminuer l'incidence des complications rhumatologiques"
+     },
+     {
+      "libelle": "Augmenter l'autonomie du patient"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs (AVQ) (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Retrouver la capacité à travailler"
+     },
+     {
+      "libelle": "Retrouver les capacités sportives"
+     },
+     {
+      "libelle": "Retrouver la capacité à conduire"
+     },
+     {
+      "libelle": "Améliorer la vie sociale"
+     },
+     {
+      "libelle": "Permettre la reprise des loisirs"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs (lymphœdème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Traitements spécifiques (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Thérapie décongestive complexe"
+     },
+     {
+      "libelle": "DLM"
+     },
+     {
+      "libelle": "Bandes"
+     },
+     {
+      "libelle": "Bas de compression"
+     },
+     {
+      "libelle": "Manchons compressifs"
+     },
+     {
+      "libelle": "Orthèse de compression"
+     },
+     {
+      "libelle": "Pressothérapie"
+     },
+     {
+      "libelle": "Exercices physiques sous bandage"
+     }
+    ]
+   },
+   {
+    "libelle": "Traitements spécifiques II (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Soins de la peau"
+     },
+     {
+      "libelle": "Éducation du patient"
+     },
+     {
+      "libelle": "Soutien psychologique"
+     },
+     {
+      "libelle": "Apprentissage des auto-soins"
+     }
+    ]
+   },
+   {
+    "libelle": "Gain de mobilité (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mobilisations active et passive"
+     },
+     {
+      "libelle": "Mobilisations spécifiques"
+     },
+     {
+      "libelle": "Contracté-relâché"
+     },
+     {
+      "libelle": "Stretching"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilisations (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mobilisations passives"
+     },
+     {
+      "libelle": "Mobilisations actives"
+     },
+     {
+      "libelle": "Mobilisations activo-passives"
+     },
+     {
+      "libelle": "Mobilisations spécifiques"
+     },
+     {
+      "libelle": "Postures"
+     },
+     {
+      "libelle": "Tractions axiales"
+     },
+     {
+      "libelle": "Contracté-relâché"
+     },
+     {
+      "libelle": "Étirements musculaires"
+     },
+     {
+      "libelle": "Stretching"
+     },
+     {
+      "libelle": "Auto-étirements"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres traitements (lymphœdème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "À noter (observations lymphœdème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

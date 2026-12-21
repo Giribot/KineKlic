@@ -1,0 +1,1092 @@
+{
+ "groupe": {
+  "parent_titre": "Tests debout",
+  "titre": "McKenzie cervical (bilan complet) – Tests debout",
+  "items": [
+   {
+    "libelle": "Symptômes avant test (debout)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Protrusion"
+     }
+    ]
+   },
+   {
+    "libelle": "Protrusion – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Protrusion – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Protrusion – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Protrusion – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Protrusion – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Protrusion – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Protrusion – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Protrusion – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Protrusion – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Protrusion – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Flexion – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Flexion – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Flexion – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Flexion – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Flexion – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Flexion – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Rétraction – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Rétraction – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-extension – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-extension – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-extension – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Rétraction-extension – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-extension – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-extension – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-flexion – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-flexion – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-flexion – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Rétraction-flexion – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Rétraction-flexion – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-flexion – symptômes pendant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-flexion – symptômes après",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Produit"
+     },
+     {
+      "libelle": "Aboli"
+     },
+     {
+      "libelle": "Augmenté"
+     },
+     {
+      "libelle": "Diminué"
+     },
+     {
+      "libelle": "Sans effet"
+     },
+     {
+      "libelle": "Centralise"
+     },
+     {
+      "libelle": "Périphérise"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-flexion – nombre de répétitions",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Répétitions : Rétraction-flexion – force",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression patient"
+     },
+     {
+      "libelle": "Surpression thérapeute"
+     },
+     {
+      "libelle": "Contre-résistance"
+     },
+     {
+      "libelle": "Charge additionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Répétitions : Rétraction-flexion – réponse mécanique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmente l'amplitude"
+     },
+     {
+      "libelle": "Diminue l'amplitude"
+     },
+     {
+      "libelle": "Sans effet"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "groupe": {
+  "parent_titre": "Fonctionnel",
+  "titre": "Cheville (bilan détaillé) – Fonctionnel",
+  "items": [
+   {
+    "libelle": "Stabilité fonctionnelle (yeux ouverts)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Appui unipodal possible"
+     },
+     {
+      "libelle": "Pointe des pieds en appui unipodal possible"
+     },
+     {
+      "libelle": "Sautiller sur 2 pieds possible"
+     },
+     {
+      "libelle": "Sautiller d'un pied sur l'autre possible"
+     },
+     {
+      "libelle": "Trottiner possible"
+     },
+     {
+      "libelle": "Sauter sur 2 pieds possible"
+     },
+     {
+      "libelle": "Sauter sur 1 pied possible"
+     }
+    ]
+   },
+   {
+    "libelle": "Stabilité fonctionnelle (yeux fermés)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Appui unipodal possible"
+     },
+     {
+      "libelle": "Pointe des pieds en appui unipodal possible"
+     },
+     {
+      "libelle": "Sautiller sur 2 pieds possible"
+     },
+     {
+      "libelle": "Sautiller d'un pied sur l'autre possible"
+     },
+     {
+      "libelle": "Trottiner possible"
+     },
+     {
+      "libelle": "Sauter sur 2 pieds possible"
+     },
+     {
+      "libelle": "Sauter sur 1 pied possible"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques sur la stabilité",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Marche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     },
+     {
+      "libelle": "Avec déficit de force"
+     },
+     {
+      "libelle": "Avec aide technique"
+     }
+    ]
+   },
+   {
+    "libelle": "Périmètre de marche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun"
+     },
+     {
+      "libelle": "Quelques mètres"
+     },
+     {
+      "libelle": "Quelques dizaines de mètres"
+     },
+     {
+      "libelle": "Quelques centaines de mètres"
+     },
+     {
+      "libelle": "Plus d'un kilomètre"
+     }
+    ]
+   },
+   {
+    "libelle": "Distance de marche (< 100 m, en mètres)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Distance de marche (> 100 m, en mètres)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques sur la marche",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Accroupissement",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     },
+     {
+      "libelle": "Avec déficit de force"
+     }
+    ]
+   },
+   {
+    "libelle": "Escaliers",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     },
+     {
+      "libelle": "Avec déficit de force"
+     },
+     {
+      "libelle": "Avec rampe"
+     },
+     {
+      "libelle": "1 étage"
+     },
+     {
+      "libelle": "2 étages"
+     },
+     {
+      "libelle": "3 étages ou plus"
+     }
+    ]
+   },
+   {
+    "libelle": "Appui unipodal sur pointe du pied",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     },
+     {
+      "libelle": "Avec déficit de force"
+     }
+    ]
+   },
+   {
+    "libelle": "Appui unipodal",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     }
+    ]
+   },
+   {
+    "libelle": "Courir",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     },
+     {
+      "libelle": "Avec déficit de force"
+     },
+     {
+      "libelle": "Avec aide technique"
+     }
+    ]
+   },
+   {
+    "libelle": "Trottiner",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     },
+     {
+      "libelle": "Avec déficit de force"
+     }
+    ]
+   },
+   {
+    "libelle": "Sauter",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     },
+     {
+      "libelle": "Avec déficit de force"
+     }
+    ]
+   },
+   {
+    "libelle": "Sautiller",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Avec déséquilibre"
+     },
+     {
+      "libelle": "Avec appréhension"
+     },
+     {
+      "libelle": "Avec déficit de force"
+     },
+     {
+      "libelle": "Exécuté sur un seul pied"
+     },
+     {
+      "libelle": "Exécuté en alternant les pieds"
+     },
+     {
+      "libelle": "Exécuté sur les deux pieds"
+     }
+    ]
+   }
+  ]
+ }
+}

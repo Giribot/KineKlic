@@ -1,0 +1,201 @@
+{
+ "groupe": {
+  "parent_titre": "Douleur et trophicité (lymphœdème)",
+  "titre": "Lymphœdème (membres inf. / sup. / cancer du sein) – Douleur et trophicité (lymphœdème)",
+  "items": [
+   {
+    "libelle": "EVA en position debout prolongée (lymphœdème)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA pendant la marche (lymphœdème)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA en position assise prolongée (lymphœdème)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA diurne (lymphœdème)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA nocturne (lymphœdème)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (douleur lymphœdème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Signe du godet (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Temps de résilience au godet",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Nul (pachydermie ou lipodystrophie)"
+     },
+     {
+      "libelle": "Environ une minute (insuffisance veineuse)"
+     },
+     {
+      "libelle": "Plus d'une minute (lymphatique)"
+     }
+    ]
+   },
+   {
+    "libelle": "Signe de Stemmer",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Vrai positif"
+     },
+     {
+      "libelle": "Faux positif"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Vrai négatif"
+     },
+     {
+      "libelle": "Faux négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Texture du lymphœdème",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mou"
+     },
+     {
+      "libelle": "Ferme"
+     },
+     {
+      "libelle": "Spongieux"
+     },
+     {
+      "libelle": "Induré"
+     },
+     {
+      "libelle": "Élastique"
+     },
+     {
+      "libelle": "Engraissé"
+     },
+     {
+      "libelle": "Fibreux"
+     }
+    ]
+   },
+   {
+    "libelle": "Aspect cutané (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Œdème"
+     },
+     {
+      "libelle": "Hématome"
+     },
+     {
+      "libelle": "Rougeur"
+     },
+     {
+      "libelle": "Chaleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Trophicité (lymphœdème)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Œdème"
+     },
+     {
+      "libelle": "Épanchement"
+     },
+     {
+      "libelle": "Hématome"
+     },
+     {
+      "libelle": "Chaleur"
+     },
+     {
+      "libelle": "Rougeur"
+     },
+     {
+      "libelle": "Lésion cutanée"
+     },
+     {
+      "libelle": "Cicatrice"
+     },
+     {
+      "libelle": "Trouble de la sudation"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (trophicité lymphœdème)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

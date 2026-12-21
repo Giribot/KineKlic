@@ -1,0 +1,504 @@
+{
+ "groupe": {
+  "parent_titre": "Découverte de l'espace",
+  "titre": "Méthode Michèle Forestier (bilan du jeune enfant) – Découverte de l'espace",
+  "items": [
+   {
+    "libelle": "S'installe avec aide sur le côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À droite"
+     },
+     {
+      "libelle": "À gauche"
+     },
+     {
+      "libelle": "Aucun"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire sur le type d'aide (installation sur le côté)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "S'installe seul sur le côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À droite"
+     },
+     {
+      "libelle": "À gauche"
+     },
+     {
+      "libelle": "Aucun"
+     }
+    ]
+   },
+   {
+    "libelle": "Maintient la position sur le côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À droite"
+     },
+     {
+      "libelle": "À gauche"
+     },
+     {
+      "libelle": "Aucun"
+     }
+    ]
+   },
+   {
+    "libelle": "Gêné sur le côté – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Gêné sur le côté par",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "La tête"
+     },
+     {
+      "libelle": "Le membre supérieur"
+     },
+     {
+      "libelle": "Le membre inférieur"
+     },
+     {
+      "libelle": "Le bassin"
+     }
+    ]
+   },
+   {
+    "libelle": "Retour sur le dos – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Retour sur le dos",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Contrôlé"
+     },
+     {
+      "libelle": "Absence de contrôle"
+     }
+    ]
+   },
+   {
+    "libelle": "Se retourne avec aide dos-ventre",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Par la gauche"
+     },
+     {
+      "libelle": "Par la droite"
+     },
+     {
+      "libelle": "Aucun"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire sur le type d'aide (dos-ventre)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Guidance dos-ventre",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bassin"
+     },
+     {
+      "libelle": "MS - épaule"
+     },
+     {
+      "libelle": "MI"
+     },
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     }
+    ]
+   },
+   {
+    "libelle": "Se retourne dos-ventre sans aide",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Par la gauche"
+     },
+     {
+      "libelle": "Par la droite"
+     },
+     {
+      "libelle": "Aucun"
+     },
+     {
+      "libelle": "Spontanéité"
+     },
+     {
+      "libelle": "Manque de spontanéité"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaires sur la qualité (dos-ventre)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Se retourne avec aide ventre-dos",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Par la gauche"
+     },
+     {
+      "libelle": "Par la droite"
+     },
+     {
+      "libelle": "Aucun"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire sur le type d'aide (ventre-dos)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Guidance ventre-dos",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Par le MS - épaules"
+     },
+     {
+      "libelle": "Par le MI"
+     },
+     {
+      "libelle": "Par le bassin"
+     },
+     {
+      "libelle": "La tête"
+     },
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     }
+    ]
+   },
+   {
+    "libelle": "Se retourne ventre-dos sans aide",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Par la gauche"
+     },
+     {
+      "libelle": "Contrôle à gauche"
+     },
+     {
+      "libelle": "Manque de contrôle à gauche"
+     },
+     {
+      "libelle": "Par la droite"
+     },
+     {
+      "libelle": "Contrôle par la droite"
+     },
+     {
+      "libelle": "Manque de contrôle à droite"
+     },
+     {
+      "libelle": "Spontanéité"
+     },
+     {
+      "libelle": "Manque de spontanéité"
+     },
+     {
+      "libelle": "Sur support mou"
+     },
+     {
+      "libelle": "Sur support dur"
+     }
+    ]
+   },
+   {
+    "libelle": "Fait des rouler-bouler",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrie"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire sur la qualité (rouler-bouler)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Pivots",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Démarre le mouvement à droite"
+     },
+     {
+      "libelle": "Démarre le mouvement à gauche"
+     },
+     {
+      "libelle": "Enchaîne plusieurs mouvements à droite"
+     },
+     {
+      "libelle": "Enchaîne plusieurs mouvements à gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Pivots – gêné par",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "La tête (repose sa tête)"
+     },
+     {
+      "libelle": "Le MS droit"
+     },
+     {
+      "libelle": "Le MS gauche"
+     },
+     {
+      "libelle": "Le MI droit"
+     },
+     {
+      "libelle": "Le MI gauche"
+     },
+     {
+      "libelle": "Le transfert d'appui à droite"
+     },
+     {
+      "libelle": "Le transfert d'appui à gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Rampe en arrière",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Qualité du ramper avant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rampe uniquement par les MS"
+     },
+     {
+      "libelle": "Rampe de manière symétrique et coordonnée"
+     },
+     {
+      "libelle": "Ramper asymétrique (préciser en commentaire)"
+     },
+     {
+      "libelle": "Investit l'espace"
+     },
+     {
+      "libelle": "N'investit pas l'espace"
+     },
+     {
+      "libelle": "Escalade des petites hauteurs"
+     },
+     {
+      "libelle": "N'escalade pas"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaires sur la qualité du ramper",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Le 4 pattes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'installe seul à 4 pattes"
+     },
+     {
+      "libelle": "Maintient la position 4 pattes"
+     },
+     {
+      "libelle": "Modifie ses appuis en position 4 pattes"
+     },
+     {
+      "libelle": "Se déplace à 4 pattes sur une courte distance"
+     },
+     {
+      "libelle": "Investit l'espace à 4 pattes"
+     },
+     {
+      "libelle": "Escalade une petite hauteur à 4 pattes"
+     },
+     {
+      "libelle": "Escalade une grande hauteur à 4 pattes"
+     },
+     {
+      "libelle": "Passe par-dessus des obstacles au sol à 4 pattes"
+     },
+     {
+      "libelle": "Monte une pente à 4 pattes"
+     }
+    ]
+   },
+   {
+    "libelle": "Gêné pour le 4 pattes par",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Repoussé sur les MS"
+     },
+     {
+      "libelle": "Abduction des MI"
+     },
+     {
+      "libelle": "Transferts d'appui"
+     },
+     {
+      "libelle": "Coordination"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaires sur la qualité du 4 pattes (dissociation, coordination)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

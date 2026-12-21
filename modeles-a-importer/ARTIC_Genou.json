@@ -1,0 +1,62 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités par articulation",
+  "titre": "Mobilités – Genou",
+  "items": [
+   {
+    "libelle": "Mobilité globale – Genou",
+    "type_code": "choix",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion – Genou (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 150,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Extension – Genou (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 10,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Remarques mobilité – Genou",
+    "type_code": "texte",
+    "tags": "mobilite,articulation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

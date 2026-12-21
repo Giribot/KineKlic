@@ -1,0 +1,277 @@
+{
+ "groupe": {
+  "parent_titre": "Examen et douleur",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Examen et douleur",
+  "items": [
+   {
+    "libelle": "Symptômes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleurs"
+     },
+     {
+      "libelle": "Bruits articulaires (G)"
+     },
+     {
+      "libelle": "Bruits articulaires (D)"
+     },
+     {
+      "libelle": "Dyskinésies"
+     },
+     {
+      "libelle": "Parafonctions"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres symptômes",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA (G)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA (D)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA diurne",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA nocturne",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA ATM (G)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA ATM (D)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA tempe (G)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA tempe (D)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA mâchoire (G)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA mâchoire (D)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA colonne cervicale (G)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA colonne cervicale (D)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA oreille (G)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA oreille (D)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Localisation de la douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "ATM (G)"
+     },
+     {
+      "libelle": "ATM (D)"
+     },
+     {
+      "libelle": "Tempe (G)"
+     },
+     {
+      "libelle": "Tempe (D)"
+     },
+     {
+      "libelle": "Mâchoire (G)"
+     },
+     {
+      "libelle": "Mâchoire (D)"
+     },
+     {
+      "libelle": "Colonne cervicale (G)"
+     },
+     {
+      "libelle": "Colonne cervicale (D)"
+     },
+     {
+      "libelle": "Oreille (G)"
+     },
+     {
+      "libelle": "Oreille (D)"
+     }
+    ]
+   },
+   {
+    "libelle": "Majoration douleur : mastication",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Majoration douleur : ouverture buccale",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Majoration douleur : claquement",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Majoration douleur : le matin",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Majoration douleur : le soir",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Majoration douleur : pendant les parafonctions",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Majoration douleur : toute la journée",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 100.0,
+     "pas": 5.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Autres majorations de la douleur",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

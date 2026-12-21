@@ -1,0 +1,149 @@
+{
+ "groupe": {
+  "parent_titre": "Fonction de la main",
+  "titre": "Main (éléments spécifiques ; scores Cochin et QuickDASH fournis à part) – Fonction de la main",
+  "items": [
+   {
+    "libelle": "Gêne pour…",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Manger"
+     },
+     {
+      "libelle": "Se laver"
+     },
+     {
+      "libelle": "S'habiller"
+     },
+     {
+      "libelle": "Écrire"
+     },
+     {
+      "libelle": "Attraper des objets légers"
+     },
+     {
+      "libelle": "Attraper des objets lourds"
+     },
+     {
+      "libelle": "Verser"
+     },
+     {
+      "libelle": "Visser"
+     },
+     {
+      "libelle": "Serrer"
+     },
+     {
+      "libelle": "Porter"
+     }
+    ]
+   },
+   {
+    "libelle": "Fonctions impossibles",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'habiller seul"
+     },
+     {
+      "libelle": "Manger seul"
+     },
+     {
+      "libelle": "Se laver seul"
+     },
+     {
+      "libelle": "Ouvrir un meuble haut"
+     },
+     {
+      "libelle": "Utiliser des objets lourds"
+     },
+     {
+      "libelle": "Utiliser des objets légers"
+     }
+    ]
+   },
+   {
+    "libelle": "Gestes impossibles (main)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Main-tête"
+     },
+     {
+      "libelle": "Main-bouche"
+     },
+     {
+      "libelle": "Main-nuque"
+     },
+     {
+      "libelle": "Main-dos"
+     },
+     {
+      "libelle": "Main-sacrum"
+     },
+     {
+      "libelle": "Main-oreille opposée"
+     },
+     {
+      "libelle": "Toucher ses mains dans le dos (côté lésé en haut)"
+     },
+     {
+      "libelle": "Toucher ses mains dans le dos (côté lésé en bas)"
+     }
+    ]
+   },
+   {
+    "libelle": "Côté dominant (main)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Droitier"
+     },
+     {
+      "libelle": "Gaucher"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs (gestes du membre supérieur) – main",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Enfiler un T-shirt"
+     },
+     {
+      "libelle": "Mettre ses chaussures"
+     },
+     {
+      "libelle": "Mettre une veste"
+     },
+     {
+      "libelle": "Ouvrir un meuble haut"
+     },
+     {
+      "libelle": "Se servir d'un couteau"
+     },
+     {
+      "libelle": "Se servir d'une carafe"
+     }
+    ]
+   }
+  ]
+ }
+}

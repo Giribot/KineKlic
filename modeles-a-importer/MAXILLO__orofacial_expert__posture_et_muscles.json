@@ -1,0 +1,136 @@
+{
+ "groupe": {
+  "parent_titre": "Oro-facial expert – posture et muscles",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Oro-facial expert – posture et muscles",
+  "items": [
+   {
+    "libelle": "Morphostatique de la tête (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Inclinaison G"
+     },
+     {
+      "libelle": "Inclinaison D"
+     },
+     {
+      "libelle": "Translatée G"
+     },
+     {
+      "libelle": "Translatée D"
+     },
+     {
+      "libelle": "Tournée à G"
+     },
+     {
+      "libelle": "Tournée à D"
+     },
+     {
+      "libelle": "Avancée"
+     },
+     {
+      "libelle": "Reculée"
+     },
+     {
+      "libelle": "En flexion"
+     },
+     {
+      "libelle": "En extension"
+     }
+    ]
+   },
+   {
+    "libelle": "Morphostatique du rachis (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hyperlordose"
+     },
+     {
+      "libelle": "Lordose"
+     },
+     {
+      "libelle": "Rectitude"
+     },
+     {
+      "libelle": "Inversion de courbure"
+     },
+     {
+      "libelle": "Inclinaison G"
+     },
+     {
+      "libelle": "Inclinaison D"
+     },
+     {
+      "libelle": "Rotation à G"
+     },
+     {
+      "libelle": "Rotation à D"
+     }
+    ]
+   },
+   {
+    "libelle": "Détails morphostatiques (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Contractures musculaires (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Masséter"
+     },
+     {
+      "libelle": "Temporal"
+     },
+     {
+      "libelle": "Ptérygoïdien médial"
+     },
+     {
+      "libelle": "Ptérygoïdien latéral"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficit d'extensibilité (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun"
+     },
+     {
+      "libelle": "Modéré"
+     },
+     {
+      "libelle": "Important"
+     },
+     {
+      "libelle": "Très important"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (muscles) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

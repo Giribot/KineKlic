@@ -1,0 +1,358 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités et muscles",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Mobilités et muscles",
+  "items": [
+   {
+    "libelle": "Mobilité de l'ATM",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Hyperlaxe"
+     },
+     {
+      "libelle": "Latérodéviée (G)"
+     },
+     {
+      "libelle": "Latérodéviée (D)"
+     },
+     {
+      "libelle": "Blocage (G)"
+     },
+     {
+      "libelle": "Blocage (D)"
+     },
+     {
+      "libelle": "Bruits articulaires"
+     },
+     {
+      "libelle": "Crépitations / claquements (G)"
+     },
+     {
+      "libelle": "Crépitations / claquements (D)"
+     },
+     {
+      "libelle": "Trismus"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité linguale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Déglutition primaire"
+     },
+     {
+      "libelle": "Déglutition secondaire"
+     },
+     {
+      "libelle": "Position de repos haute"
+     },
+     {
+      "libelle": "Position de repos basse"
+     },
+     {
+      "libelle": "Position de repos interposée"
+     },
+     {
+      "libelle": "Respiration nasale"
+     },
+     {
+      "libelle": "Respiration buccale"
+     }
+    ]
+   },
+   {
+    "libelle": "Ouverture buccale",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Diduction gauche",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 20.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Diduction droite",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 20.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Propulsion mandibulaire",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 20.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Rétropulsion mandibulaire",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Temporal postérieur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Non réalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Temporal moyen",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Non réalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Temporal antérieur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Non réalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Masséter (insertion haute)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Non réalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Masséter (corps)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Non réalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Muscles sus-hyoïdiens",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Non réalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Muscles du cou",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Non réalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Ligne",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Non réalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de résilience",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Musculaire"
+     },
+     {
+      "libelle": "Articulaire"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Krogh-Poulsen (bâton à droite)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleur à droite"
+     },
+     {
+      "libelle": "Douleur à gauche"
+     },
+     {
+      "libelle": "Pas de douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Krogh-Poulsen (bâton à gauche)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Douleur à droite"
+     },
+     {
+      "libelle": "Douleur à gauche"
+     },
+     {
+      "libelle": "Pas de douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Exposition émotionnelle",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Faible"
+     },
+     {
+      "libelle": "Moyenne"
+     },
+     {
+      "libelle": "Forte"
+     }
+    ]
+   }
+  ]
+ }
+}

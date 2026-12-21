@@ -1,0 +1,315 @@
+{
+ "groupe": {
+  "parent_titre": "Examen oro-facial",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Examen oro-facial",
+  "items": [
+   {
+    "libelle": "Suivi paramédical",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Orthophoniste"
+     },
+     {
+      "libelle": "Podologue"
+     },
+     {
+      "libelle": "Ophtalmologue"
+     },
+     {
+      "libelle": "Orthoptiste"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Suivi dentaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En cours"
+     },
+     {
+      "libelle": "Récent"
+     },
+     {
+      "libelle": "À venir"
+     }
+    ]
+   },
+   {
+    "libelle": "Succion",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pouce"
+     },
+     {
+      "libelle": "Doudou"
+     },
+     {
+      "libelle": "Doigt"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Bruxisme",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Diurne centré"
+     },
+     {
+      "libelle": "Nocturne centré"
+     },
+     {
+      "libelle": "Nocturne excentré"
+     }
+    ]
+   },
+   {
+    "libelle": "Mastication unilatérale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Examen des lèvres",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Compétence labiale"
+     },
+     {
+      "libelle": "Incompétence labiale"
+     }
+    ]
+   },
+   {
+    "libelle": "Lèvre supérieure",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Courte"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Classe d'angle osseuse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "I"
+     },
+     {
+      "libelle": "II"
+     },
+     {
+      "libelle": "III"
+     }
+    ]
+   },
+   {
+    "libelle": "Dysharmonies dento-maxillaires",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rétroalvéolie"
+     },
+     {
+      "libelle": "Proalvéolie"
+     },
+     {
+      "libelle": "Exoalvéolie"
+     },
+     {
+      "libelle": "Endoalvéolie"
+     }
+    ]
+   },
+   {
+    "libelle": "Béance",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antérieure"
+     },
+     {
+      "libelle": "Latérale gauche"
+     },
+     {
+      "libelle": "Latérale droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Frein labial",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normal"
+     },
+     {
+      "libelle": "Court"
+     },
+     {
+      "libelle": "Coupé"
+     }
+    ]
+   },
+   {
+    "libelle": "Position de repos de la langue (kiné)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Incisives inférieures"
+     },
+     {
+      "libelle": "Interincisive"
+     },
+     {
+      "libelle": "Incisives supérieures"
+     },
+     {
+      "libelle": "Papilles rétro-incisives"
+     }
+    ]
+   },
+   {
+    "libelle": "Hauteur de mobilité linguale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Déficiente"
+     },
+     {
+      "libelle": "Déficiente et gênante pour la rééducation"
+     }
+    ]
+   },
+   {
+    "libelle": "Type de déglutition",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Primaire"
+     },
+     {
+      "libelle": "Physiologique"
+     }
+    ]
+   },
+   {
+    "libelle": "Cinétique mandibulaire à l'ouverture",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rectiligne"
+     },
+     {
+      "libelle": "Déviation gauche"
+     },
+     {
+      "libelle": "Déviation droite"
+     },
+     {
+      "libelle": "Baïonnette"
+     }
+    ]
+   },
+   {
+    "libelle": "Amplitude d'ouverture buccale",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 80.0,
+     "pas": 1.0,
+     "unite": "mm"
+    }
+   },
+   {
+    "libelle": "Symétrie de la diduction",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

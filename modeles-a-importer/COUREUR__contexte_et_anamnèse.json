@@ -1,0 +1,193 @@
+{
+ "groupe": {
+  "parent_titre": "Contexte et anamnèse",
+  "titre": "Coureur à pied – Contexte et anamnèse",
+  "items": [
+   {
+    "libelle": "Motif de consultation",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Latéralité de l'atteinte",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droite"
+     },
+     {
+      "libelle": "Bilatérale"
+     }
+    ]
+   },
+   {
+    "libelle": "Type d'apparition de l'affection",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Traumatisme"
+     },
+     {
+      "libelle": "Accident"
+     },
+     {
+      "libelle": "Progressif"
+     },
+     {
+      "libelle": "Soudain"
+     }
+    ]
+   },
+   {
+    "libelle": "Date d'apparition (jj/mm/aaaa)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Changements dans la pratique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Intensité"
+     },
+     {
+      "libelle": "Volume"
+     },
+     {
+      "libelle": "Surface"
+     },
+     {
+      "libelle": "Dénivelé"
+     },
+     {
+      "libelle": "Technique"
+     },
+     {
+      "libelle": "Matériel (chaussures)"
+     }
+    ]
+   },
+   {
+    "libelle": "Évolution de la maladie",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Amélioration"
+     },
+     {
+      "libelle": "Aggravation"
+     },
+     {
+      "libelle": "Stationnaire"
+     },
+     {
+      "libelle": "Rechute"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs remarquables",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Fatigue"
+     },
+     {
+      "libelle": "Stress"
+     },
+     {
+      "libelle": "Régime"
+     },
+     {
+      "libelle": "Règles"
+     },
+     {
+      "libelle": "Problèmes respiratoires"
+     },
+     {
+      "libelle": "Douleurs thoraciques"
+     },
+     {
+      "libelle": "Compléments alimentaires"
+     }
+    ]
+   },
+   {
+    "libelle": "Traitements médicamenteux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgique"
+     },
+     {
+      "libelle": "Anti-inflammatoires"
+     },
+     {
+      "libelle": "Corticoïdes"
+     },
+     {
+      "libelle": "Insuline"
+     },
+     {
+      "libelle": "Myorelaxants"
+     },
+     {
+      "libelle": "Anticoagulants"
+     },
+     {
+      "libelle": "Psychotropes"
+     },
+     {
+      "libelle": "Hypotenseurs"
+     }
+    ]
+   },
+   {
+    "libelle": "Date de la dernière opération",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Affections associées",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Autres remarques",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

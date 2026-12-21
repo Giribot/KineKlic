@@ -1,0 +1,411 @@
+{
+ "groupe": {
+  "parent_titre": "Découverte du corps – côtés et ventre",
+  "titre": "Méthode Michèle Forestier (bilan du jeune enfant) – Découverte du corps – côtés et ventre",
+  "items": [
+   {
+    "libelle": "Côtés – guidance côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Côtés – guidance",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile"
+     }
+    ]
+   },
+   {
+    "libelle": "Côtés – est à l'aise côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Côtés – est à l'aise",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Côtés – maintient seul avec un bon enroulement côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Côtés – difficultés",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bassin"
+     },
+     {
+      "libelle": "Tronc"
+     },
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "MS"
+     },
+     {
+      "libelle": "MI"
+     }
+    ]
+   },
+   {
+    "libelle": "Côtés – observations",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Ventre – guidance côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Ventre – guidance",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Facile"
+     },
+     {
+      "libelle": "Difficile (préciser en commentaire)"
+     }
+    ]
+   },
+   {
+    "libelle": "Est à l'aise sur le ventre",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non (préciser en commentaire)"
+     }
+    ]
+   },
+   {
+    "libelle": "Ventre – tête",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Repose la tête à droite"
+     },
+     {
+      "libelle": "Ne repose pas la tête à droite"
+     },
+     {
+      "libelle": "Repose la tête à gauche"
+     },
+     {
+      "libelle": "Ne repose pas la tête à gauche"
+     },
+     {
+      "libelle": "Redresse sa tête inférieur à 90°"
+     },
+     {
+      "libelle": "Maintient sa tête inférieur à 90°"
+     },
+     {
+      "libelle": "Redresse la tête à 90°"
+     },
+     {
+      "libelle": "Maintient sa tête à 90°"
+     },
+     {
+      "libelle": "Redressement de la tête associé à l'appui des coudes"
+     },
+     {
+      "libelle": "Redressement de la tête non associé à l'appui des coudes"
+     },
+     {
+      "libelle": "Bonne endurance dans le redressement"
+     },
+     {
+      "libelle": "Faible endurance dans le redressement"
+     },
+     {
+      "libelle": "Inclinaison de la tête à droite"
+     },
+     {
+      "libelle": "Inclinaison de la tête à gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Ventre – orientation de la tête",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oriente sa tête à droite"
+     },
+     {
+      "libelle": "N'oriente pas sa tête à droite"
+     },
+     {
+      "libelle": "Amplitude complète à droite"
+     },
+     {
+      "libelle": "Amplitude non complète à droite"
+     },
+     {
+      "libelle": "Oriente sa tête à gauche"
+     },
+     {
+      "libelle": "N'oriente pas sa tête à gauche"
+     },
+     {
+      "libelle": "Amplitude complète à gauche"
+     },
+     {
+      "libelle": "Amplitude non complète à gauche"
+     }
+    ]
+   },
+   {
+    "libelle": "Ventre – tronc",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bassin posé"
+     },
+     {
+      "libelle": "Prend appui à droite"
+     },
+     {
+      "libelle": "Ne prend pas appui à droite"
+     },
+     {
+      "libelle": "Prend appui à gauche"
+     },
+     {
+      "libelle": "Ne prend pas appui à gauche"
+     },
+     {
+      "libelle": "Change ses appuis"
+     },
+     {
+      "libelle": "Ne change pas ses appuis"
+     },
+     {
+      "libelle": "Centre de gravité haut du corps"
+     },
+     {
+      "libelle": "Centre de gravité bas du corps"
+     },
+     {
+      "libelle": "Extension"
+     },
+     {
+      "libelle": "Mobilité du bassin dans les appuis croisés"
+     },
+     {
+      "libelle": "Manque de mobilité du bassin dans les appuis croisés"
+     }
+    ]
+   },
+   {
+    "libelle": "Ventre – membres supérieurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Organise seul un bon appui des coudes"
+     },
+     {
+      "libelle": "N'organise pas seul l'appui des coudes"
+     },
+     {
+      "libelle": "Maintient seul l'appui des coudes"
+     },
+     {
+      "libelle": "Maintient l'appui des coudes une fois installé"
+     },
+     {
+      "libelle": "Appui coude uniquement à droite"
+     },
+     {
+      "libelle": "Appui coude uniquement à gauche"
+     },
+     {
+      "libelle": "Poings fermés"
+     },
+     {
+      "libelle": "Poings ouverts"
+     },
+     {
+      "libelle": "Saisit l'objet placé devant lui avec MS droit"
+     },
+     {
+      "libelle": "Ne saisit pas l'objet placé devant lui avec MS droit"
+     },
+     {
+      "libelle": "Saisit l'objet placé devant lui avec MS gauche"
+     },
+     {
+      "libelle": "Ne saisit pas l'objet placé devant lui avec MS gauche"
+     },
+     {
+      "libelle": "Saisit l'objet placé à droite"
+     },
+     {
+      "libelle": "Ne saisit pas l'objet placé à droite"
+     },
+     {
+      "libelle": "Saisit l'objet placé à gauche"
+     },
+     {
+      "libelle": "Ne saisit pas l'objet placé à gauche"
+     },
+     {
+      "libelle": "Croise l'axe avec MS droit"
+     },
+     {
+      "libelle": "Ne croise pas l'axe avec MS droit"
+     },
+     {
+      "libelle": "Croise l'axe avec MS gauche"
+     },
+     {
+      "libelle": "Ne croise pas l'axe avec MS gauche"
+     },
+     {
+      "libelle": "Appuis croisés à droite"
+     },
+     {
+      "libelle": "Pas d'appuis croisés à droite"
+     },
+     {
+      "libelle": "Appuis croisés à gauche"
+     },
+     {
+      "libelle": "Pas d'appuis croisés à gauche"
+     },
+     {
+      "libelle": "Se repousse et revient sur les coudes"
+     },
+     {
+      "libelle": "Ne se repousse pas"
+     },
+     {
+      "libelle": "Reste dans le repoussé"
+     }
+    ]
+   },
+   {
+    "libelle": "Ventre – membres inférieurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Contact des pieds au sol"
+     },
+     {
+      "libelle": "Absence de contact des pieds"
+     },
+     {
+      "libelle": "Bonne mobilité à droite"
+     },
+     {
+      "libelle": "Manque de mobilité à droite"
+     },
+     {
+      "libelle": "Bonne mobilité à gauche"
+     },
+     {
+      "libelle": "Manque de mobilité à gauche"
+     },
+     {
+      "libelle": "Appuis croisés à droite"
+     },
+     {
+      "libelle": "Appuis croisés à gauche"
+     }
+    ]
+   }
+  ]
+ }
+}

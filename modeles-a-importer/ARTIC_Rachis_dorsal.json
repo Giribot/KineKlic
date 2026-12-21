@@ -1,0 +1,69 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités par articulation",
+  "titre": "Mobilités – Rachis dorsal",
+  "items": [
+   {
+    "libelle": "Mobilité globale – Rachis dorsal",
+    "type_code": "choix",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation – Rachis dorsal (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 40,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Inclinaison latérale – Rachis dorsal (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 25,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Distance doigts-sol (cm)",
+    "type_code": "numerique",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques mobilité – Rachis dorsal",
+    "type_code": "texte",
+    "tags": "mobilite,articulation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "groupe": {
+  "parent_titre": "Oro-facial expert – fonctions (ventilation, déglutition, phonation)",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Oro-facial expert – fonctions (ventilation, déglutition, phonation)",
+  "items": [
+   {
+    "libelle": "Respiration (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Buccale"
+     },
+     {
+      "libelle": "Nasale"
+     },
+     {
+      "libelle": "Naso-buccale"
+     }
+    ]
+   },
+   {
+    "libelle": "État du nez (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Propre"
+     },
+     {
+      "libelle": "Sale"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du réflexe narinaire (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Rosenthal (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Possible"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Comportement nocturne (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Boit"
+     },
+     {
+      "libelle": "Ronfle"
+     },
+     {
+      "libelle": "Grince des dents"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (ventilation) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Type de déglutition (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Primaire"
+     },
+     {
+      "libelle": "Physiologique"
+     }
+    ]
+   },
+   {
+    "libelle": "Position de la langue à la déglutition (selon le patient) (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Incisives inférieures"
+     },
+     {
+      "libelle": "Interincisive"
+     },
+     {
+      "libelle": "Incisives supérieures"
+     },
+     {
+      "libelle": "Papilles rétro-palatines"
+     },
+     {
+      "libelle": "Arrière"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Position de la langue à la déglutition (selon le kiné) (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Incisives inférieures"
+     },
+     {
+      "libelle": "Interincisive"
+     },
+     {
+      "libelle": "Incisives supérieures"
+     },
+     {
+      "libelle": "Papilles rétro-palatines"
+     },
+     {
+      "libelle": "Arrière"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Contacts latéraux à la déglutition (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Ressentis par le patient"
+     },
+     {
+      "libelle": "Vus par le kiné"
+     },
+     {
+      "libelle": "Indentations"
+     }
+    ]
+   },
+   {
+    "libelle": "Sphère oro-labiale à la déglutition (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Contraction"
+     },
+     {
+      "libelle": "Pas de contraction"
+     }
+    ]
+   },
+   {
+    "libelle": "Muscles masticateurs à la déglutition (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Contraction"
+     },
+     {
+      "libelle": "Pas de contraction"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (déglutition) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Phonation – palatales (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Palais"
+     },
+     {
+      "libelle": "Dents"
+     }
+    ]
+   },
+   {
+    "libelle": "Phonation – sifflantes (oro-facial)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Recul"
+     },
+     {
+      "libelle": "Dents"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (phonation) (oro-facial)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

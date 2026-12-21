@@ -1,0 +1,92 @@
+{
+ "groupe": {
+  "parent_titre": "Conseils et synthèse",
+  "titre": "Coureur à pied – Conseils et synthèse",
+  "items": [
+   {
+    "libelle": "Modification de la pratique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Fréquence de la pratique"
+     },
+     {
+      "libelle": "Durée de session"
+     },
+     {
+      "libelle": "Terrain"
+     },
+     {
+      "libelle": "Intensité"
+     },
+     {
+      "libelle": "Dénivelé"
+     }
+    ]
+   },
+   {
+    "libelle": "Modification de la course",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Agrandir la foulée"
+     },
+     {
+      "libelle": "Réduire la foulée"
+     },
+     {
+      "libelle": "Pose du pied"
+     },
+     {
+      "libelle": "Cadence"
+     },
+     {
+      "libelle": "Position du corps"
+     }
+    ]
+   },
+   {
+    "libelle": "Modification de l'équipement",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Chaussures"
+     },
+     {
+      "libelle": "Orthèses plantaires"
+     }
+    ]
+   },
+   {
+    "libelle": "Diagnostic",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Points clés",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Pronostic",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

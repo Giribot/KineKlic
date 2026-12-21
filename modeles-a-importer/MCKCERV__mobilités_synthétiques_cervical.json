@@ -1,0 +1,224 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités synthétiques (cervical)",
+  "titre": "McKenzie cervical (bilan complet) – Mobilités synthétiques (cervical)",
+  "items": [
+   {
+    "libelle": "Perte synthétique en flexion",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en flexion – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en extension",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en extension – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en glissement latéral droite",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en glissement latéral droite – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en glissement latéral gauche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en glissement latéral gauche – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en rotation droite",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en rotation droite – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en rotation gauche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Majeure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Minime"
+     },
+     {
+      "libelle": "Nulle"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte synthétique en rotation gauche – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   }
+  ]
+ }
+}

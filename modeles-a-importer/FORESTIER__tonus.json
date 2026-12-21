@@ -1,0 +1,174 @@
+{
+ "groupe": {
+  "parent_titre": "Tonus",
+  "titre": "Méthode Michèle Forestier (bilan du jeune enfant) – Tonus",
+  "items": [
+   {
+    "libelle": "SCOM – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "SCOM",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Raideur"
+     },
+     {
+      "libelle": "Contracture"
+     },
+     {
+      "libelle": "Corde"
+     },
+     {
+      "libelle": "Olive"
+     },
+     {
+      "libelle": "Souple"
+     }
+    ]
+   },
+   {
+    "libelle": "Manœuvre du foulard",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Élévation passive de l'épaule – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Prono-supination – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Angle poplité",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 180.0,
+     "pas": 1.0,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Angle des adducteurs",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 180.0,
+     "pas": 1.0,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Dorsiflexion",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 90.0,
+     "pas": 1.0,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Suspension axillaire – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Suspension ventrale",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Suspension dorsale",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Suspension latérale – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Réaction parachute antérieure",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

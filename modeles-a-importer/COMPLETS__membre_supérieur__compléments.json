@@ -1,0 +1,131 @@
+{
+ "groupe": {
+  "parent_titre": "Membre supérieur – compléments",
+  "titre": "Bilans complets (compléments) – Membre supérieur – compléments",
+  "items": [
+   {
+    "libelle": "Périmètre main – palme (complet)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Périmètre main – métacarpes (complet)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Périmètre main – doigts (complet)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "État du tendon du long biceps (complet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normal"
+     },
+     {
+      "libelle": "Épaissi"
+     },
+     {
+      "libelle": "Rompu"
+     },
+     {
+      "libelle": "Luxé"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de la manivelle (Cranck test) (complet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Manœuvre de Leclerc (complet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Palm-up test (complet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Gêne pour attraper des objets (complet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Objets fins"
+     },
+     {
+      "libelle": "Objets lourds"
+     }
+    ]
+   },
+   {
+    "libelle": "Trophicité – signes associés (complet)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Épanchement"
+     },
+     {
+      "libelle": "Lésion cutanée"
+     },
+     {
+      "libelle": "Cicatrice"
+     },
+     {
+      "libelle": "Trouble de la sudation"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "groupe": {
+  "parent_titre": "Objectifs",
+  "titre": "Coureur à pied – Objectifs",
+  "items": [
+   {
+    "libelle": "Objectifs (structurels)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgique"
+     },
+     {
+      "libelle": "Anti-inflammatoire"
+     },
+     {
+      "libelle": "Diminution de l'œdème"
+     },
+     {
+      "libelle": "Gain d'amplitude articulaire"
+     },
+     {
+      "libelle": "Gain de mobilité"
+     },
+     {
+      "libelle": "Gain de souplesse"
+     },
+     {
+      "libelle": "Gain de force musculaire"
+     },
+     {
+      "libelle": "Agir contre les rétractations musculaires"
+     }
+    ]
+   },
+   {
+    "libelle": "Améliorer (structurel)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Équilibre"
+     },
+     {
+      "libelle": "Capacités motrices"
+     },
+     {
+      "libelle": "Capacités de transfert"
+     },
+     {
+      "libelle": "Attitude statique"
+     },
+     {
+      "libelle": "Attitude dynamique"
+     },
+     {
+      "libelle": "Périmètre de déplacements"
+     },
+     {
+      "libelle": "Endurance"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs (fonctionnels)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Amélioration des capacités fonctionnelles"
+     },
+     {
+      "libelle": "Amélioration de l'équilibre"
+     },
+     {
+      "libelle": "Gain de proprioception"
+     }
+    ]
+   },
+   {
+    "libelle": "Améliorer (fonctionnel)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mobilité articulaire"
+     },
+     {
+      "libelle": "Force musculaire"
+     },
+     {
+      "libelle": "Autonomie"
+     },
+     {
+      "libelle": "Capacités AVQ"
+     },
+     {
+      "libelle": "Montée d'escaliers"
+     },
+     {
+      "libelle": "Vitesse de marche"
+     },
+     {
+      "libelle": "Passage d'obstacles"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

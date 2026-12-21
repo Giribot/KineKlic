@@ -1,0 +1,277 @@
+{
+ "groupe": {
+  "parent_titre": "Auto-évaluation et douleur",
+  "titre": "Cheville (bilan détaillé) – Auto-évaluation et douleur",
+  "items": [
+   {
+    "libelle": "Taille",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 250.0,
+     "pas": 1.0,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Poids",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 250.0,
+     "pas": 1.0,
+     "unite": "kg"
+    }
+   },
+   {
+    "libelle": "Situation professionnelle",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Actif"
+     },
+     {
+      "libelle": "Retraité"
+     },
+     {
+      "libelle": "Sans emploi"
+     }
+    ]
+   },
+   {
+    "libelle": "Profession",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Type de travail",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sédentaire"
+     },
+     {
+      "libelle": "Posté"
+     },
+     {
+      "libelle": "Debout"
+     },
+     {
+      "libelle": "Charges lourdes"
+     },
+     {
+      "libelle": "Répétitif"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur EVA",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Horaire de la douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Matin"
+     },
+     {
+      "libelle": "Soir"
+     },
+     {
+      "libelle": "Diurne"
+     },
+     {
+      "libelle": "Nocturne"
+     }
+    ]
+   },
+   {
+    "libelle": "Impact professionnel",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mon travail est perturbé par la douleur"
+     },
+     {
+      "libelle": "Je ne peux plus travailler"
+     },
+     {
+      "libelle": "C'est sans impact"
+     }
+    ]
+   },
+   {
+    "libelle": "Sport(s) pratiqué(s)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Niveau de pratique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sport loisir"
+     },
+     {
+      "libelle": "Compétition"
+     },
+     {
+      "libelle": "Sportif de haut niveau"
+     }
+    ]
+   },
+   {
+    "libelle": "Lieu de vie",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En maison"
+     },
+     {
+      "libelle": "En appartement"
+     },
+     {
+      "libelle": "En établissement médicalisé"
+     }
+    ]
+   },
+   {
+    "libelle": "Lieu de vie – étage",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À l'étage"
+     },
+     {
+      "libelle": "En rez-de-chaussée"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs du patient (plusieurs possibles)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avoir moins mal"
+     },
+     {
+      "libelle": "Pouvoir reprendre le travail"
+     },
+     {
+      "libelle": "Pouvoir refaire du sport"
+     },
+     {
+      "libelle": "Pouvoir conduire à nouveau"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire du patient à son kiné",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur – déclenchement",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À l'effort"
+     },
+     {
+      "libelle": "Au déverrouillage"
+     },
+     {
+      "libelle": "Sur un mouvement précis"
+     },
+     {
+      "libelle": "Au repos"
+     },
+     {
+      "libelle": "Permanente"
+     }
+    ]
+   },
+   {
+    "libelle": "Évolution de la douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Beaucoup mieux"
+     },
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Pas de changement"
+     },
+     {
+      "libelle": "Moins bien"
+     },
+     {
+      "libelle": "Beaucoup moins bien"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques sur la douleur",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA en charge",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "groupe": {
+  "parent_titre": "Paralysie faciale – objectifs, exercices et conseils",
+  "titre": "Maxillo-facial, oro-facial et paralysie faciale – Paralysie faciale – objectifs, exercices et conseils",
+  "items": [
+   {
+    "libelle": "Objectifs (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgiques"
+     },
+     {
+      "libelle": "Récupération dynamique mandibulaire"
+     },
+     {
+      "libelle": "Gestion des bruits articulaires"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Exercices (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Froncer les sourcils"
+     },
+     {
+      "libelle": "Plisser le front"
+     },
+     {
+      "libelle": "Fermer les yeux"
+     },
+     {
+      "libelle": "Plisser le dos du nez"
+     },
+     {
+      "libelle": "Abaisser les narines"
+     },
+     {
+      "libelle": "Montrer les dents"
+     },
+     {
+      "libelle": "Siffler"
+     },
+     {
+      "libelle": "Sourire la bouche ouverte"
+     },
+     {
+      "libelle": "Sourire la bouche fermée"
+     },
+     {
+      "libelle": "Creuser les joues"
+     },
+     {
+      "libelle": "Tirer sur la peau du cou"
+     }
+    ]
+   },
+   {
+    "libelle": "Compliance à l'autorééducation (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Mal réalisée"
+     },
+     {
+      "libelle": "Partiellement réalisée"
+     },
+     {
+      "libelle": "Parfaitement réalisée"
+     }
+    ]
+   },
+   {
+    "libelle": "Moyens et techniques (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Épargnes articulaires"
+     },
+     {
+      "libelle": "Massage intrabuccal"
+     },
+     {
+      "libelle": "Massage extrabuccal"
+     },
+     {
+      "libelle": "Mobilisation active"
+     },
+     {
+      "libelle": "Mobilisation passive spécifique"
+     },
+     {
+      "libelle": "Travail postural"
+     },
+     {
+      "libelle": "Relaxation"
+     },
+     {
+      "libelle": "Plaque occlusale (gouttière de relaxation)"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres techniques (paralysie faciale)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Conseils / préventions (paralysie faciale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Porter des lunettes de soleil"
+     },
+     {
+      "libelle": "Ne pas se frotter les yeux"
+     },
+     {
+      "libelle": "Protéger l'œil"
+     },
+     {
+      "libelle": "Humidifier l'œil"
+     },
+     {
+      "libelle": "Pansement occlusif nocturne"
+     }
+    ]
+   }
+  ]
+ }
+}

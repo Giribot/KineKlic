@@ -1,0 +1,485 @@
+{
+ "groupe": {
+  "parent_titre": "Découverte du corps",
+  "titre": "Méthode Michèle Forestier (bilan du jeune enfant) – Découverte du corps",
+  "items": [
+   {
+    "libelle": "Position de la tête en attitude spontanée",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Extension"
+     },
+     {
+      "libelle": "Rotation gauche"
+     },
+     {
+      "libelle": "Rotation droite"
+     },
+     {
+      "libelle": "Inclinaison gauche"
+     },
+     {
+      "libelle": "Inclinaison droite"
+     },
+     {
+      "libelle": "Dans l'axe"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité de la tête dirigée",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Rotation complète à droite"
+     },
+     {
+      "libelle": "Rotation complète à gauche"
+     },
+     {
+      "libelle": "Peut maintenir la tête dans l'axe"
+     }
+    ]
+   },
+   {
+    "libelle": "Commentaire qualité de la mobilité de la tête",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Attitude du tronc en spontané (virgule, extension…)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Mobilité du tronc",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Change ses appuis"
+     },
+     {
+      "libelle": "Ne change pas ses appuis"
+     },
+     {
+      "libelle": "Enroule son bassin"
+     },
+     {
+      "libelle": "N'enroule pas son bassin"
+     }
+    ]
+   },
+   {
+    "libelle": "RTAC – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "RTAC",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Présent"
+     },
+     {
+      "libelle": "Absent"
+     }
+    ]
+   },
+   {
+    "libelle": "MS – attitude spontanée",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "MS – mouvements antigravitaires",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Endurance"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "MS – mouvements dans les 3 plans",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Poings – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Poings",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Ouvert"
+     },
+     {
+      "libelle": "Fermé"
+     }
+    ]
+   },
+   {
+    "libelle": "Mouvements individualisés des doigts",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Porte les mains à la bouche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Jonction des mains",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Regarde ses mains",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Saisit au contact",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Attrape à distance l'objet",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Croise l'axe – côté",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Croise l'axe",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Manipulation",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Regarde l'objet"
+     },
+     {
+      "libelle": "Amène l'objet à la bouche"
+     },
+     {
+      "libelle": "Passe d'une main à l'autre en passant par la bouche"
+     },
+     {
+      "libelle": "Passe d'une main à l'autre sans passer par la bouche"
+     },
+     {
+      "libelle": "Attrape un jouet dans chaque main"
+     },
+     {
+      "libelle": "Attrape le 3ème objet en lâchant un des 2"
+     },
+     {
+      "libelle": "Attrape le 3ème objet sans lâcher le 2ème"
+     },
+     {
+      "libelle": "Donne l'objet sur demande"
+     },
+     {
+      "libelle": "Vide"
+     },
+     {
+      "libelle": "Remplit"
+     },
+     {
+      "libelle": "Ratissage pour saisir les petits objets"
+     },
+     {
+      "libelle": "Utilise sa pince pouce-index"
+     }
+    ]
+   },
+   {
+    "libelle": "Qualité de la mobilité des MS",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "MI – attitude spontanée",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "MI – mouvements antigravitaires",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité des membres inférieurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non (préciser en commentaire)"
+     },
+     {
+      "libelle": "Dans les 3 plans de l'espace"
+     },
+     {
+      "libelle": "Symétrique"
+     },
+     {
+      "libelle": "Asymétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité des pieds et des genoux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Touche ses genoux"
+     },
+     {
+      "libelle": "Attrape ses pieds avec décollement du bassin et toutes les combinaisons"
+     },
+     {
+      "libelle": "Attrape ses pieds sans investissement du bassin"
+     },
+     {
+      "libelle": "Met les pieds à la bouche avec décollement du bassin"
+     },
+     {
+      "libelle": "Met les pieds à la bouche sans décollement du bassin et/ou sans rotation des hanches"
+     }
+    ]
+   },
+   {
+    "libelle": "Qualité de la mobilité des MI",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

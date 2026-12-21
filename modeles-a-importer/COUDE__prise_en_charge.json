@@ -1,0 +1,144 @@
+{
+ "groupe": {
+  "parent_titre": "Prise en charge",
+  "titre": "Coude (éléments spécifiques ; le reste via SOCLE) – Prise en charge",
+  "items": [
+   {
+    "libelle": "Origine des symptômes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Accident"
+     },
+     {
+      "libelle": "Maladie"
+     },
+     {
+      "libelle": "Intervention chirurgicale"
+     },
+     {
+      "libelle": "Facteur d'âge"
+     }
+    ]
+   },
+   {
+    "libelle": "Date de l'accident",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Attentes du patient",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Réduire la douleur"
+     },
+     {
+      "libelle": "Reprise du travail"
+     },
+     {
+      "libelle": "Reprise des activités sociales et de loisirs"
+     },
+     {
+      "libelle": "Reprise du sport"
+     },
+     {
+      "libelle": "Gain de performance"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur – déclenchement (déverrouillage)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Au déverrouillage"
+     },
+     {
+      "libelle": "À l'effort"
+     },
+     {
+      "libelle": "Au repos"
+     },
+     {
+      "libelle": "Sur un mouvement précis"
+     }
+    ]
+   },
+   {
+    "libelle": "Irradiation douloureuse",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avant-bras postérieur"
+     },
+     {
+      "libelle": "Avant-bras antérieur"
+     },
+     {
+      "libelle": "Bras postérieur"
+     },
+     {
+      "libelle": "Bras antérieur"
+     }
+    ]
+   },
+   {
+    "libelle": "Topographie de la douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Imprécise"
+     },
+     {
+      "libelle": "Antérieure (coracoïdienne, gouttière bicipitale)"
+     },
+     {
+      "libelle": "Postérieure"
+     },
+     {
+      "libelle": "Acromio-claviculaire"
+     },
+     {
+      "libelle": "En regard du bec acromial"
+     }
+    ]
+   },
+   {
+    "libelle": "Irradiation (topographie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Externe deltoïdienne"
+     },
+     {
+      "libelle": "Antérieure le long de la coulisse bicipitale"
+     },
+     {
+      "libelle": "Imprécise"
+     }
+    ]
+   }
+  ]
+ }
+}

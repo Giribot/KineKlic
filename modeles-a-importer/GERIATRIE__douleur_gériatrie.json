@@ -1,0 +1,148 @@
+{
+ "groupe": {
+  "parent_titre": "Douleur (gériatrie)",
+  "titre": "Gériatrie – Douleur (gériatrie)",
+  "items": [
+   {
+    "libelle": "Douleur EVA (gériatrie)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Étiologie de la douleur (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Ostéo-articulaires"
+     },
+     {
+      "libelle": "Neurologiques"
+     },
+     {
+      "libelle": "Artérielles"
+     },
+     {
+      "libelle": "Viscérales"
+     },
+     {
+      "libelle": "Induites"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Évolution de la douleur (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Beaucoup mieux"
+     },
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Pas de changement"
+     },
+     {
+      "libelle": "Moins bien"
+     },
+     {
+      "libelle": "Beaucoup moins bien"
+     }
+    ]
+   },
+   {
+    "libelle": "Syndrome de douleur chronique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Syndrome de douleur aiguë",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Horaire de la douleur (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Matin"
+     },
+     {
+      "libelle": "Soir"
+     },
+     {
+      "libelle": "Diurne"
+     },
+     {
+      "libelle": "Nocturne"
+     }
+    ]
+   },
+   {
+    "libelle": "Déclenchement de la douleur (gériatrie)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À l'effort"
+     },
+     {
+      "libelle": "Au déverrouillage"
+     },
+     {
+      "libelle": "Sur un mouvement précis"
+     },
+     {
+      "libelle": "Au repos"
+     },
+     {
+      "libelle": "Permanente"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (douleur gériatrie)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,552 @@
+{
+ "groupe": {
+  "parent_titre": "Interrogatoire",
+  "titre": "McKenzie cervical (bilan complet) – Interrogatoire",
+  "items": [
+   {
+    "libelle": "Symptômes actuels",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Symptômes depuis…",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Évolution des symptômes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'améliorent"
+     },
+     {
+      "libelle": "Stationnaires"
+     },
+     {
+      "libelle": "Se détériorent"
+     }
+    ]
+   },
+   {
+    "libelle": "Type d'apparition",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Traumatisme"
+     },
+     {
+      "libelle": "Accident"
+     },
+     {
+      "libelle": "Progressif"
+     },
+     {
+      "libelle": "Soudain"
+     }
+    ]
+   },
+   {
+    "libelle": "Symptômes initiaux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Main"
+     }
+    ]
+   },
+   {
+    "libelle": "Symptômes constants",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Main"
+     }
+    ]
+   },
+   {
+    "libelle": "Symptômes intermittents",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tête"
+     },
+     {
+      "libelle": "Cou"
+     },
+     {
+      "libelle": "Bras"
+     },
+     {
+      "libelle": "Avant-bras"
+     },
+     {
+      "libelle": "Main"
+     }
+    ]
+   },
+   {
+    "libelle": "Fonctions empirées",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Penché"
+     },
+     {
+      "libelle": "Assis"
+     },
+     {
+      "libelle": "Se lever"
+     },
+     {
+      "libelle": "Rester debout"
+     },
+     {
+      "libelle": "Tourner la tête"
+     },
+     {
+      "libelle": "Marcher"
+     }
+    ]
+   },
+   {
+    "libelle": "Moments empirés",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Le matin"
+     },
+     {
+      "libelle": "En cours de journée"
+     },
+     {
+      "libelle": "Le soir"
+     },
+     {
+      "libelle": "La nuit"
+     }
+    ]
+   },
+   {
+    "libelle": "État empiré",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En mouvement"
+     },
+     {
+      "libelle": "Immobile"
+     }
+    ]
+   },
+   {
+    "libelle": "Fonctions améliorées",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Penché"
+     },
+     {
+      "libelle": "Assis"
+     },
+     {
+      "libelle": "Se lever"
+     },
+     {
+      "libelle": "Rester debout"
+     },
+     {
+      "libelle": "Tourner la tête"
+     },
+     {
+      "libelle": "Marcher"
+     }
+    ]
+   },
+   {
+    "libelle": "Moments améliorés",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Le matin"
+     },
+     {
+      "libelle": "En cours de journée"
+     },
+     {
+      "libelle": "Le soir"
+     },
+     {
+      "libelle": "La nuit"
+     }
+    ]
+   },
+   {
+    "libelle": "État amélioré",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "En mouvement"
+     },
+     {
+      "libelle": "Immobile"
+     }
+    ]
+   },
+   {
+    "libelle": "Sommeil perturbé",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Toujours"
+     },
+     {
+      "libelle": "Parfois"
+     },
+     {
+      "libelle": "Jamais"
+     }
+    ]
+   },
+   {
+    "libelle": "Position la nuit",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Décubitus"
+     },
+     {
+      "libelle": "Procubitus"
+     },
+     {
+      "libelle": "Sur le côté gauche"
+     },
+     {
+      "libelle": "Sur le côté droit"
+     }
+    ]
+   },
+   {
+    "libelle": "Oreillers",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Literie",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dure"
+     },
+     {
+      "libelle": "Moyenne"
+     },
+     {
+      "libelle": "Molle"
+     }
+    ]
+   },
+   {
+    "libelle": "Nombre d'épisodes antérieurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun"
+     },
+     {
+      "libelle": "Entre 1 et 5"
+     },
+     {
+      "libelle": "Entre 6 et 9"
+     },
+     {
+      "libelle": "Plus de 10"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédents",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques sur l'historique",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur lors de…",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "La toux"
+     },
+     {
+      "libelle": "L'éternuement"
+     },
+     {
+      "libelle": "L'effort"
+     }
+    ]
+   },
+   {
+    "libelle": "Marche",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Anormale"
+     }
+    ]
+   },
+   {
+    "libelle": "Traitements médicamenteux",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgiques"
+     },
+     {
+      "libelle": "Anti-inflammatoires"
+     },
+     {
+      "libelle": "Corticoïdes"
+     },
+     {
+      "libelle": "Insuline"
+     },
+     {
+      "libelle": "Myorelaxants"
+     },
+     {
+      "libelle": "Anticoagulants"
+     },
+     {
+      "libelle": "Psychotropes"
+     },
+     {
+      "libelle": "Hypotenseurs"
+     }
+    ]
+   },
+   {
+    "libelle": "Santé générale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Passable"
+     },
+     {
+      "libelle": "Mauvaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Imagerie",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Chirurgie récente",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur nocturne",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Accidents",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perte de poids inattendue",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (questions supplémentaires)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Autres traitements",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Autres symptômes (cervical)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Vertiges"
+     },
+     {
+      "libelle": "Acouphènes"
+     },
+     {
+      "libelle": "Nausées"
+     },
+     {
+      "libelle": "Difficulté pour avaler"
+     }
+    ]
+   }
+  ]
+ }
+}

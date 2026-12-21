@@ -1,0 +1,123 @@
+{
+ "groupe": {
+  "parent_titre": "Vie quotidienne",
+  "titre": "Cheville (bilan détaillé) – Vie quotidienne",
+  "items": [
+   {
+    "libelle": "Perturbation des activités de la vie quotidienne",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Activités de la vie quotidienne impossibles",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Monter et descendre des escaliers"
+     },
+     {
+      "libelle": "Marcher en pente et en descente"
+     },
+     {
+      "libelle": "Marcher en terrain inégal"
+     },
+     {
+      "libelle": "Travail"
+     },
+     {
+      "libelle": "Sport"
+     },
+     {
+      "libelle": "Loisirs"
+     },
+     {
+      "libelle": "Conduite"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités professionnelles",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Travail",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Possible"
+     },
+     {
+      "libelle": "Impossible"
+     },
+     {
+      "libelle": "Difficile"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités sportives",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités de loisir",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (vie quotidienne)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "groupe": {
+  "parent_titre": "Douleur du coureur",
+  "titre": "Coureur à pied – Douleur du coureur",
+  "items": [
+   {
+    "libelle": "EVA maximum",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA minimum",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Fréquence de la douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Pluri-quotidienne"
+     },
+     {
+      "libelle": "Quotidienne"
+     },
+     {
+      "libelle": "Pluri-hebdomadaire"
+     },
+     {
+      "libelle": "Hebdomadaire"
+     },
+     {
+      "libelle": "Pluri-mensuelle"
+     },
+     {
+      "libelle": "Mensuelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Caractère de la douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aiguë"
+     },
+     {
+      "libelle": "Diffuse"
+     },
+     {
+      "libelle": "Constante"
+     },
+     {
+      "libelle": "Intermittente"
+     },
+     {
+      "libelle": "Décharge"
+     },
+     {
+      "libelle": "En étau"
+     },
+     {
+      "libelle": "Fourmillement"
+     }
+    ]
+   },
+   {
+    "libelle": "Apparition de la douleur sur 24 h",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Matin"
+     },
+     {
+      "libelle": "Cours de journée"
+     },
+     {
+      "libelle": "Soir"
+     },
+     {
+      "libelle": "Nuit"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs aggravants – parcours",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Terrain dur"
+     },
+     {
+      "libelle": "Terrain mou"
+     },
+     {
+      "libelle": "Accidenté"
+     },
+     {
+      "libelle": "Dénivelé"
+     },
+     {
+      "libelle": "Montée d'escaliers"
+     },
+     {
+      "libelle": "Descente d'escaliers"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs aggravants – pratique",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Fractionné"
+     },
+     {
+      "libelle": "Longue durée"
+     },
+     {
+      "libelle": "Descente"
+     },
+     {
+      "libelle": "Montée"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs aggravants – membre inférieur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sauter"
+     },
+     {
+      "libelle": "Marcher"
+     },
+     {
+      "libelle": "S'accroupir"
+     },
+     {
+      "libelle": "Statique debout"
+     },
+     {
+      "libelle": "S'allonger"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs améliorants",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Étirement"
+     },
+     {
+      "libelle": "Baisse d'intensité"
+     },
+     {
+      "libelle": "Massage"
+     },
+     {
+      "libelle": "Chaud"
+     },
+     {
+      "libelle": "Froid"
+     },
+     {
+      "libelle": "Repos complet"
+     }
+    ]
+   },
+   {
+    "libelle": "Paresthésies",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}
