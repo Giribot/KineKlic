@@ -117,7 +117,7 @@
         <li><b>0 à 5</b> sur une cotation : valide et passe à la suivante</li><li><b>Tab / Maj+Tab</b> : cotation suivante / précédente</li>
         <li><b>←  →</b> : choisir une valeur sans valider</li><li><b>Entrée</b> dans un champ : champ suivant</li>
         <li><b>Ctrl+S</b> enregistrer · <b>Ctrl+Z / Ctrl+Y</b> annuler / rétablir</li><li><b>F1</b> : aide sur cet écran</li></ul></details>`;
-    side.insertBefore(c, side.firstElementChild?.nextElementSibling || null);
+    side.insertBefore(c, side.children[2] || null);   // sous la carte « Enregistrer / Exporter »
     $('#ergoUndo').onclick = annuler; $('#ergoRedo').onclick = retablir;
     const fb = $('#formbody'); fb.classList.toggle('compact', comp);
     $('#ergoCompact').onchange = e => { LS.set('kk_compact', e.target.checked ? '1' : '0'); fb.classList.toggle('compact', e.target.checked); };
