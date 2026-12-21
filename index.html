@@ -1944,7 +1944,7 @@ async function catUtiliser(groupes, o){
       const fid = $('#u_form').value; if (!fid){ snack('Ce patient n\'a pas encore de bilan : choisissez « nouveau bilan »', 'avertissement'); return false; }
       const r = await api('formulaire_ajouter', {}, {formulaire_id: fid, groupes});
       if (!r.groupes) { snack('Tout est déjà présent dans ce bilan : rien n\'a été ajouté', 'avertissement'); return false; }
-      snack(`${r.ajoutes} item(s) ajouté(s) à ce bilan` + (r.ignores.length ? ` ; déjà présent(s), ignoré(s) : ${r.ignores.join(', ')}` : ''), r.ignores.length ? 'avertissement' : 'info');
+      snack(`${r.ajoutes} item(s) ajouté(s) à ce bilan` + (r.completes ? ` ; ${r.completes} description(s) de muscle complétée(s)` : '') + (r.ignores.length ? ` ; déjà présent(s), ignoré(s) : ${r.ignores.join(', ')}` : ''), r.ignores.length ? 'avertissement' : 'info');
       location.hash = '#/form/' + fid; return;
     }
     const nom = $('#u_nom').value.trim(); if (!nom){ snack('Donnez un nom au modèle', 'avertissement'); return false; }

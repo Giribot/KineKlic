@@ -947,10 +947,29 @@
       const m0 = get('modele', f.modele_id); if (!m0 || m0.role !== 'formulaire') fail("Ce bilan n'a pas de structure modifiable", 400);
       const norm = x => String(x ?? '').trim().toLowerCase();
       const vus = new Set(T('item').filter(i => modeleDePar(i.paragraphe_id) === f.modele_id).map(i => norm(i.libelle)));
-      const aFaire = [], ignores = [];
+      const aFaire = [], ignores = [], reparer = [];
       for (const g of groupes) {
-        if (g.items.some(i => vus.has(norm(i.libelle)))) { ignores.push(g.titre || g.parent_titre); continue; }
+        if (g.items.some(i => vus.has(norm(i.libelle)))) { ignores.push(g.titre || g.parent_titre); reparer.push(g); continue; }
         g.items.forEach(i => vus.add(norm(i.libelle))); aFaire.push(g);
+      }
+      // v6.8 : un test déjà présent mais dont les descriptions manquent (bilan créé avec une version antérieure) est complété, sans toucher aux valeurs saisies
+      let completes = 0;
+      const manquants = [];
+      for (const g of reparer) for (const i of g.items) {
+        const desc = nz(i.parametre?.description ?? null); if (desc === null) continue;
+        const ex = T('item').find(x => modeleDePar(x.paragraphe_id) === f.modele_id && norm(x.libelle) === norm(i.libelle));
+        const pa = ex && T('item_parametre').find(q => q.item_id === ex.id);
+        if (ex && !(pa && nz(pa.description ?? null) !== null)) manquants.push([ex.libelle, desc]);
+      }
+      if (manquants.length) {
+        A.formulaire_structure({id: f.id});
+        const mid2 = get('formulaire', f.id).modele_id;
+        for (const [lib, desc] of manquants) {
+          const ex = T('item').find(x => modeleDePar(x.paragraphe_id) === mid2 && norm(x.libelle) === norm(lib)); if (!ex) continue;
+          const pa = T('item_parametre').find(q => q.item_id === ex.id);
+          if (pa) update(pa, {description: desc}); else { const vals = {}; for (const c of PARAM_COLS) vals[c] = NUM.item_parametre.includes(c) ? null : null; vals.description = desc; insert('item_parametre', {item_id: ex.id, ...vals}); }
+          completes++;
+        }
       }
       let ajoutes = 0;
       if (aFaire.length) {
@@ -958,7 +977,7 @@
         const mid = get('formulaire', f.id).modele_id;
         for (const g of aFaire) ajoutes += A.paragraphe_importer({}, {modele_id: mid, groupe: g}).ajoutes;
       }
-      return {ajoutes, groupes: aFaire.length, ignores, modele_id: get('formulaire', f.id).modele_id};
+      return {ajoutes, groupes: aFaire.length, ignores, completes, modele_id: get('formulaire', f.id).modele_id};
     },
     /** v6.8 : remplace, dans CE bilan seulement, les anciens champs de mobilité génériques (« Flexion (actif) »… sans articulation) par les articulations choisies.
      *  Un ancien champ qui contient une valeur saisie (ou une latéralité) est conservé tel quel : aucune donnée saisie n'est jamais supprimée. */
