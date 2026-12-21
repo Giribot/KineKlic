@@ -1,0 +1,88 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités par articulation",
+  "titre": "Mobilités – Cheville",
+  "items": [
+   {
+    "libelle": "Mobilité globale – Cheville",
+    "type_code": "choix",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Très limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Normale"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion dorsale – Cheville (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 30,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Flexion plantaire – Cheville (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 50,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Inversion – Cheville (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 35,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Éversion – Cheville (actif)",
+    "type_code": "angle",
+    "tags": "mobilite,articulation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 20,
+     "pas": 1,
+     "unite": "°"
+    }
+   },
+   {
+    "libelle": "Remarques mobilité – Cheville",
+    "type_code": "texte",
+    "tags": "mobilite,articulation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

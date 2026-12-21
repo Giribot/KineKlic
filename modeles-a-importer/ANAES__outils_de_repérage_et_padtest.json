@@ -1,0 +1,118 @@
+{
+ "groupe": {
+  "parent_titre": "Outils de repérage et pad-test",
+  "titre": "Incontinence urinaire – ANAES 2003 – Outils de repérage et pad-test",
+  "items": [
+   {
+    "libelle": "ANAES – ISQ : perte d'urine en se rendant aux toilettes (dernier mois)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "ANAES – ISQ : perte d'urine en attendant avant de pouvoir utiliser les toilettes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "ANAES – ISQ : perte d'urine sans se rendre immédiatement aux toilettes malgré un besoin urgent",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "ANAES – ISQ : besoin urgent d'uriner accompagné d'une crainte de perdre les urines (dernier mois)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "ANAES – ISQ : plus de sept mictions hier",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "ANAES – Pad-test 1 h : poids du système absorbant avant le test (g)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "ANAES – Pad-test 1 h : poids du système absorbant après le test (g)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "ANAES – Pad-test 1 h : gain de poids = fuites (g) ; pas d'incontinence si inférieur à 2 g",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "ANAES – Pad-test 1 h : volume uriné à la fin du test (ml)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "ANAES – Pad-test : protocole ICS (500 ml d'eau en 15 min, 30 min de marche et escaliers, puis 10 assis-debout, 10 toux, 1 min de course sur place, 5 objets ramassés, 1 min de lavage des mains ; pesée à 60 min)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

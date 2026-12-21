@@ -1,0 +1,323 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités, force et fonction (APA)",
+  "titre": "Activité physique adaptée – Mobilités, force et fonction (APA)",
+  "items": [
+   {
+    "libelle": "Mobilité membres supérieurs (APA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Partielle"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité membres supérieurs douloureuse (APA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité membres inférieurs (APA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Partielle"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité membres inférieurs douloureuse (APA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Capacité d'élévation latérale des membres supérieurs",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Capacité d'élévation antérieure des membres supérieurs",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Capacité de rotation médiale des membres supérieurs",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Mobilité de la tête et du cou (APA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Partielle"
+     },
+     {
+      "libelle": "Impossible"
+     }
+    ]
+   },
+   {
+    "libelle": "Mobilité de la tête et du cou douloureuse (APA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Force du membre supérieur (APA)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Force du membre inférieur (APA)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Marche (capacité)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "S'alimenter (capacité)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Habillage du haut du corps (capacité)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Habillage du bas du corps (capacité)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Se laver (capacité)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Lire (capacité)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Écrire (capacité)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Parler (capacité)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Mémoriser (capacité)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Capacité de compréhension (APA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Faible"
+     },
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Parfaite"
+     }
+    ]
+   },
+   {
+    "libelle": "Capacité de préhension",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "groupe": {
+  "parent_titre": "Autonomie – 8 axes AGGIR",
+  "titre": "Grille AGGIR (simulation simplifiée) – Autonomie – 8 axes AGGIR",
+  "items": [
+   {
+    "libelle": "AGGIR – Cohérence (converser, se comporter de façon logique et sensée)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, seul"
+     },
+     {
+      "libelle": "Partiellement"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "AGGIR – Orientation (se repérer dans le temps et l'espace)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, seul"
+     },
+     {
+      "libelle": "Partiellement"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "AGGIR – Toilette (hygiène corporelle, haut et bas)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, seul"
+     },
+     {
+      "libelle": "Partiellement"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "AGGIR – Habillage (haut, moyen, bas)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, seul"
+     },
+     {
+      "libelle": "Partiellement"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "AGGIR – Alimentation (se servir et manger)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, seul"
+     },
+     {
+      "libelle": "Partiellement"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "AGGIR – Élimination (hygiène urinaire et fécale)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, seul"
+     },
+     {
+      "libelle": "Partiellement"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "AGGIR – Transferts (se lever, s'asseoir, se coucher)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, seul"
+     },
+     {
+      "libelle": "Partiellement"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "AGGIR – Déplacements intérieurs",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui, seul"
+     },
+     {
+      "libelle": "Partiellement"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "GIR estimé (à fixer par le médecin ou l'équipe, calcul officiel non reproduit)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "GIR 1 – dépendance maximale, fonctions mentales gravement altérées"
+     },
+     {
+      "libelle": "GIR 2 – dépendance élevée, aide pour la plupart des actes ou surveillance permanente"
+     },
+     {
+      "libelle": "GIR 3 – autonomie mentale conservée, aide pluriquotidienne pour les soins corporels"
+     },
+     {
+      "libelle": "GIR 4 – aide pour les transferts, la toilette et l'habillage ou les repas"
+     },
+     {
+      "libelle": "GIR 5 – aide ponctuelle (toilette, repas, ménage)"
+     },
+     {
+      "libelle": "GIR 6 – autonome pour les actes essentiels"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (AGGIR)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

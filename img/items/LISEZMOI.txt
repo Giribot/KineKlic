@@ -1,0 +1,1 @@
+Images des items (260 x 260 px) : rendus à plat originaux du mannequin MakeHuman (base CC0). Nom de fichier = fin du chemin image_uri. Les images importées depuis l'éditeur sont aussi enregistrées ici.

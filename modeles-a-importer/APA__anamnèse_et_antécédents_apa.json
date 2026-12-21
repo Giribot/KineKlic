@@ -1,0 +1,134 @@
+{
+ "groupe": {
+  "parent_titre": "Anamnèse et antécédents (APA)",
+  "titre": "Activité physique adaptée – Anamnèse et antécédents (APA)",
+  "items": [
+   {
+    "libelle": "Santé générale",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bonne"
+     },
+     {
+      "libelle": "Passable"
+     },
+     {
+      "libelle": "Mauvaise"
+     }
+    ]
+   },
+   {
+    "libelle": "Variation du poids (APA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Perte de poids"
+     },
+     {
+      "libelle": "Prise de poids"
+     }
+    ]
+   },
+   {
+    "libelle": "IMC (APA)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.1,
+     "unite": "kg/m²"
+    }
+   },
+   {
+    "libelle": "Histoire de la maladie (APA)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "État cognitif",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normal"
+     },
+     {
+      "libelle": "Amoindri"
+     },
+     {
+      "libelle": "Très dégradé"
+     }
+    ]
+   },
+   {
+    "libelle": "Troubles mnésiques",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Troubles d'apprentissage",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédent(s) de chute(s) (APA)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédents chirurgicaux (APA)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   }
+  ]
+ }
+}
