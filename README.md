@@ -40,6 +40,485 @@ Pas besoin d'installer quoi que ce soit d'autre : ni serveur, ni logiciel, ni In
 
 ---
 
+
+## Mode d'emploi illustré
+
+> Les captures viennent d'une base **fictive** (aucune donnée de patient). Les repères rouges numérotés renvoient aux légendes sous chaque image. La même aide, avec moteur de recherche, est dans l'application (`aide.html`).
+
+### 1. Démarrer
+
+1.  Copiez le dossier **KinéKlic** sur votre clé USB ou votre disque, par exemple `E:\KinéKlic`. Évitez la racine d'un lecteur : Chrome peut refuser l'accès.
+2.  Ouvrez `index.html` avec **Google Chrome** ou **Microsoft Edge** (double-clic ou glisser le fichier dans le navigateur). Firefox ne convient pas : il ne peut pas écrire dans le dossier.
+3.  **Première fois** : cliquez sur **\[Choisir le dossier KinéKlic…\]**, sélectionnez le dossier qui contient `index.html`, puis acceptez que le site *modifie les fichiers*.
+4.  **Fois suivantes** : Chrome mémorise le dossier. Un clic sur **\[Ouvrir le dossier « KinéKlic »\]** suffit.
+5.  Si la lettre de la clé change (E: devient F:) ou si vous changez de PC : **\[Choisir un autre dossier…\]** et resélectionnez KinéKlic.
+
+<img src="img/aide/demarrage.png" width="800" alt="Écran de démarrage de KinéKlic" />
+
+*Légende des repères rouges :*
+
+1.  Cliquez ici, puis sélectionnez le dossier qui contient `index.html` et acceptez de « modifier les fichiers ».
+
+> ⚠️ **Un seul onglet à la fois.** N'utilisez pas la navigation privée, ne l'ouvrez pas dans deux fenêtres, et fermez Chrome avant de retirer la clé.
+
+> ℹ️ Aucune connexion Internet n'est nécessaire : les polices et les icônes sont dans le dossier.
+
+### 2. Découvrir l'écran
+
+| Élément (en haut)                      | À quoi il sert                                                                      |
+|----------------------------------------|-------------------------------------------------------------------------------------|
+| **Patients**                           | Liste des patients, recherche, création. Page d'accueil.                            |
+| **Catalogue**                          | Bilans prêts à l'emploi et tests/scores à ajouter à un patient.                     |
+| **Modèles**                            | Vos modèles de formulaire : modifier, dupliquer, importer, références d'amplitudes. |
+| **Praticiens**                         | Les professionnels qui signent les bilans, leurs professions et numéros.            |
+| **Mode d'emploi**                      | Ouvre cette aide dans un nouvel onglet.                                             |
+| Icône **Données** (base de données)    | Dossier utilisé, dernier enregistrement, sauvegardes, restauration.                 |
+| Icône **Journal** (reçu)               | Tous les messages et erreurs de la session (pastille rouge = erreur non lue).       |
+| Icône **?**                            | Légende des icônes des items (type, bilatéral, vue Express, Auto'Eval).             |
+| Champ **Clé du PDF ou nom du patient** | Recherche rapide : tapez la clé imprimée sur un PDF pour retrouver le bilan.        |
+
+<img src="img/aide/ecran.png" width="800" alt="Écran principal : barre du haut et liste des patients" />
+
+*Légende des repères rouges :*
+
+1.  **Patients** : liste, recherche et création des patients (page d'accueil).
+2.  **Catalogue** : bilans et tests prêts à l'emploi.
+3.  **Modèles** : vos modèles de formulaire.
+4.  **Praticiens** : les professionnels qui signent les bilans.
+5.  **Mode d'emploi** : ouvre cette aide dans un nouvel onglet.
+6.  **Données** : dossier utilisé, sauvegardes, restauration (la pastille rouge rappelle de faire une sauvegarde complète).
+7.  **Journal** des messages et des erreurs.
+8.  **?** : légende des icônes.
+9.  **Recherche rapide** : tapez la clé d'un PDF ou le nom d'un patient.
+10. **Recherche de patient** : nom, prénom, date de naissance, ville…
+11. **Nouveau patient**.
+
+### 3. Gérer les patients
+
+#### Créer un patient
+
+1.  Onglet **Patients** → **\[Nouveau patient\]**.
+2.  Renseignez le nom et le prénom, puis, si vous le souhaitez, la date de naissance (jj/mm/aaaa), sexe, adresse, téléphone, e-mail, n° de sécurité sociale, praticien référent et notes.
+3.  Validez avec le bouton **\[Enregistrer\]** : le patient est écrit immédiatement dans `gsaisie.json`.
+
+<img src="img/aide/patient-nouveau.png" width="800" alt="Fenêtre « Nouveau patient »" />
+
+*Légende des repères rouges :*
+
+1.  Le **nom** est obligatoire.
+2.  La **date de naissance** sert à calculer l'âge.
+3.  Le **praticien référent** est proposé par défaut pour les nouveaux bilans.
+4.  **Notes** libres sur le patient.
+5.  **Enregistrer** : le patient est écrit tout de suite dans le fichier.
+
+#### Retrouver un patient
+
+- Tapez dans la zone de recherche : nom, prénom, date de naissance, ville, n° de sécurité sociale.
+- Avec **3 lettres ou plus**, la recherche porte aussi sur le contenu des bilans (notes, textes saisis, légendes de photos, choix cochés, titres). L'extrait trouvé s'affiche sous le nom, avec le mot surligné.
+- Cliquez sur le titre d'une colonne pour trier (1er clic croissant, 2e clic décroissant).
+
+#### Modifier ou supprimer
+
+Ouvrez la fiche du patient puis **\[Modifier\]** ou **\[Supprimer\]**. La suppression retire aussi tous ses formulaires : une confirmation indique leur nombre.
+
+### 4. La fiche d'un patient
+
+- **Fiche contexte patient** : morphostatique, anamnèse, contexte (taille, âge…), commune à *tous* les bilans. Cliquez sur **\[Remplir\]** ou **\[Modifier\]** ; son pourcentage de remplissage s'affiche.
+- **Formulaires** : la liste des bilans (date, type, praticien, taux de remplissage, statut). Cliquez sur une ligne pour l'ouvrir ; l'icône « copier » duplique un bilan.
+- **\[Démarrer un formulaire vierge\]** (premier bilan) ou **\[Nouveau bilan\]**.
+- **\[Évolution\]** : tableau comparatif de tous les bilans (voir §11).
+- **\[Catalogue de bilans\]** : ajoute un bilan ou un test à ce patient (voir §12).
+
+<img src="img/aide/fiche.png" width="800" alt="Fiche d&#39;un patient" />
+
+*Légende des repères rouges :*
+
+1.  Retour à la liste des patients.
+2.  **Catalogue de bilans** : ajouter un bilan ou un test à ce patient.
+3.  **Modifier** la fiche du patient.
+4.  **Fiche contexte patient** (commune à tous les bilans) : Remplir ou Modifier.
+5.  **Évolution** : comparer les bilans dans le temps.
+6.  **Nouveau bilan**.
+7.  Un bilan : cliquez sur sa ligne pour l'ouvrir.
+8.  **Dupliquer** ce bilan (les icônes suivantes servent à imprimer et à supprimer).
+
+### 5. Créer un bilan
+
+1.  Sur la fiche du patient : **\[Démarrer un formulaire vierge\]** ou **\[Nouveau bilan\]**.
+2.  Choisissez le **modèle** dans la liste : d'abord **Mes bilans** (ceux que vous avez déjà utilisés ou créés, filtrés selon la profession du praticien), puis tout le **Catalogue** (bilans complets classés par catégorie, et tests ou scores isolés). Un bilan du catalogue est ajouté automatiquement à « Mes bilans » à sa première utilisation. Puis la date, le type (*Initial, Intermédiaire, Final, Autre*), le praticien et le titre.
+3.  Pour un patient déjà suivi, deux options :
+    - **Repartir de zéro** : aucun item rempli (la fiche contexte reste commune).
+    - **Reprendre un bilan précédent** : toutes ses valeurs sont recopiées pour être modifiées ; l'original n'est pas touché.
+4.  Validez : le bilan s'ouvre en **brouillon**.
+
+<img src="img/aide/nouveau-bilan.png" width="800" alt="Fenêtre « Nouveau formulaire »" />
+
+*Légende des repères rouges :*
+
+1.  **Modèle** : d'abord « Mes bilans », puis tout le catalogue.
+2.  **Date** de la consultation.
+3.  **Type de bilan** : Initial, Intermédiaire, Final ou Autre.
+4.  **Praticien** qui signe le bilan.
+5.  **Créer** : le bilan s'ouvre, prêt à remplir.
+
+**Dupliquer** (bouton en haut du bilan ou icône de la liste) crée une nouvelle consultation reprenant toutes les valeurs : textes, angles, choix, scores, côtés.
+
+### 6. Remplir un bilan
+
+#### La page du bilan
+
+- **En-tête** : date, type de bilan, praticien, titre, statut (*Brouillon* ou *Terminé*).
+- **Rubriques** (en rouge) contenant des **groupes** (en bleu) qui contiennent les **items**. Cliquez sur un titre pour replier ou déplier ; **\[Tout déplier\]** / **\[Tout replier\]** agissent sur toute la page.
+- **Panneau de droite** : taux de remplissage (jauge et détail par rubrique, avec un lien vers chaque rubrique), case **Vue Express**, bouton **\[Enregistrer\]** et menu **\[Exporter\]**.
+
+<img src="img/aide/bilan.png" width="800" alt="Page d&#39;un bilan" />
+
+*Légende des repères rouges :*
+
+1.  **En-tête** : date, type de bilan, praticien, titre et statut (Brouillon ou Terminé).
+2.  **Structure** : modifier la structure de ce bilan seulement.
+3.  **Mobilités par articulation** : choisir les articulations à mesurer.
+4.  **Dupliquer** : nouvelle consultation reprenant les valeurs.
+5.  **Tout déplier** / **Tout replier** : agit sur toutes les rubriques.
+6.  Une **rubrique** : cliquez sur son titre pour la déplier ou la replier (0 / 4 = items remplis sur items).
+7.  **Taux de remplissage** du bilan.
+8.  **Vue Express** : masque les items marqués « Masquer en vue Express ».
+9.  **Enregistrer** (raccourci <span class="kbd">Ctrl</span>+<span class="kbd">S</span>).
+10. **Exporter** : PDF, CSV ou JSON.
+11. **Par chapitre** : avancement de chaque rubrique ; cliquez pour y aller.
+
+#### Côtés droit et gauche
+
+Les items « bilatéraux » ont une colonne pour chaque côté. Vous pouvez choisir, pour une section, **Bilatéral, Droite, Gauche ou Néant** : les valeurs du côté masqué ne sont *jamais effacées* et reviennent si vous repassez en Bilatéral.
+
+<img src="img/aide/douleur.png" width="800" alt="Une rubrique dépliée : la douleur" />
+
+*Légende des repères rouges :*
+
+1.  **Latéralité de la section** : Gauche, Droite, Bilatéral ou Néant (les valeurs d'un côté masqué ne sont pas effacées).
+2.  **Curseur** : ici, l'échelle EVA de 0 à 10.
+3.  **Case de saisie** : tapez directement le chiffre.
+4.  **Effacer** la valeur.
+5.  **Icônes** du type d'item (survolez-les pour lire l'explication) : ici une règle EVA, saisie à gauche et à droite.
+6.  Chaque **côté** a sa propre colonne.
+
+#### Vue Express
+
+Cochez **Vue Express** pour masquer les items marqués « Masquer en vue Express » : utile pour une consultation courte.
+
+#### Notes et photos par rubrique
+
+- En bas de chaque rubrique, un cadre jaune **Notes** accueille les remarques non prévues. Il est imprimé sous la rubrique.
+- Cadre **Photos** → **\[Ajouter une photo\]** (depuis le disque ou l'appareil photo). La photo est réduite automatiquement et rangée dans le dossier `image` ; on peut la tourner (↺ ↻), l'agrandir (clic) et modifier sa légende.
+
+<img src="img/aide/notes-photos.png" width="800" alt="Photos et notes d&#39;une rubrique" />
+
+*Légende des repères rouges :*
+
+1.  Cadre **Photos** de la rubrique.
+2.  **Ajouter une photo** (depuis le disque ou l'appareil photo).
+3.  Cadre **Notes** : remarques libres, imprimées sous la rubrique.
+4.  **Photo** : ajouter une photo depuis le cadre Notes.
+
+#### Enregistrer
+
+- Cliquez sur **\[Enregistrer\]** ou appuyez sur <span class="kbd">Ctrl</span>+<span class="kbd">S</span>. Un indicateur à côté du titre signale les modifications non enregistrées.
+- Le programme refuse (sans rien enregistrer) une date impossible, un EVA hors de 0-10, un testing hors de 0-5, un angle ou une règle hors bornes.
+- Statut : *Brouillon* pendant la saisie, *Terminé* quand le bilan est finalisé.
+
+### 7. Les types d'items
+
+| Type                  | Comment le remplir                                            |
+|-----------------------|---------------------------------------------------------------|
+| Numérique             | Tapez un nombre.                                              |
+| Texte libre           | Zone de texte multiligne.                                     |
+| Date                  | Sélecteur de date.                                            |
+| Oui / Non             | Deux boutons (Oui = 1, Non = 0).                              |
+| Règle EVA             | Curseur de 0 à 10 (douleur).                                  |
+| Testing               | Six boutons de 0 à 5 (voir §9).                               |
+| Règle numérique       | Curseur avec min, max, pas et unité (périmètres, distances…). |
+| Mesure angulaire      | Goniomètre actif / passif (voir §8).                          |
+| Choix multiple        | Pastilles à cocher.                                           |
+| Questionnaire / Score | Une réponse par question, total calculé (voir §10).           |
+
+La **légende des icônes** (bouton **?** en haut) rappelle les icônes de chaque item : type, bilatéral, masqué en vue Express, Auto'Eval (rempli par le patient).
+
+<img src="img/aide/legende.png" width="800" alt="Légende des icônes (bouton ?)" />
+
+*Légende des repères rouges :*
+
+1.  Le bouton **?** en haut de l'écran ouvre cette fenêtre : types d'items, options (bilatéral, vue Express, Auto'Eval).
+
+### 8. Mesurer des angles (goniomètre)
+
+1.  Dans un item « Mesure angulaire », choisissez le mode **Actif** ou **Passif** sous le schéma : chaque mode a sa valeur.
+2.  Réglez l'angle de 4 façons : boutons **− / +** (1°), **curseur**, **saisie directe**, ou **glisser le point vert** sur le schéma.
+3.  Le **bras bleu** est la position de départ, le **point rouge** l'axe de l'articulation, le **point vert** le point atteint ; le secteur coloré donne l'angle.
+4.  Le schéma est **inversé automatiquement** quand le côté saisi diffère du côté de l'image.
+5.  Sous le schéma, l'amplitude de référence (norme de l'adulte sain) est rappelée ; elle est modifiable dans **Modèles → Références d'amplitudes**.
+
+<img src="img/aide/goniometre.png" width="800" alt="Mesure d&#39;un angle avec le goniomètre" />
+
+*Légende des repères rouges :*
+
+1.  **Schéma** : bras bleu = position de départ, point rouge = axe de l'articulation, point vert = position atteinte (glissez-le).
+2.  **Actif / Passif** : chaque mode a sa propre valeur.
+3.  **Curseur et boutons − / +** (1° par clic).
+4.  **Saisie directe** de l'angle en degrés.
+
+#### Mobilités par articulation
+
+Dans un bilan, le bouton **\[Mobilités par articulation\]** ouvre la liste des articulations (épaule, coude, poignet, main, hanche, genou, cheville, rachis cervical, dorsal, lombaire). **Cochez** pour ajouter, **décochez** pour retirer de *ce bilan seulement* ; un champ déjà rempli n'est jamais supprimé sans votre accord.
+
+<img src="img/aide/mobilites-dialog.png" width="800" alt="Fenêtre « Mobilités par articulation »" />
+
+*Légende des repères rouges :*
+
+1.  Cochez une articulation (ici l'épaule) : ses champs de mesure sont ajoutés au bilan.
+2.  … et le genou, par exemple.
+3.  **Appliquer** : les rubriques apparaissent à la fin du bilan.
+
+### 9. Le testing musculaire
+
+Un item « Testing » se cote de **0 à 5** : 5 normal ; 4 contre résistance modérée ; 3 contre la pesanteur ; 2 gravité éliminée ; 1 contraction sans mouvement ; 0 aucune contraction.
+
+#### Bilan « Testing musculaire complet »
+
+1.  Onglet **Catalogue** → catégorie **Anatomie** → carte **Testing musculaire complet**.
+2.  **\[Utiliser pour un patient\]** : choisissez le patient et le mode (nouveau bilan, ajout à un bilan existant ou ajout aux modèles).
+3.  Le bilan est classé par région : **Membres supérieurs** (ceinture scapulaire, épaule, coude et avant-bras, poignet, main et doigts, pouce), **Membres inférieurs** (hanche, genou, cheville et pied), **Tronc**, **Tête et cou**, **Périnée**.
+4.  Sous chaque muscle, la rubrique **Description** (à déplier) rappelle l'anatomie, la cinésiologie, la réalisation du test, la position en gravité éliminée et la cotation.
+
+<img src="img/aide/testing.png" width="800" alt="Testing musculaire d&#39;un muscle" />
+
+*Légende des repères rouges :*
+
+1.  **Latéralité** de la section.
+2.  **Cotation de 0 à 5** : un clic par côté.
+3.  **Description** : à déplier pour lire l'anatomie, la réalisation du test et la cotation.
+
+> ℹ️ Le plancher pelvien se cote avec l'échelle d'Oxford modifiée. Pour les muscles respiratoires, la cotation est indicative (privilégier PImax / PEmax).
+
+### 10. Les scores et questionnaires
+
+- Chaque question a ses réponses cotées ; le **total** se calcule automatiquement.
+- Un test se **déplie et se replie** en cliquant sur son titre ; une coche verte indique un test rempli.
+- Sous le titre, **Description** donne la consigne, l'interprétation et la source.
+- L'interprétation (par exemple « score \> 6 : texte ») s'affiche automatiquement selon le résultat.
+- Dans le PDF, le corps du bilan donne le résultat et l'interprétation ; le détail complet est en **Annexes**.
+
+<img src="img/aide/score.png" width="800" alt="Un score (indice de Barthel)" />
+
+*Légende des repères rouges :*
+
+1.  L'icône **Σ** indique un questionnaire ou un score.
+2.  **Description** : consignes, interprétation et source.
+3.  Une **réponse par question** dans la liste.
+4.  Le **total** se calcule tout seul.
+
+### 11. Imprimer, exporter, suivre l'évolution
+
+#### Menu Exporter
+
+| Choix                               | Résultat                                     |
+|-------------------------------------|----------------------------------------------|
+| Imprimer / PDF – items remplis      | Seuls les items renseignés, mise en page A4. |
+| Imprimer / PDF – formulaire complet | Tous les items, y compris vides.             |
+| CSV                                 | Fichier Excel (séparateur « ; »).            |
+| JSON                                | Copie des données du bilan.                  |
+
+<img src="img/aide/export.png" width="800" alt="Menu Exporter" />
+
+*Légende des repères rouges :*
+
+1.  **PDF / impression des items remplis**.
+2.  **PDF / impression du formulaire complet**.
+3.  **CSV** pour Excel.
+4.  **JSON** : copie des données du bilan.
+
+Pour obtenir un fichier PDF : dans la fenêtre d'impression du navigateur, choisissez **Enregistrer au format PDF**. Le PDF contient l'en-tête patient et praticien, les rubriques, les valeurs, les schémas goniométriques avec leurs références et les annexes des scores.
+
+#### Évolution
+
+1.  Fiche du patient → **\[Évolution\]**.
+2.  Le tableau compare tous les bilans par date. Les items sont rapprochés d'un bilan à l'autre, même si le modèle a évolué.
+3.  Cochez **Graphiques** pour joindre une courbe par item chiffré (angles avec bande verte de la norme, EVA, testing, scores) ; le tout s'imprime.
+
+<img src="img/aide/evolution.png" width="800" alt="Écran Évolution" />
+
+*Légende des repères rouges :*
+
+1.  **Valeurs chiffrées uniquement** : masque les textes et les choix.
+2.  **Graphiques** : joint une courbe par item chiffré.
+3.  **CSV** (Excel).
+4.  **Imprimer / PDF**.
+5.  Date d'un bilan : un clic ouvre ce bilan.
+6.  Valeur de l'item pour chaque bilan : cliquez la ligne pour voir son graphique.
+7.  Colonne **Évolution** : écart, flèche de tendance et mini-courbe.
+
+<img src="img/aide/evolution-graphe.png" width="800" alt="Graphique d&#39;un item" />
+
+*Légende des repères rouges :*
+
+1.  La **courbe** : dates des bilans en abscisse, valeurs en ordonnée.
+2.  Le **tableau** des points.
+3.  **Fermer**.
+
+### 12. Le Catalogue de bilans
+
+1.  Onglet **Catalogue** (ou bouton **Catalogue de bilans** sur la fiche d'un patient, qui impose alors le patient).
+2.  Deux sources : **Bilans fournis** (bilans prêts à l'emploi, par catégorie) ou **Mes modèles**.
+3.  Filtrez avec la barre de recherche ou les puces **Bilans** / **Tests et scores**. Cochez un ou plusieurs tests.
+4.  **\[Utiliser pour un patient\]** : choisissez entre
+    - **Ajout à un bilan existant** du patient : seul ce bilan est modifié, les valeurs déjà saisies restent intactes, un test déjà présent est ignoré ;
+    - **Nouveau bilan** ;
+    - **Seulement ajout à mes modèles**.
+
+<img src="img/aide/catalogue.png" width="800" alt="Catalogue de bilans" />
+
+*Légende des repères rouges :*
+
+1.  **Bilans fournis** : bilans et tests prêts à l'emploi.
+2.  **Mes bilans** : ceux que vous avez déjà utilisés.
+3.  **Recherche** d'un bilan, d'un score ou d'un mot-clé.
+4.  **Filtres** : Tout, Bilans prêts à l'emploi, Tests et scores.
+5.  **Voir le contenu** d'un bilan avant de l'utiliser.
+6.  **Utiliser pour un patient**.
+7.  **Mes modèles** : ajoute le bilan à vos modèles, sans patient.
+
+<img src="img/aide/catalogue-tests.png" width="800" alt="Catalogue : choisir des tests" />
+
+*Légende des repères rouges :*
+
+1.  Cochez un premier test…
+2.  … et un second.
+3.  **Utiliser pour un patient** : les tests cochés sont ajoutés ensemble.
+
+### 13. Modifier les modèles
+
+#### Modèle commun et bilan
+
+- Un nouveau bilan utilise le **modèle commun**. Si vous modifiez ce modèle (ajout, retrait, renommage), les anciens bilans gardent leur structure d'origine et leurs valeurs. Les **ajouts** sont reportés dans les anciens bilans avec des cases vides.
+- Le bouton **\[Structure\]** d'un bilan ouvre l'éditeur sur la structure de ce bilan seul.
+- **Enregistrer comme modèle commun** transforme ce bilan en modèle réutilisable.
+
+#### Éditer
+
+1.  Onglet **Modèles** → **\[Modifier\]** un modèle.
+2.  L'arborescence **rubrique › groupe › item** permet d'ajouter, déplacer (flèches haut/bas) et supprimer.
+3.  La fiche **Modification item** règle le nom, les tags, le type (10 types), les options **Bilatéral**, **Masquer en vue Express**, **Auto'Eval**, **Obligatoire**, et la configuration propre au type (réponses d'un choix ; min, max, pas, unité d'une règle ; angle min/max et orientation 1 à 8 d'un goniomètre ; questions, sous-totaux, formules et description d'un score).
+4.  Autres boutons : **\[Ajouter un test du catalogue\]**, **\[Importer un fichier .json (avancé)\]**, **\[Références d'amplitudes\]**, duplication et export JSON d'un modèle.
+
+<img src="img/aide/modeles.png" width="800" alt="Liste des modèles" />
+
+*Légende des repères rouges :*
+
+1.  **Références d'amplitudes** : valeurs de référence des angles, modifiables.
+2.  **Compléter les bilans existants** : reporte dans les anciens bilans les tests ajoutés au modèle (rien n'est effacé).
+3.  **Nouveau modèle**.
+4.  Un modèle : cliquez sur sa ligne pour l'éditer.
+5.  **Dupliquer** (puis exporter en JSON, supprimer).
+
+<img src="img/aide/editeur.png" width="800" alt="Éditeur de modèle" />
+
+*Légende des repères rouges :*
+
+1.  **Enregistrer** les changements du modèle.
+2.  **Ajouter un test du catalogue**.
+3.  **Importer un fichier .json** (avancé).
+4.  **Chapitre** : ajouter une rubrique.
+5.  **Bilatéral** : le modèle est saisi à gauche et à droite.
+6.  **Professions concernées** : aucune case cochée = proposé à toutes les professions.
+
+> ⚠️ Changer le **type** d'un item déjà rempli supprime ses valeurs (une confirmation est demandée). Un modèle dont des bilans dépendent ne peut pas être supprimé : décochez « Actif ».
+
+### 14. Praticiens et professions
+
+- Onglet **Praticiens** : ajoutez, modifiez ou désactivez un praticien (nom, profession, spécialité, structure, numéros).
+- Bouton **\[Professions\]** : liste modifiable (kinésithérapeute, ergothérapeute, orthophoniste, psychomotricien, ostéopathe…). Chaque profession a son titre de PDF et ses numéros affichés (RPPS, ADELI, autre numéro).
+- Un modèle peut être réservé à certaines professions (cases « Professions concernées » dans l'éditeur).
+
+<img src="img/aide/praticiens.png" width="800" alt="Liste des praticiens" />
+
+*Légende des repères rouges :*
+
+1.  **Professions** : liste modifiable.
+2.  **Nouveau praticien**.
+3.  Un praticien : cliquez sur sa ligne pour modifier sa fiche.
+4.  **Afficher les inactifs**.
+
+### 15. Sauvegarder et restaurer
+
+#### Ce qui est fait automatiquement
+
+- Chaque action est écrite **immédiatement** dans `gsaisie.json` et **relue** pour vérification.
+- Une copie par jour dans `sauvegardes/` (30 jours) et une copie tournante (10 dernières).
+- Les photos sont copiées dans `sauvegardes/images`.
+
+#### Sauvegarde complète en un clic
+
+1.  Icône **Données** → **\[Sauvegarde complète\]**.
+2.  Choisissez **Vers un autre disque / dossier…** (recommandé) ou **Dans le dossier « sauvegardes »**.
+3.  Un sous-dossier daté contient le fichier de données et toutes les photos.
+
+#### Restaurer
+
+1.  Icône **Données** → **Restaurer une sauvegarde**.
+2.  Choisissez une sauvegarde complète, une copie du jour ou une copie automatique.
+3.  L'état actuel est **copié en entier avant tout remplacement** (jamais effacé automatiquement).
+
+#### Autres actions
+
+- **\[Télécharger une copie\]** de `gsaisie.json`.
+- **Changer de dossier** pour utiliser un autre exemplaire de KinéKlic.
+
+<img src="img/aide/donnees.png" width="800" alt="Fenêtre « Données »" />
+
+*Légende des repères rouges :*
+
+1.  **Sauvegarde complète vers un autre disque** (recommandé).
+2.  **Sauvegarde complète dans le dossier « sauvegardes »** de la clé.
+3.  **Liste des copies** à restaurer.
+4.  **Restaurer depuis le dossier** d'une sauvegarde complète.
+5.  **Télécharger une copie** de `gsaisie.json`.
+6.  **Changer de dossier**.
+
+> ⚠️ Les données de santé du fichier ne sont **pas chiffrées**. Utilisez une clé ou un disque chiffré (BitLocker To Go, par exemple) et gardez une sauvegarde sur un autre disque.
+
+### 16. Le journal des messages
+
+- L'icône **Journal** (reçu) liste tous les messages et erreurs ; la pastille rouge compte les erreurs non lues.
+- Filtrer « erreurs et avertissements seulement », puis **\[Copier tout\]** pour joindre le texte à une demande d'aide.
+- Le journal est conservé si vous rechargez la page, et effacé à la fermeture de l'onglet.
+
+<img src="img/aide/journal.png" width="800" alt="Journal des messages" />
+
+*Légende des repères rouges :*
+
+1.  **Copier tout** : copie le texte pour le joindre à une demande d'aide.
+2.  **Erreurs et avertissements seulement**.
+
+### 17. Problèmes fréquents
+
+| Symptôme                                             | Solution                                                                                                                                 |
+|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| La page demande toujours de choisir le dossier       | Utilisez Chrome ou Edge, hors navigation privée ; cliquez sur **Choisir le dossier KinéKlic…** et acceptez la modification des fichiers. |
+| « Fichier modifié ailleurs » / enregistrement refusé | Un autre onglet ou un autre PC a modifié `gsaisie.json`. Rechargez la page (<span class="kbd">F5</span>) : rien n'a été écrasé.          |
+| Message d'erreur à l'écriture                        | Clé débranchée ou disque plein : l'ancienne version est remise en place. Reconnectez, puis recommencez. Voir le **Journal**.             |
+| Un item n'apparaît pas                               | Décochez **Vue Express** ; vérifiez le côté choisi (Bilatéral, Droite, Gauche) ; la section est peut-être repliée.                       |
+| Une valeur disparaît de l'écran                      | Le côté masqué est conservé : repassez en Bilatéral.                                                                                     |
+| Le PDF ne s'enregistre pas                           | Dans l'impression du navigateur, choisissez « Enregistrer au format PDF ».                                                               |
+| La lettre de la clé a changé                         | **Choisir un autre dossier…**, puis resélectionnez KinéKlic.                                                                             |
+
+### 18. Raccourcis et conseils
+
+- <span class="kbd">Ctrl</span>+<span class="kbd">S</span> : enregistrer le bilan.
+- <span class="kbd">Échap</span> : fermer une photo agrandie ou une fenêtre.
+- Recherche globale en haut : la **clé du PDF** ouvre directement le bilan correspondant.
+- Faites une **sauvegarde complète** avant toute mise à jour de l'application. Pour mettre à jour, remplacez `index.html`, `js/gildas-data.js` (et les dossiers fournis) en conservant `gsaisie.json`, `image/` et `sauvegardes/`.
+
+**KinéKlic est un projet open source, gratuit et sans publicité, développé par Gildas Ribot et Angus.**
+
 ## Utilisation (v6)
 Plus de serveur : ni XAMPP, ni PHP, ni MySQL. Le site est un simple dossier, et les données sont dans un fichier JSON placé dans ce dossier.
 
