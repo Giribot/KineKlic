@@ -1,0 +1,226 @@
+{
+ "groupe": {
+  "parent_titre": "Douleur et tests vestibulaires",
+  "titre": "Vestibulaire – Douleur et tests vestibulaires",
+  "items": [
+   {
+    "libelle": "Douleur EVA (vestibulaire)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Évolution de la douleur (vestibulaire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Beaucoup mieux"
+     },
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Pas de changement"
+     },
+     {
+      "libelle": "Moins bien"
+     },
+     {
+      "libelle": "Beaucoup moins bien"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleur EVA diurne (vestibulaire)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA nocturne (vestibulaire)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Syndrome de douleur chronique (vestibulaire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Symptôme de douleur aiguë (vestibulaire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (douleur vestibulaire)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Poids (vestibulaire)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 250.0,
+     "pas": 0.5,
+     "unite": "kg"
+    }
+   },
+   {
+    "libelle": "Taille (vestibulaire)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 50.0,
+     "valeur_max": 230.0,
+     "pas": 1.0,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Head Shaking Test (HST)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Head Impulse Test (HIT) horizontal",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif (refixation précoce)"
+     },
+     {
+      "libelle": "Positif (refixation tardive)"
+     }
+    ]
+   },
+   {
+    "libelle": "Head Impulse Test (HIT) vertical",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif (refixation précoce)"
+     },
+     {
+      "libelle": "Positif (refixation tardive)"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Romberg (vestibulaire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Romberg latéralisé G (vestibulaire)"
+     },
+     {
+      "libelle": "Romberg latéralisé D (vestibulaire)"
+     },
+     {
+      "libelle": "Romberg proprioceptif (neuro)"
+     },
+     {
+      "libelle": "Pieds joints impossible (neuro)"
+     },
+     {
+      "libelle": "Bras tendus impossible (neuro)"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Fukuda – angle de spin (vestibulaire, °)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Stabilogramme X moyen",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Stabilogramme Y moyen",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (tests vestibulaires)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (équilibre vestibulaire)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

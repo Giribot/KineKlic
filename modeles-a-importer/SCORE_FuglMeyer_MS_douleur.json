@@ -1,0 +1,228 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Fugl-Meyer membre supérieur – douleur",
+  "items": [
+   {
+    "libelle": "Fugl-Meyer membre supérieur (FMA-UE) – douleur articulaire à la mobilisation passive (/24)",
+    "type_code": "score",
+    "tags": "neuro,AVC,membre supérieur,douleur,Fugl-Meyer,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 24,
+     "description": "Volet douleur du Fugl-Meyer du membre supérieur : les 12 mêmes mouvements passifs, cotés 0 (douleur prononcée pendant le mouvement ou très marquée en fin d'amplitude), 1 (quelques douleurs), 2 (aucune douleur). Total 0 à 24 (24 = pas de douleur).\n\nCALCUL (automatique)\nSomme des 12 items.\n\nSources : Fugl-Meyer AR et al., Scand J Rehabil Med 1975;7:13-31 ; protocoles FMA-UE et FMA-LE, University of Gothenburg (gu.se/en/neuroscience-physiology/fugl-meyer-assessment), libres d'usage clinique ou de recherche non commercial avec citation de l'article original et de la page ; lien fourni par Gigi. Formulations raccourcies et paraphrasées ; se référer au protocole et au manuel officiels pour les consignes détaillées."
+    },
+    "questions": [
+     {
+      "libelle": "Flexion d'épaule",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Abduction d'épaule",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Rotation externe d'épaule",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Rotation interne d'épaule",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Flexion du coude",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Extension du coude",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Pronation",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Supination",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Flexion du poignet",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Extension du poignet",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Flexion des doigts",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Extension des doigts",
+      "options": [
+       {
+        "libelle": "0 – Douleur prononcée pendant le mouvement ou en fin d'amplitude",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Quelques douleurs",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Pas de douleur",
+        "points": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

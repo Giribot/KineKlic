@@ -1,0 +1,115 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Membres supérieurs – Main et doigts",
+  "titre": "Testing musculaire complet – Membres supérieurs – Main et doigts",
+  "items": [
+   {
+    "libelle": "Fléchisseur superficiel des doigts",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle médial, processus coronoïde, radius → phalanges moyennes des 2e à 5e doigts. Nerf médian (C7-T1).\n\nCINÉSIOLOGIE\nFlexion des articulations interphalangiennes proximales (IPP), puis métacarpo-phalangiennes et poignet.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en supination. L'examinateur maintient les autres doigts en extension (pour isoler chaque tendon, car le fléchisseur profond se bloque). Le patient fléchit l'IPP du doigt testé sans fléchir l'IPD. Résistance : sur la phalange moyenne vers l'extension. Tester chaque doigt séparément.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, doigt soutenu : flexion de l'IPP gravité éliminée (main de côté).\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à la face palmaire du poignet et de la phalange proximale).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Fléchisseur profond des doigts",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace antérieure de l'ulna et membrane interosseuse → phalanges distales des 2e à 5e doigts. Nerf médian (2e-3e doigts, nerf interosseux antérieur) et nerf ulnaire (4e-5e doigts) (C8-T1).\n\nCINÉSIOLOGIE\nFlexion de l'interphalangienne distale (IPD), puis des autres articulations du doigt.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en supination, IPP maintenue en extension par l'examinateur. Il fléchit seulement l'IPD (griffe de la phalange distale). Résistance : sur la pulpe de la phalange distale vers l'extension. Tester chaque doigt séparément.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nDoigt soutenu à plat, flexion de l'IPD gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon sur la phalange moyenne (difficile) ; juger sur le mouvement).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Extenseur commun des doigts",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle latéral → expansions des extenseurs des 2e à 5e doigts. Nerf radial (nerf interosseux postérieur, C7-C8).\n\nCINÉSIOLOGIE\nExtension des métacarpo-phalangiennes (MCP) des 2e à 5e doigts ; extension du poignet accessoire.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en pronation, poignet neutre ou en légère flexion. Il étend les MCP en gardant les IP fléchies. Résistance : sur la face dorsale des phalanges proximales vers la flexion. Éviter la substitution des lombricaux et la flexion du poignet.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nAvant-bras en position neutre : extension des MCP gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : les tendons sur le dos de la main, au niveau des MCP).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Extenseur propre de l'index",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace postérieure de l'ulna distale → expansion des extenseurs de l'index. Nerf radial (nerf interosseux postérieur, C7-C8).\n\nCINÉSIOLOGIE\nExtension de l'index indépendante des autres doigts (pointer).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, main fermée, index seul tendu en extension. Résistance : sur la phalange proximale de l'index vers la flexion. Observer le tendon à l'ulnaire du tendon commun de l'index.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain de profil, extension de l'index gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à l'ulnaire du tendon commun, sur le dos du 2e métacarpien).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Extenseur propre du 5e doigt",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle latéral → expansion des extenseurs du 5e doigt. Nerf radial (nerf interosseux postérieur, C7-C8).\n\nCINÉSIOLOGIE\nExtension du 5e doigt (geste de « l'oreille »).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nMain fermée, extension isolée du 5e doigt. Résistance : sur la phalange proximale du 5e doigt vers la flexion. À distinguer de l'extenseur commun des doigts.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain de profil, extension du 5e doigt gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon sur la face dorsale de la tête du 5e métacarpien).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Lombricaux",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTendons du fléchisseur profond des doigts → expansion des extenseurs, bord radial des doigts (1er-2e lombricaux : nerf médian ; 3e-4e : nerf ulnaire) (C8-T1).\n\nCINÉSIOLOGIE\nFlexion des MCP avec extension des IP simultanées (position « intrinsèque plus »).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en supination, poignet neutre. Il fléchit les MCP en maintenant les IP en extension (« plat de la main »). Résistance : sur la face palmaire des phalanges proximales vers l'extension des MCP. Observer la substitution des fléchisseurs longs.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain sur une table talquée, flexion des MCP gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la face palmaire entre les têtes des métacarpiens).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Interosseux dorsaux (abduction des doigts)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFaces latérales de deux métacarpiens adjacents → base de la phalange proximale et expansion des extenseurs (axe du 3e doigt). Nerf ulnaire (C8-T1).\n\nCINÉSIOLOGIE\nAbduction des doigts (écartement par rapport à l'axe du 3e doigt) ; flexion des MCP et extension des IP.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, main à plat sur la table, doigts en extension. Il écarte les doigts. Résistance : sur le côté du doigt testé (index vers le pouce, annulaire vers le 5e, médius des deux côtés), vers l'adduction. Tester chaque interosseux.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain à plat sur la table talquée : abduction gravité éliminée (position normale du test).\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le 1er espace interosseux (1er interosseux dorsal) entre le pouce et l'index).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Interosseux palmaires (adduction des doigts)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFaces des métacarpiens en regard du 3e doigt → expansion des extenseurs des 2e, 4e et 5e doigts. Nerf ulnaire (C8-T1).\n\nCINÉSIOLOGIE\nAdduction des doigts vers le 3e doigt ; flexion des MCP et extension des IP.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, main à plat, doigts écartés. Il rapproche les doigts vers l'axe du 3e doigt. L'examinateur tire le doigt écarté pour le séparer (test classique : serrer une feuille entre les doigts). Tester chaque doigt.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain à plat sur table talquée : adduction gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : peu palpable ; juger sur la force de serrage d'une feuille de papier entre les doigts).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Abducteur du 5e doigt",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nPisiforme → base de la phalange proximale du 5e doigt (côté ulnaire). Nerf ulnaire (C8-T1).\n\nCINÉSIOLOGIE\nAbduction du 5e doigt à partir de l'axe de la main.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nMain à plat, il écarte le 5e doigt. Résistance : sur le côté ulnaire de la phalange proximale vers l'adduction. Observer le relief de l'éminence hypothénar.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain sur table talquée, abduction du 5e doigt gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le bord ulnaire de l'éminence hypothénar).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Opposant du 5e doigt (et court fléchisseur du 5e doigt)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,main et doigts",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nHamulus de l'hamatum et rétinaculum des fléchisseurs → 5e métacarpien et phalange proximale du 5e doigt. Nerf ulnaire (C8-T1).\n\nCINÉSIOLOGIE\nOpposition du 5e doigt vers le pouce (flexion et rotation du 5e métacarpien) ; creuse la paume.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en supination. Il oppose la pulpe du 5e doigt à celle du pouce. Résistance : sur le 5e métacarpien/la pulpe du doigt vers l'extension-rotation. Comparer au côté sain.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain de profil, opposition douce sans résistance, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : l'éminence hypothénar, sur la face palmaire du 5e métacarpien).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Main et doigts",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

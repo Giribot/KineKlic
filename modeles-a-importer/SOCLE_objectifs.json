@@ -1,0 +1,69 @@
+{
+ "groupe": {
+  "parent_titre": "Objectifs",
+  "titre": "Socle – Objectifs",
+  "items": [
+   {
+    "libelle": "Objectifs de rééducation (structure)",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgique"
+     },
+     {
+      "libelle": "Anti-inflammatoire"
+     },
+     {
+      "libelle": "Diminuer l'œdème"
+     },
+     {
+      "libelle": "Gagner en amplitude"
+     },
+     {
+      "libelle": "Gagner en souplesse"
+     },
+     {
+      "libelle": "Gagner en force"
+     },
+     {
+      "libelle": "Lutter contre les rétractions"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs de participation",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Reprendre le travail"
+     },
+     {
+      "libelle": "Reprendre le sport"
+     },
+     {
+      "libelle": "Conduire à nouveau"
+     },
+     {
+      "libelle": "Améliorer la vie sociale"
+     },
+     {
+      "libelle": "Reprendre les loisirs"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs de prise en charge",
+    "type_code": "texte",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

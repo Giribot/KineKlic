@@ -1,0 +1,233 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Échelle MHU",
+  "items": [
+   {
+    "libelle": "Échelle MHU – mesure du handicap urinaire (symptômes)",
+    "type_code": "score",
+    "tags": "périnéal,incontinence,symptômes urinaires,MHU,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 28,
+     "description": "Échelle MHU (mesure du handicap urinaire, d'après Amarenco et al.) : cotation de 0 à 4 de cinq groupes de symptômes (impériosité et fuite par impériosité, fréquence diurne et nocturne, incontinence à l'effort, autre incontinence, dysurie).\n\nCOMMENT REMPLIR\nUne réponse par ligne, la gravité augmentant de 0 à 4.\n\nCALCUL (automatique)\nSous-scores : impériosité (impériosité + fuite par impériosité), pollakiurie (fréquence diurne + nocturne), fuite à l'effort, autre incontinence, dysurie. La source ne définit pas de total global : le total affiché (maximum 28) n'est qu'un repère de suivi ; privilégier les sous-scores.\n\nINTERPRÉTATION\nPas de seuil dans la source. Version citée par l'ANAES en 2000.\n\nSource : ANAES, Prise en charge de l'incontinence urinaire de la femme en médecine générale, argumentaire, mai 2003, annexes (PDF fourni par Gigi). Formulations paraphrasées."
+    },
+    "questions": [
+     {
+      "libelle": "Impériosité mictionnelle",
+      "options": [
+       {
+        "libelle": "0 – Absente",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Délai de sécurité de 10 à 15 min ou besoin immédiatement pressant sans fuite",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Délai de sécurité de 5 à 10 min",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Délai de sécurité de 2 à 5 min",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Délai de sécurité inférieur à 2 min",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Fuite par impériosité",
+      "options": [
+       {
+        "libelle": "0 – Absente",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Moins d'une fois par mois",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Plusieurs fois par mois",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Plusieurs fois par semaine",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Plusieurs fois par jour",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Fréquence mictionnelle diurne",
+      "options": [
+       {
+        "libelle": "0 – Intervalle supérieur à 2 h",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Intervalle de 1 h 30 à 2 h",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Intervalle de 1 h",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Intervalle de 30 min",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Intervalle inférieur à 30 min",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Fréquence mictionnelle nocturne",
+      "options": [
+       {
+        "libelle": "0 – 0 ou 1 miction par nuit",
+        "points": 0
+       },
+       {
+        "libelle": "1 – 2 mictions par nuit",
+        "points": 1
+       },
+       {
+        "libelle": "2 – 3 à 4 mictions par nuit",
+        "points": 2
+       },
+       {
+        "libelle": "3 – 5 à 6 mictions par nuit",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Plus de 6 mictions par nuit",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Incontinence urinaire à l'effort",
+      "options": [
+       {
+        "libelle": "0 – Absente",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Efforts violents (sport, course)",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Efforts moyens (toux, éternuement, soulèvement, rire)",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Efforts faibles (toux isolée, marche, accroupissement, mouvement brusque)",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Au moindre changement de position",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Autre incontinence",
+      "options": [
+       {
+        "libelle": "0 – Absente",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Gouttes post-mictionnelles ou énurésie (plus d'une fois par mois)",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Paroxysme émotionnel ou énurésie (une fois par semaine)",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Énurésie (plusieurs fois par semaine)",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Fuites permanentes goutte à goutte ou énurésie quotidienne",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Dysurie / rétention",
+      "options": [
+       {
+        "libelle": "0 – Absente",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Dysurie d'attente ou terminale",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Poussées abdominales, jet haché",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Poussées manuelles, miction prolongée, sensation de résidu",
+        "points": 3
+       },
+       {
+        "libelle": "4 – Cathétérisme",
+        "points": 4
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Impériosité (impériosité + fuite)",
+      "questions": [
+       0,
+       1
+      ]
+     },
+     {
+      "libelle": "Pollakiurie (diurne + nocturne)",
+      "questions": [
+       2,
+       3
+      ]
+     },
+     {
+      "libelle": "Fuite à l'effort",
+      "questions": [
+       4
+      ]
+     },
+     {
+      "libelle": "Autre incontinence",
+      "questions": [
+       5
+      ]
+     },
+     {
+      "libelle": "Dysurie",
+      "questions": [
+       6
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "groupe": {
+  "parent_titre": "Diagnostic kinésithérapique",
+  "titre": "Sport & Santé (adulte et enfant-ado) – Diagnostic kinésithérapique",
+  "items": [
+   {
+    "libelle": "Synthèse des bilans",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "R.A.S."
+     },
+     {
+      "libelle": "Restriction locomotrice mécanique"
+     },
+     {
+      "libelle": "Restriction locomotrice due à l'équilibre"
+     },
+     {
+      "libelle": "Restriction cardio-respiratoire"
+     },
+     {
+      "libelle": "Restriction motivationnelle"
+     },
+     {
+      "libelle": "Autre restriction fonctionnelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Diagnostic kinésithérapique",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Points de vigilance",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Orientation vers (autres professionnels)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Médecin traitant"
+     },
+     {
+      "libelle": "Médecin spécialiste"
+     },
+     {
+      "libelle": "Kinésithérapeute"
+     },
+     {
+      "libelle": "Diététicien"
+     },
+     {
+      "libelle": "Psychologue"
+     },
+     {
+      "libelle": "Psychomotricien"
+     },
+     {
+      "libelle": "Ergothérapeute"
+     },
+     {
+      "libelle": "Podologue"
+     },
+     {
+      "libelle": "Infirmier"
+     },
+     {
+      "libelle": "Orthoptiste"
+     },
+     {
+      "libelle": "Maison Sport Santé / APA"
+     },
+     {
+      "libelle": "Autres"
+     }
+    ]
+   },
+   {
+    "libelle": "Propositions si RAS",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sport de compétition avec avis favorable (consultation médicale)"
+     },
+     {
+      "libelle": "Sport de loisir sans accompagnement"
+     },
+     {
+      "libelle": "Sport de loisir : une séance préalable de conseils"
+     },
+     {
+      "libelle": "Sport de loisir : accompagnement par MK (évaluation durée nécessaire)"
+     }
+    ]
+   },
+   {
+    "libelle": "Propositions si restrictions modérées",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Renforcement musculaire"
+     },
+     {
+      "libelle": "Nécessité d'assouplissements"
+     },
+     {
+      "libelle": "Nécessité travail respiratoire"
+     },
+     {
+      "libelle": "Nécessité travail de l'équilibre"
+     },
+     {
+      "libelle": "Nécessité prescription APA (ordonnance médicale)"
+     },
+     {
+      "libelle": "Nécessité kinésithérapie (ordonnance médicale ou accès direct)"
+     },
+     {
+      "libelle": "Redirection consultation médicale pour problème autre que kinésithérapie"
+     },
+     {
+      "libelle": "Proposition et séance d'exercices adaptés aux besoins et à la demande du participant"
+     }
+    ]
+   },
+   {
+    "libelle": "Propositions si restriction sévère ou drapeau rouge",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Redirection SAMU"
+     },
+     {
+      "libelle": "Redirection vers médecin généraliste"
+     },
+     {
+      "libelle": "Redirection pour avis médecin spécialiste (si pas de MT)"
+     }
+    ]
+   }
+  ]
+ }
+}

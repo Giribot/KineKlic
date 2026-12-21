@@ -1,0 +1,215 @@
+{
+ "groupe": {
+  "parent_titre": "Administratif et épidémiologie",
+  "titre": "Sport & Santé (adulte et enfant-ado) – Administratif et épidémiologie",
+  "items": [
+   {
+    "libelle": "Code postal de l'examen",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Âge",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Genre",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Masculin"
+     },
+     {
+      "libelle": "Féminin"
+     },
+     {
+      "libelle": "Autre"
+     }
+    ]
+   },
+   {
+    "libelle": "Taille (bilan sport)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 50.0,
+     "valeur_max": 230.0,
+     "pas": 1.0,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Poids (bilan sport)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 250.0,
+     "pas": 0.5,
+     "unite": "kg"
+    }
+   },
+   {
+    "libelle": "Variation de poids",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune"
+     },
+     {
+      "libelle": "Perte de poids rapide sans régime"
+     },
+     {
+      "libelle": "Perte de poids volontaire avec régime"
+     },
+     {
+      "libelle": "Prise de poids légère"
+     },
+     {
+      "libelle": "Prise de poids importante (>10 % du poids du corps)"
+     }
+    ]
+   },
+   {
+    "libelle": "Sport ou activité physique pratiqués actuellement",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Autres activités (loisirs, jardinage, bricolage)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Fumeur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Mixte vapotage"
+     },
+     {
+      "libelle": "Vapotage exclusif"
+     },
+     {
+      "libelle": "Chicha"
+     },
+     {
+      "libelle": "Occasionnel (< 1x / semaine)"
+     },
+     {
+      "libelle": "Fumeur passif"
+     },
+     {
+      "libelle": "Ancien fumeur"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Consommation d'alcool",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Occasionnellement raisonnablement"
+     },
+     {
+      "libelle": "Occasionnellement en excès (> 4 verres sur un même évènement)"
+     },
+     {
+      "libelle": "3 à 5 j hebdomadaires"
+     },
+     {
+      "libelle": "> 5 j hebdomadaires"
+     }
+    ]
+   },
+   {
+    "libelle": "Addictions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Non"
+     },
+     {
+      "libelle": "Oui mais ne souhaite pas préciser"
+     },
+     {
+      "libelle": "Jeux"
+     },
+     {
+      "libelle": "Écrans"
+     },
+     {
+      "libelle": "Médicaments"
+     },
+     {
+      "libelle": "Drogue"
+     },
+     {
+      "libelle": "Pornographie / sexe"
+     }
+    ]
+   },
+   {
+    "libelle": "Sommeil",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Heure de coucher après minuit"
+     },
+     {
+      "libelle": "Réveils multiples pendant la nuit"
+     },
+     {
+      "libelle": "Sensation de fatigue au réveil"
+     },
+     {
+      "libelle": "Sommeil calme"
+     },
+     {
+      "libelle": "Sommeil perturbé"
+     }
+    ]
+   }
+  ]
+ }
+}

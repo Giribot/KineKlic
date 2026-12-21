@@ -1,0 +1,344 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "HADS",
+  "items": [
+   {
+    "libelle": "HADS – anxiété et dépression hospitalières (/42)",
+    "type_code": "score",
+    "tags": "psychologie,anxiété,dépression,HADS,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 42,
+     "description": "Hospital Anxiety and Depression scale (Zigmond et Snaith, 1983) : 14 items cotés de 0 à 3, 7 pour l'anxiété (items impairs) et 7 pour la dépression (items pairs), sur la dernière semaine.\n\nCOMMENT REMPLIR\nLe patient choisit la réponse qui correspond le mieux à son état de la semaine écoulée, sans trop réfléchir. Les libellés ci-dessous sont des paraphrases ; chaque réponse porte déjà sa cotation (certains items sont inversés).\n\nCALCUL (automatique)\nSous-totaux Anxiété et Dépression (0 à 21 chacun) ; total 0 à 42.\n\nINTERPRÉTATION (par sous-échelle)\n0-7 : absence de symptomatologie ; 8-10 : symptomatologie douteuse ; 11 ou plus : symptomatologie certaine.\nSource : Zigmond AS, Snaith RP. Acta Psychiatr Scand 1983;67:361-70 ; version française : Lépine JP et al., 1985."
+    },
+    "questions": [
+     {
+      "libelle": "A1. Je me sens tendu(e) ou énervé(e)",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "De temps en temps",
+        "points": 1
+       },
+       {
+        "libelle": "Souvent",
+        "points": 2
+       },
+       {
+        "libelle": "La plupart du temps",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "D2. Je prends plaisir aux mêmes choses qu'autrefois",
+      "options": [
+       {
+        "libelle": "Oui, tout autant",
+        "points": 0
+       },
+       {
+        "libelle": "Pas autant",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu seulement",
+        "points": 2
+       },
+       {
+        "libelle": "Presque plus",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "A3. J'ai une sensation de peur comme si quelque chose d'horrible allait m'arriver",
+      "options": [
+       {
+        "libelle": "Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "Un peu, mais cela ne m'inquiète pas",
+        "points": 1
+       },
+       {
+        "libelle": "Oui, mais ce n'est pas trop grave",
+        "points": 2
+       },
+       {
+        "libelle": "Oui, très nettement",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "D4. Je ris facilement et vois le bon côté des choses",
+      "options": [
+       {
+        "libelle": "Autant que par le passé",
+        "points": 0
+       },
+       {
+        "libelle": "Plus autant qu'avant",
+        "points": 1
+       },
+       {
+        "libelle": "Vraiment moins qu'avant",
+        "points": 2
+       },
+       {
+        "libelle": "Plus du tout",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "A5. Je me fais du souci",
+      "options": [
+       {
+        "libelle": "Très occasionnellement",
+        "points": 0
+       },
+       {
+        "libelle": "Occasionnellement",
+        "points": 1
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 2
+       },
+       {
+        "libelle": "Très souvent",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "D6. Je suis de bonne humeur",
+      "options": [
+       {
+        "libelle": "La plupart du temps",
+        "points": 0
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 1
+       },
+       {
+        "libelle": "Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "Jamais",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "A7. Je peux rester tranquillement assis(e) à ne rien faire et me sentir décontracté(e)",
+      "options": [
+       {
+        "libelle": "Oui, quoi qu'il arrive",
+        "points": 0
+       },
+       {
+        "libelle": "Oui, en général",
+        "points": 1
+       },
+       {
+        "libelle": "Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "Jamais",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "D8. J'ai l'impression de fonctionner au ralenti",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Parfois",
+        "points": 1
+       },
+       {
+        "libelle": "Très souvent",
+        "points": 2
+       },
+       {
+        "libelle": "Presque toujours",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "A9. J'éprouve des sensations de peur et j'ai l'estomac noué",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Parfois",
+        "points": 1
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 2
+       },
+       {
+        "libelle": "Très souvent",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "D10. Je ne m'intéresse plus à mon apparence",
+      "options": [
+       {
+        "libelle": "J'y prête autant d'attention que par le passé",
+        "points": 0
+       },
+       {
+        "libelle": "Il se peut que je n'y fasse plus autant attention",
+        "points": 1
+       },
+       {
+        "libelle": "Je n'y accorde pas autant d'attention que je devrais",
+        "points": 2
+       },
+       {
+        "libelle": "Plus du tout",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "A11. J'ai la bougeotte et n'arrive pas à tenir en place",
+      "options": [
+       {
+        "libelle": "Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "Pas tellement",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu",
+        "points": 2
+       },
+       {
+        "libelle": "Oui, c'est tout à fait le cas",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "D12. Je me réjouis d'avance à l'idée de faire certaines choses",
+      "options": [
+       {
+        "libelle": "Autant qu'avant",
+        "points": 0
+       },
+       {
+        "libelle": "Un peu moins qu'avant",
+        "points": 1
+       },
+       {
+        "libelle": "Bien moins qu'avant",
+        "points": 2
+       },
+       {
+        "libelle": "Presque jamais",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "A13. J'éprouve des sensations soudaines de panique",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Pas très souvent",
+        "points": 1
+       },
+       {
+        "libelle": "Assez souvent",
+        "points": 2
+       },
+       {
+        "libelle": "Vraiment très souvent",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "D14. Je peux prendre plaisir à un bon livre ou à une bonne émission de radio ou de télévision",
+      "options": [
+       {
+        "libelle": "Souvent",
+        "points": 0
+       },
+       {
+        "libelle": "Parfois",
+        "points": 1
+       },
+       {
+        "libelle": "Rarement",
+        "points": 2
+       },
+       {
+        "libelle": "Très rarement",
+        "points": 3
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Anxiété (A)",
+      "questions": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12
+      ]
+     },
+     {
+      "libelle": "Dépression (D)",
+      "questions": [
+       1,
+       3,
+       5,
+       7,
+       9,
+       11,
+       13
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "groupe": {
+  "parent_titre": "Quadrant inférieur – douleur et fonctionnel",
+  "titre": "Quadrants TMO (inférieur / supérieur) – Quadrant inférieur – douleur et fonctionnel",
+  "items": [
+   {
+    "libelle": "EVA minimum (TMO inf.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA maximum (TMO inf.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA diurne (TMO inf.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA nocturne (TMO inf.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur – déclenchement (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À l'effort"
+     },
+     {
+      "libelle": "Au déverrouillage"
+     },
+     {
+      "libelle": "Sur un mouvement précis"
+     },
+     {
+      "libelle": "Au repos"
+     },
+     {
+      "libelle": "Permanente"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs majorants / déclencheurs (TMO inf.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Apparition de la douleur sur 24 h (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Matin"
+     },
+     {
+      "libelle": "Cours de la journée"
+     },
+     {
+      "libelle": "Soir"
+     },
+     {
+      "libelle": "Nuit"
+     }
+    ]
+   },
+   {
+    "libelle": "Évolution de la douleur (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Beaucoup mieux"
+     },
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Pas de changement"
+     },
+     {
+      "libelle": "Moins bien"
+     },
+     {
+      "libelle": "Beaucoup moins bien"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (douleur TMO inf.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Gêne pour marcher (TMO inf.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Gêne pour rester assis (TMO inf.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Gêne pour se pencher (TMO inf.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Gêne pour la station debout (TMO inf.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Perturbation activités de vie quotidienne (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation activités sportives (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation activités professionnelles (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Activités impossibles (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Travail"
+     },
+     {
+      "libelle": "Sport"
+     },
+     {
+      "libelle": "Loisirs"
+     },
+     {
+      "libelle": "Conduite"
+     },
+     {
+      "libelle": "Monter et descendre des escaliers"
+     },
+     {
+      "libelle": "Marcher en pente et en descente"
+     },
+     {
+      "libelle": "Marcher en terrain inégal"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (vie quotidienne TMO inf.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

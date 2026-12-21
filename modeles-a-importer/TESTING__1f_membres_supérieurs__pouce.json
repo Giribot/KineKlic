@@ -1,0 +1,95 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Membres supérieurs – Pouce",
+  "titre": "Testing musculaire complet – Membres supérieurs – Pouce",
+  "items": [
+   {
+    "libelle": "Long fléchisseur du pouce",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,pouce",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace antérieure du radius et membrane interosseuse → base de la phalange distale du pouce. Nerf médian (nerf interosseux antérieur, C8-T1).\n\nCINÉSIOLOGIE\nFlexion de l'interphalangienne du pouce ; puis de la MCP et de la colonne du pouce.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en supination, MCP du pouce stabilisée en extension par l'examinateur. Il fléchit l'interphalangienne. Résistance : sur la pulpe de la phalange distale vers l'extension.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPouce de côté sur la table talquée : flexion de l'IP gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon sur la face palmaire de la phalange proximale).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Court fléchisseur du pouce",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,pouce",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nRétinaculum des fléchisseurs et trapèze → base de la phalange proximale du pouce. Nerfs médian (chef superficiel) et ulnaire (chef profond) (C8-T1).\n\nCINÉSIOLOGIE\nFlexion de la MCP du pouce ; aide à l'opposition.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nAvant-bras en supination, IP du pouce relâchée. Il fléchit la MCP du pouce. Résistance : sur la phalange proximale vers l'extension. Éviter la flexion de l'IP (long fléchisseur).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPouce de côté sur table talquée : flexion de la MCP gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : l'éminence thénar, face palmaire de la MCP).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Long extenseur du pouce",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,pouce",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace postérieure de l'ulna et membrane interosseuse → base de la phalange distale du pouce (passe par le tubercule de Lister). Nerf radial (nerf interosseux postérieur, C7-C8).\n\nCINÉSIOLOGIE\nExtension de l'IP du pouce, puis de la MCP et rétropulsion du pouce.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, main à plat sur la table (paume vers le bas), pouce libre. Il lève le pouce en extension de l'IP et de la MCP. Résistance : sur la phalange distale vers la flexion. Observer la rétropulsion du pouce (« auto-stop »).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain de profil, pouce au repos sur la table talquée : extension gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon qui contourne le tubercule de Lister (dos du poignet) et le bord ulnaire de la tabatière anatomique).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Court extenseur du pouce",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,pouce",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace postérieure du radius et membrane interosseuse → base de la phalange proximale du pouce. Nerf radial (nerf interosseux postérieur, C7-C8).\n\nCINÉSIOLOGIE\nExtension de la MCP du pouce, abduction radiale du pouce.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nMain de profil, ulnaire contre la table, pouce relâché en flexion. Il étend la MCP en gardant l'IP fléchie. Résistance : sur la phalange proximale vers la flexion.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPouce sur table talquée : extension de la MCP gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le bord radial de la tabatière anatomique).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Long abducteur du pouce",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,pouce",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace postérieure de l'ulna, radius et membrane interosseuse → base du 1er métacarpien. Nerf radial (nerf interosseux postérieur, C7-C8).\n\nCINÉSIOLOGIE\nAbduction radiale du 1er métacarpien et extension de la trapézo-métacarpienne ; aide à l'inclinaison radiale du poignet.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nAvant-bras en position neutre, main de profil. Il écarte le pouce dans le plan de la paume. Résistance : sur le bord radial de la tête du 1er métacarpien vers l'adduction. Éviter l'extension de l'IP.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain sur la table talquée, abduction gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le bord radial de la tabatière anatomique, avec le court extenseur).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Court abducteur du pouce",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,pouce",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nScaphoïde, trapèze et rétinaculum des fléchisseurs → base de la phalange proximale du pouce (côté radial). Nerf médian (C8-T1).\n\nCINÉSIOLOGIE\nAbduction palmaire du pouce (antéposition, perpendiculaire à la paume) ; participe à l'opposition.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nAvant-bras en supination, main à plat. Il lève le pouce à la verticale, perpendiculairement à la paume. Résistance : sur la phalange proximale vers l'adduction (vers la paume). Observer le relief de l'éminence thénar.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain de profil sur table : abduction palmaire gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : l'éminence thénar, bord latéral).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Opposant du pouce",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,pouce",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTrapèze et rétinaculum des fléchisseurs → bord radial du 1er métacarpien. Nerf médian (C8-T1).\n\nCINÉSIOLOGIE\nOpposition du pouce (flexion, abduction et rotation médiale du 1er métacarpien) pour la pulpe-pulpe avec le 5e doigt.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nAvant-bras en supination. Il oppose la pulpe du pouce à celle du 5e doigt. Résistance : sur le 1er métacarpien/pulpe vers l'extension-adduction. Éviter la flexion de l'IP du pouce (long fléchisseur).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain de profil : opposition sans résistance, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : l'éminence thénar, face palmaire du 1er métacarpien).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Adducteur du pouce",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,pouce",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nChef oblique : os capitatum et bases des 2e-3e métacarpiens ; chef transverse : 3e métacarpien → base de la phalange proximale du pouce (sésamoïde ulnaire). Nerf ulnaire (C8-T1).\n\nCINÉSIOLOGIE\nAdduction du pouce vers l'index (pince latérale, clé).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nAvant-bras en pronation ou en supination, pouce écarté. Il serre une feuille de papier entre le pouce et l'index (adduction pure, IP en extension). Résistance : on tire la feuille ou l'on pousse le pouce vers l'abduction. Éviter la flexion de l'IP (signe de Froment : compensation par le long fléchisseur).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMain de profil sur table talquée : adduction gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la membrane interdigitale entre le pouce et l'index).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Pouce",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

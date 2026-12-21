@@ -1,0 +1,95 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Membres supérieurs – Coude et avant-bras",
+  "titre": "Testing musculaire complet – Membres supérieurs – Coude et avant-bras",
+  "items": [
+   {
+    "libelle": "Biceps brachial",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,coude et avant-bras",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nChef long : tubercule supra-glénoïdal ; chef court : processus coracoïde → tubérosité du radius et aponévrose bicipitale. Nerf musculo-cutané (C5-C6).\n\nCINÉSIOLOGIE\nFlexion du coude (surtout en supination), supination de l'avant-bras, flexion de l'épaule accessoire.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis ou en décubitus dorsal, bras le long du corps, avant-bras en supination. Il fléchit le coude jusqu'à environ 90-120°. Résistance : sur la face antérieure de l'avant-bras près du poignet, vers l'extension. Éviter la flexion de l'épaule et la flexion du poignet. La supination isole le biceps du brachial.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras en abduction ou en décubitus, bras soutenu à l'horizontale, avant-bras en supination : flexion du coude gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre du muscle, face antérieure du bras).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Brachial",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,coude et avant-bras",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nMoitié distale de la face antérieure de l'humérus → processus coronoïde et tubérosité de l'ulna. Nerf musculo-cutané (C5-C6), nerf radial (partie latérale).\n\nCINÉSIOLOGIE\nFlexion du coude dans toutes les positions de l'avant-bras ; seul fléchisseur pur du coude.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en pronation (pour exclure le biceps). Il fléchit le coude. Résistance : sur l'avant-bras vers l'extension. Éviter la flexion du poignet et la supination (biceps).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu horizontalement, avant-bras en pronation : flexion gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la partie distale du bras, sous le biceps, de chaque côté du tendon).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Brachio-radial (long supinateur)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,coude et avant-bras",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nCrête supracondylaire latérale de l'humérus → processus styloïde du radius. Nerf radial (C5-C6).\n\nCINÉSIOLOGIE\nFlexion du coude, surtout avec l'avant-bras en position neutre ; ramène l'avant-bras vers la position neutre à partir de la pronation ou de la supination.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en position neutre (pouce vers le haut). Il fléchit le coude. Résistance : sur l'avant-bras près du poignet. Observer la saillie du muscle sur la face latérale de l'avant-bras. Éviter l'élévation de l'épaule.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu, avant-bras en position neutre sur une table talquée : flexion gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre musculaire, face latérale de la partie haute de l'avant-bras).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Triceps brachial",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,coude et avant-bras",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nChef long : tubercule infra-glénoïdal ; chef latéral : face postérieure de l'humérus au-dessus de la gouttière radiale ; chef médial : face postérieure sous la gouttière → olécrâne. Nerf radial (C6-C8).\n\nCINÉSIOLOGIE\nExtension du coude ; le chef long participe à l'extension et à l'adduction de l'épaule.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, épaule fléchie à 90°, coude fléchi (avant-bras vers la tête). Il tend le coude. Résistance : sur l'avant-bras, près du poignet, vers la flexion. Alternative : décubitus ventral, bras en abduction. Éviter le blocage du coude en hyperextension (le patient ne verrouille pas).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, épaule en abduction à 90° et avant-bras soutenu : extension du coude gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la face postérieure du bras et le tendon à l'olécrâne).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Anconé",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,coude et avant-bras",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle latéral de l'humérus → face latérale de l'olécrâne et ulna proximale. Nerf radial (C7-C8).\n\nCINÉSIOLOGIE\nAide l'extension du coude et stabilise l'ulna lors de la pronation.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nSe teste avec le triceps (extension du coude). Il n'existe pas de test isolé ; sa fonction se juge par la stabilité postérieure du coude lors de l'extension contre résistance.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMême position que pour le triceps, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le triangle postérieur du coude, sous l'épicondyle latéral).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Rond pronateur",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,coude et avant-bras",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle médial et processus coronoïde → face latérale du radius (milieu). Nerf médian (C6-C7).\n\nCINÉSIOLOGIE\nPronation de l'avant-bras ; fléchit légèrement le coude.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, coude fléchi à 90°, avant-bras en demi-pronation. Il pronate contre la résistance de l'examinateur, prise sur la face dorsale de l'avant-bras près du poignet (vers la supination). Éviter la rotation de l'épaule ou l'inclinaison du tronc.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, avant-bras sur la table (ou bras tendu vers l'avant), pronation gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre du muscle, depuis l'épicondyle médial vers le radius).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Carré pronateur",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,coude et avant-bras",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nQuart distal de la face antérieure de l'ulna → quart distal de la face antérieure du radius. Nerf interosseux antérieur (branche du médian, C8-T1).\n\nCINÉSIOLOGIE\nPronation de l'avant-bras ; le seul pronateur actif lorsque le coude est en flexion complète.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, coude fléchi maximal (pour inhiber le rond pronateur). Il pronate. Résistance sur la face dorsale de l'avant-bras vers la supination.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, coude fléchi, avant-bras sur la table : pronation gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : peu palpable (profond) ; on juge sur le mouvement).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Supinateur",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,coude et avant-bras",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle latéral, ligament annulaire, crête de l'ulna → face latérale du radius proximal. Nerf interosseux postérieur (nerf radial, C5-C6).\n\nCINÉSIOLOGIE\nSupination de l'avant-bras ; seul supinateur actif en extension du coude, et lors des supinations lentes sans résistance.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, coude tendu (le biceps est alors peu actif) ou fléchi à 90°. Il supine l'avant-bras. Résistance : sur la face dorsale de l'avant-bras vers la pronation, contrôler la rotation de l'épaule.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, avant-bras sur la table : supination gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre du muscle, face postéro-latérale de l'avant-bras proximal).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Coude et avant-bras",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

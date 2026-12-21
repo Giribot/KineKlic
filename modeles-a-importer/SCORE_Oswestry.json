@@ -1,0 +1,332 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Oswestry Disability Index",
+  "items": [
+   {
+    "libelle": "Oswestry – Disability Index (lombalgie)",
+    "type_code": "score",
+    "tags": "lombaire,rachis,Oswestry,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "pourcentage",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "Oswestry Disability Index (ODI) : questionnaire d'incapacité fonctionnelle liée à la lombalgie, 10 sections, chacune cotée de 0 à 5.\n\nCOMMENT REMPLIR\nLe patient choisit, dans chaque section, la phrase qui décrit le mieux son état aujourd'hui. Les formulations ci-dessous sont des paraphrases à usage clinique : pour une étude, utiliser la version validée officielle.\n\nCALCUL (automatique)\nScore = somme des 10 sections / 50 × 100 (0 à 100 %). Si une section n'est pas applicable (ex. vie sexuelle), diviser par le maximum restant : à saisir à la main.\n\nINTERPRÉTATION (Fairbank)\n0-20 % incapacité minimale ; 21-40 % modérée ; 41-60 % sévère ; 61-80 % invalidant ; 81-100 % patient grabataire ou exagération. Différence minimale cliniquement importante : environ 10 points.\nSource : Fairbank JCT, Couper J, Davies JB, O'Brien JP. Physiotherapy 1980;66:271-3 ; version française : Vogler D et al., Ann Readapt Med Phys 2003.",
+     "formule": "moyenne : Total"
+    },
+    "questions": [
+     {
+      "libelle": "Intensité de la douleur",
+      "options": [
+       {
+        "libelle": "Pas de douleur actuellement",
+        "points": 0
+       },
+       {
+        "libelle": "Douleur très légère",
+        "points": 1
+       },
+       {
+        "libelle": "Douleur modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Douleur plutôt intense",
+        "points": 3
+       },
+       {
+        "libelle": "Douleur très intense",
+        "points": 4
+       },
+       {
+        "libelle": "Pire douleur imaginable",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Soins personnels (toilette, habillage)",
+      "options": [
+       {
+        "libelle": "Normaux, sans douleur supplémentaire",
+        "points": 0
+       },
+       {
+        "libelle": "Normaux mais douloureux",
+        "points": 1
+       },
+       {
+        "libelle": "Douloureux : je fais attention et lentement",
+        "points": 2
+       },
+       {
+        "libelle": "Besoin d'aide mais je me débrouille en grande partie",
+        "points": 3
+       },
+       {
+        "libelle": "Besoin d'aide chaque jour",
+        "points": 4
+       },
+       {
+        "libelle": "Je ne m'habille pas, je me lave difficilement, je reste au lit",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Manutention de charges",
+      "options": [
+       {
+        "libelle": "Charges lourdes sans douleur supplémentaire",
+        "points": 0
+       },
+       {
+        "libelle": "Charges lourdes mais avec douleur supplémentaire",
+        "points": 1
+       },
+       {
+        "libelle": "Impossible du sol, possible si bien placées (table)",
+        "points": 2
+       },
+       {
+        "libelle": "Impossible lourdes ; légères ou moyennes si bien placées",
+        "points": 3
+       },
+       {
+        "libelle": "Uniquement des objets très légers",
+        "points": 4
+       },
+       {
+        "libelle": "Je ne peux rien soulever ni porter",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Marche",
+      "options": [
+       {
+        "libelle": "Douleur sans limitation",
+        "points": 0
+       },
+       {
+        "libelle": "Limitée à plus de 2 km",
+        "points": 1
+       },
+       {
+        "libelle": "Limitée à plus de 1 km",
+        "points": 2
+       },
+       {
+        "libelle": "Limitée à plus de 500 m",
+        "points": 3
+       },
+       {
+        "libelle": "Uniquement avec canne ou béquilles",
+        "points": 4
+       },
+       {
+        "libelle": "Au lit la plupart du temps",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Position assise",
+      "options": [
+       {
+        "libelle": "Aussi longtemps que je veux",
+        "points": 0
+       },
+       {
+        "libelle": "Longtemps, mais seulement sur mon siège favori",
+        "points": 1
+       },
+       {
+        "libelle": "Limitée à 1 heure",
+        "points": 2
+       },
+       {
+        "libelle": "Limitée à 30 minutes",
+        "points": 3
+       },
+       {
+        "libelle": "Limitée à 10 minutes",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout",
+      "options": [
+       {
+        "libelle": "Aussi longtemps que je veux sans douleur supplémentaire",
+        "points": 0
+       },
+       {
+        "libelle": "Longtemps mais avec douleur supplémentaire",
+        "points": 1
+       },
+       {
+        "libelle": "Limitée à 1 heure",
+        "points": 2
+       },
+       {
+        "libelle": "Limitée à 30 minutes",
+        "points": 3
+       },
+       {
+        "libelle": "Limitée à 10 minutes",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Sommeil",
+      "options": [
+       {
+        "libelle": "Jamais perturbé par la douleur",
+        "points": 0
+       },
+       {
+        "libelle": "Parfois perturbé",
+        "points": 1
+       },
+       {
+        "libelle": "Moins de 6 heures de sommeil",
+        "points": 2
+       },
+       {
+        "libelle": "Moins de 4 heures",
+        "points": 3
+       },
+       {
+        "libelle": "Moins de 2 heures",
+        "points": 4
+       },
+       {
+        "libelle": "Insomnie complète due à la douleur",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Vie sexuelle",
+      "options": [
+       {
+        "libelle": "Normale, sans douleur supplémentaire",
+        "points": 0
+       },
+       {
+        "libelle": "Normale mais avec douleur supplémentaire",
+        "points": 1
+       },
+       {
+        "libelle": "Presque normale mais très douloureuse",
+        "points": 2
+       },
+       {
+        "libelle": "Fortement limitée par la douleur",
+        "points": 3
+       },
+       {
+        "libelle": "Presque inexistante",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible à cause de la douleur",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Vie sociale",
+      "options": [
+       {
+        "libelle": "Normale, sans effet sur la douleur",
+        "points": 0
+       },
+       {
+        "libelle": "Normale mais augmente la douleur",
+        "points": 1
+       },
+       {
+        "libelle": "Limitée seulement pour les activités énergiques",
+        "points": 2
+       },
+       {
+        "libelle": "Réduite, je sors moins",
+        "points": 3
+       },
+       {
+        "libelle": "Limitée à mon domicile",
+        "points": 4
+       },
+       {
+        "libelle": "Aucune vie sociale",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Déplacements (voiture, transports)",
+      "options": [
+       {
+        "libelle": "Partout sans douleur",
+        "points": 0
+       },
+       {
+        "libelle": "Partout mais avec douleur supplémentaire",
+        "points": 1
+       },
+       {
+        "libelle": "Douleur importante, trajets de moins de 2 heures",
+        "points": 2
+       },
+       {
+        "libelle": "Trajets limités à moins de 1 heure",
+        "points": 3
+       },
+       {
+        "libelle": "Trajets courts (moins de 30 minutes)",
+        "points": 4
+       },
+       {
+        "libelle": "Uniquement pour les soins nécessaires",
+        "points": 5
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Total",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

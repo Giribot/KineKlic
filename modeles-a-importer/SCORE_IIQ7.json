@@ -1,0 +1,200 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "IIQ-7",
+  "items": [
+   {
+    "libelle": "IIQ-7 – impact de l'incontinence urinaire sur la vie quotidienne (/21)",
+    "type_code": "score",
+    "tags": "périnéal,incontinence,qualité de vie,IIQ-7,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 21,
+     "description": "Incontinence Impact Questionnaire, forme courte (IIQ-7, Uebersax et al.) : 7 items sur le retentissement des fuites urinaires et/ou du prolapsus sur l'activité physique, les déplacements, la vie sociale et l'état émotionnel. Chaque item de 0 (pas du tout) à 3 (beaucoup).\n\nCALCUL (automatique)\nSomme des 7 items (0 à 21), avec sous-totaux par domaine : activité physique (items 1-2), déplacements (3), relations sociales (4-5), santé émotionnelle (6-7). Plus le score est élevé, plus le retentissement est important. Pas de seuil dans la source.\n\nSource : ANAES, Prise en charge de l'incontinence urinaire de la femme en médecine générale, argumentaire, mai 2003, annexes (PDF fourni par Gigi). Formulations paraphrasées."
+    },
+    "questions": [
+     {
+      "libelle": "Tâches ménagères (cuisine, ménage, lessive)",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Activité physique de loisir (marche, natation, autre exercice)",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Divertissements (cinéma, concerts…)",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Déplacement en voiture ou en bus à plus de 30 minutes de chez soi",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Participation à des activités sociales hors du domicile",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Santé émotionnelle (nervosité, déprime…)",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Sentiment de frustration",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Activité physique (1-2)",
+      "questions": [
+       0,
+       1
+      ]
+     },
+     {
+      "libelle": "Déplacements (3)",
+      "questions": [
+       2
+      ]
+     },
+     {
+      "libelle": "Relations sociales (4-5)",
+      "questions": [
+       3,
+       4
+      ]
+     },
+     {
+      "libelle": "Santé émotionnelle (6-7)",
+      "questions": [
+       5,
+       6
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

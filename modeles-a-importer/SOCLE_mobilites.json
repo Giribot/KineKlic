@@ -1,0 +1,15 @@
+{
+ "groupe": {
+  "parent_titre": "Mobilités",
+  "titre": "Socle – Mobilités (remarques ; les mesures se choisissent articulation par articulation dans le catalogue)",
+  "items": [
+   {
+    "libelle": "Remarques générales sur les mobilités",
+    "type_code": "texte",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

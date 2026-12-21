@@ -1,0 +1,837 @@
+{
+ "groupe": {
+  "parent_titre": "Quadrant inférieur – mobilités synthétiques",
+  "titre": "Quadrants TMO (inférieur / supérieur) – Quadrant inférieur – mobilités synthétiques",
+  "items": [
+   {
+    "libelle": "Flexion lombaire (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion lombaire (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression"
+     },
+     {
+      "libelle": "Raideur"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension lombaire (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension lombaire (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression"
+     },
+     {
+      "libelle": "Raideur"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Inclinaison lombaire droite (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Inclinaison lombaire droite (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression"
+     },
+     {
+      "libelle": "Raideur"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Inclinaison lombaire gauche (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Inclinaison lombaire gauche (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression"
+     },
+     {
+      "libelle": "Raideur"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation lombaire droite (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation lombaire droite (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression"
+     },
+     {
+      "libelle": "Raideur"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation lombaire gauche (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation lombaire gauche (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Surpression"
+     },
+     {
+      "libelle": "Raideur"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "PAIVM lombaire (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Hypomobile"
+     },
+     {
+      "libelle": "Hypermobile"
+     }
+    ]
+   },
+   {
+    "libelle": "PAIVM lombaire (TMO inf.) – douleur",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (rachis TMO inf.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Rotation interne de hanche (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation interne de hanche (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation externe de hanche (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation externe de hanche (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation externe de hanche (90° de flexion) (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation externe de hanche (90° de flexion) (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation interne de hanche (90° de flexion) (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation interne de hanche (90° de flexion) (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion du genou (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion du genou (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension du genou (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension du genou (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation interne du genou (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation interne du genou (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation externe du genou (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation externe du genou (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion dorsale de la cheville (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion dorsale de la cheville (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion plantaire de la cheville (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion plantaire de la cheville (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Éversion de la cheville (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Éversion de la cheville (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Inversion de la cheville (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Inversion de la cheville (TMO inf.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   }
+  ]
+ }
+}

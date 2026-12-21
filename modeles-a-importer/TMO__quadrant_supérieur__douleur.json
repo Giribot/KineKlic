@@ -1,0 +1,177 @@
+{
+ "groupe": {
+  "parent_titre": "Quadrant supérieur – douleur",
+  "titre": "Quadrants TMO (inférieur / supérieur) – Quadrant supérieur – douleur",
+  "items": [
+   {
+    "libelle": "Douleur EVA (TMO sup.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA au pire moment de la journée (TMO sup.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA diurne (TMO sup.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Douleur EVA nocturne (TMO sup.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA pendant la marche (TMO sup.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA en position assise prolongée (TMO sup.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA lors d'un mouvement contrarié (TMO sup.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "EVA colonne cervicale (TMO sup.)",
+    "type_code": "eva",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques (EVA TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Irradiation douloureuse (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Externe deltoïdienne"
+     },
+     {
+      "libelle": "Antérieure le long de la coulisse bicipitale"
+     },
+     {
+      "libelle": "Imprécise"
+     }
+    ]
+   },
+   {
+    "libelle": "Topographie de la douleur (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Imprécise"
+     },
+     {
+      "libelle": "Antérieure (coracoïdienne, gouttière bicipitale)"
+     },
+     {
+      "libelle": "Postérieure"
+     },
+     {
+      "libelle": "Acromio-claviculaire"
+     },
+     {
+      "libelle": "En regard du bec acromial"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs aggravants membre supérieur (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tourner la tête"
+     },
+     {
+      "libelle": "Regarder en haut"
+     },
+     {
+      "libelle": "Regarder en bas"
+     },
+     {
+      "libelle": "Respirer fort"
+     },
+     {
+      "libelle": "Porter un objet"
+     },
+     {
+      "libelle": "Tenir un objet"
+     },
+     {
+      "libelle": "Serrer"
+     },
+     {
+      "libelle": "Lever les bras"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs aggravants membre inférieur (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sauter"
+     },
+     {
+      "libelle": "Marcher"
+     },
+     {
+      "libelle": "S'accroupir"
+     },
+     {
+      "libelle": "Station debout"
+     },
+     {
+      "libelle": "S'allonger"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (facteurs TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

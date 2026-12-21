@@ -1,0 +1,266 @@
+{
+ "groupe": {
+  "parent_titre": "Quadrant inférieur – interrogatoire et examen",
+  "titre": "Quadrants TMO (inférieur / supérieur) – Quadrant inférieur – interrogatoire et examen",
+  "items": [
+   {
+    "libelle": "Sévérité (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mineure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Majeure"
+     }
+    ]
+   },
+   {
+    "libelle": "Irritabilité (TMO inf.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Nature (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mécanique"
+     },
+     {
+      "libelle": "Inflammatoire"
+     }
+    ]
+   },
+   {
+    "libelle": "Symptômes associés (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Faiblesse des membres supérieurs"
+     },
+     {
+      "libelle": "Faiblesse des membres inférieurs"
+     },
+     {
+      "libelle": "Fourmillements"
+     },
+     {
+      "libelle": "Céphalées"
+     },
+     {
+      "libelle": "Sensation d'engourdissement"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (interrogatoire TMO inf.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Flexion debout (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Arrêt prématuré (EIPS G en avant)"
+     },
+     {
+      "libelle": "Arrêt prématuré (EIPS D en avant)"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension debout (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Arrêt prématuré (EIPS G en avant)"
+     },
+     {
+      "libelle": "Arrêt prématuré (EIPS D en avant)"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Farfan (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif sur rotation gauche"
+     },
+     {
+      "libelle": "Positif sur rotation droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de compression lombaire (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de traction lombaire (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Compression du sacrum (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Hypothèse (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Instabilité"
+     },
+     {
+      "libelle": "Hypomobilité"
+     },
+     {
+      "libelle": "Hypermobilité"
+     }
+    ]
+   },
+   {
+    "libelle": "Posture debout (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dos plat"
+     },
+     {
+      "libelle": "Hypercyphose thoracique"
+     },
+     {
+      "libelle": "Ragus antérieur"
+     },
+     {
+      "libelle": "Sway back"
+     },
+     {
+      "libelle": "Chest gripper"
+     },
+     {
+      "libelle": "Butt gripper"
+     }
+    ]
+   },
+   {
+    "libelle": "Déviation latérale (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (examen TMO inf.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Anomalie de la marche (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   }
+  ]
+ }
+}

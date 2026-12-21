@@ -1,0 +1,687 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "SPADI",
+  "items": [
+   {
+    "libelle": "SPADI – Shoulder Pain and Disability Index",
+    "type_code": "score",
+    "tags": "épaule,SPADI,score",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "pourcentage",
+     "formule": "moyenne : Douleur, Incapacité",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "SPADI (Shoulder Pain and Disability Index) : questionnaire d'auto-évaluation de la douleur et de l'incapacité de l'épaule, 13 items (5 douleur, 8 incapacité), cotés de 0 à 10.\n\nCOMMENT REMPLIR\nLe patient répond seul sur les dernières 24 h / la dernière semaine (selon la version). Une réponse par item.\n\nCALCUL (automatique)\nSous-score douleur = somme / 50 × 100 ; sous-score incapacité = somme / 80 × 100 ; score total = moyenne des deux (0 à 100).\n\nINTERPRÉTATION\n0 = aucun handicap ; 100 = handicap maximal. Plus le score baisse, plus l'état s'améliore. Différence minimale cliniquement importante : environ 8 à 13 points selon les études.\nSource : Roach KE et al., Arthritis Care Res 1991;4:143-9."
+    },
+    "questions": [
+     {
+      "libelle": "Douleur au pire moment de la semaine",
+      "options": [
+       {
+        "libelle": "0 – aucune douleur",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – pire douleur imaginable",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur en étant couché sur le côté douloureux",
+      "options": [
+       {
+        "libelle": "0 – aucune douleur",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – pire douleur imaginable",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur en attrapant un objet sur une étagère",
+      "options": [
+       {
+        "libelle": "0 – aucune douleur",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – pire douleur imaginable",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur en touchant l'arrière du cou",
+      "options": [
+       {
+        "libelle": "0 – aucune douleur",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – pire douleur imaginable",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur en poussant avec le bras du côté douloureux",
+      "options": [
+       {
+        "libelle": "0 – aucune douleur",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – pire douleur imaginable",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté à se laver les cheveux",
+      "options": [
+       {
+        "libelle": "0 – aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – impossible sans aide",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté à se laver le dos",
+      "options": [
+       {
+        "libelle": "0 – aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – impossible sans aide",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté à enfiler un vêtement par la tête",
+      "options": [
+       {
+        "libelle": "0 – aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – impossible sans aide",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté à enfiler un vêtement boutonné devant",
+      "options": [
+       {
+        "libelle": "0 – aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – impossible sans aide",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté à enfiler un pantalon",
+      "options": [
+       {
+        "libelle": "0 – aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – impossible sans aide",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté à poser un objet sur une étagère haute",
+      "options": [
+       {
+        "libelle": "0 – aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – impossible sans aide",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté à porter un objet de plus de 5 kg",
+      "options": [
+       {
+        "libelle": "0 – aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – impossible sans aide",
+        "points": 10
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté à sortir un objet d'une poche arrière",
+      "options": [
+       {
+        "libelle": "0 – aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       },
+       {
+        "libelle": "6",
+        "points": 6
+       },
+       {
+        "libelle": "7",
+        "points": 7
+       },
+       {
+        "libelle": "8",
+        "points": 8
+       },
+       {
+        "libelle": "9",
+        "points": 9
+       },
+       {
+        "libelle": "10 – impossible sans aide",
+        "points": 10
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Douleur",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "libelle": "Incapacité",
+      "questions": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

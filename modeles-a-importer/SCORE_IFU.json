@@ -1,0 +1,598 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "IFU",
+  "items": [
+   {
+    "libelle": "IFU – Indice Fonctionnel Uniformisé de l'épaule (coiffe des rotateurs, /100)",
+    "type_code": "score",
+    "tags": "épaule,coiffe des rotateurs,IFU,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 1,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "Indice Fonctionnel Uniformisé (IFU), validé dans les pathologies de la coiffe des rotateurs : 18 éléments, score de 0 à 100 (100 = meilleur état). Total = douleur (/20) + mobilité active (/30) + niveau situationnel (/28) + force (/22).\n\nCOMMENT REMPLIR\nDouleur : 4 questions (0, 2,5 ou 5). Mobilité : 5 mesures. Gestes : 7 gestes (0 impossible, 2 avec difficulté, 4 sans difficulté). Force : dynamomètre, bras tendu à 90° d'élévation antérieure, main en pronation ; points = kilos × coefficient selon le sexe et l'âge (hommes : 2,5 ; 3 ; 4 pour moins de 50 ans, 50-60 ans, plus de 60 ans ; femmes : 4 ; 5 ; 5). IMPORTANT : ne répondre qu'à la ligne « Force » qui correspond au profil du patient et laisser les cinq autres vides (non cotées = 0 point). Formulations paraphrasées.\n\nCALCUL (automatique)\nSomme des points (0 à 100).\n\nINTERPRÉTATION\nLa fiche source ne donne pas de seuils. Le score est surtout utilisé pour suivre l'évolution et il est convertible avec le score de Constant (grille de conversion non fournie).\nSource : fiche « coiffe des rotateurs – épaule », jeromeaugerkine.com (lien fourni par Gigi) ; liste des 18 éléments."
+    },
+    "questions": [
+     {
+      "libelle": "D1. Prise d'antalgiques",
+      "options": [
+       {
+        "libelle": "Quotidienne",
+        "points": 0
+       },
+       {
+        "libelle": "Irrégulière",
+        "points": 2.5
+       },
+       {
+        "libelle": "Jamais ou très rarement",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "D2. Douleur au repos",
+      "options": [
+       {
+        "libelle": "Insupportable",
+        "points": 0
+       },
+       {
+        "libelle": "Supportable",
+        "points": 2.5
+       },
+       {
+        "libelle": "Absente",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "D3. Douleur pour les gestes de la vie quotidienne",
+      "options": [
+       {
+        "libelle": "Insupportable",
+        "points": 0
+       },
+       {
+        "libelle": "Supportable",
+        "points": 2.5
+       },
+       {
+        "libelle": "Absente",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "D4. Douleur nocturne",
+      "options": [
+       {
+        "libelle": "Insupportable, perturbant le sommeil",
+        "points": 0
+       },
+       {
+        "libelle": "Supportable, endormissement possible",
+        "points": 2.5
+       },
+       {
+        "libelle": "Absente",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "M1. Élévation latérale (active)",
+      "options": [
+       {
+        "libelle": "0° à 60°",
+        "points": 1
+       },
+       {
+        "libelle": "61° à 80°",
+        "points": 2
+       },
+       {
+        "libelle": "81° à 100°",
+        "points": 3
+       },
+       {
+        "libelle": "101° à 120°",
+        "points": 4
+       },
+       {
+        "libelle": "121° à 140°",
+        "points": 5
+       },
+       {
+        "libelle": "141° et plus",
+        "points": 6
+       }
+      ]
+     },
+     {
+      "libelle": "M2. Élévation antérieure (active)",
+      "options": [
+       {
+        "libelle": "0° à 60°",
+        "points": 1
+       },
+       {
+        "libelle": "61° à 80°",
+        "points": 2
+       },
+       {
+        "libelle": "81° à 100°",
+        "points": 3
+       },
+       {
+        "libelle": "101° à 120°",
+        "points": 4
+       },
+       {
+        "libelle": "121° à 140°",
+        "points": 5
+       },
+       {
+        "libelle": "141° et plus",
+        "points": 6
+       }
+      ]
+     },
+     {
+      "libelle": "M3. Antépulsion horizontale",
+      "options": [
+       {
+        "libelle": "0° à 45°",
+        "points": 1
+       },
+       {
+        "libelle": "46° à 90°",
+        "points": 2
+       },
+       {
+        "libelle": "91° à 100°",
+        "points": 4
+       },
+       {
+        "libelle": "101° à 120°",
+        "points": 6
+       }
+      ]
+     },
+     {
+      "libelle": "M4. Rotation externe à 90° d'abduction",
+      "options": [
+       {
+        "libelle": "0° à 30°",
+        "points": 1
+       },
+       {
+        "libelle": "31° à 45°",
+        "points": 2
+       },
+       {
+        "libelle": "46° à 60°",
+        "points": 4
+       },
+       {
+        "libelle": "61° à 90°",
+        "points": 6
+       }
+      ]
+     },
+     {
+      "libelle": "M5. Distance pouce–C7",
+      "options": [
+       {
+        "libelle": "41 cm ou plus",
+        "points": 0
+       },
+       {
+        "libelle": "21 à 40 cm",
+        "points": 3
+       },
+       {
+        "libelle": "20 cm ou moins",
+        "points": 6
+       }
+      ]
+     },
+     {
+      "libelle": "NS1. Ouvrir une fenêtre à hauteur des yeux",
+      "options": [
+       {
+        "libelle": "Impossible à réaliser",
+        "points": 0
+       },
+       {
+        "libelle": "Possible avec difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Possible sans difficulté",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "NS2. Laver les carreaux au-dessus de la tête",
+      "options": [
+       {
+        "libelle": "Impossible à réaliser",
+        "points": 0
+       },
+       {
+        "libelle": "Possible avec difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Possible sans difficulté",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "NS3. Se coiffer complètement d'avant en arrière",
+      "options": [
+       {
+        "libelle": "Impossible à réaliser",
+        "points": 0
+       },
+       {
+        "libelle": "Possible avec difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Possible sans difficulté",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "NS4. Changer une ampoule au plafond",
+      "options": [
+       {
+        "libelle": "Impossible à réaliser",
+        "points": 0
+       },
+       {
+        "libelle": "Possible avec difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Possible sans difficulté",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "NS5. Enfiler ou enlever un pull par la tête, sans tricher",
+      "options": [
+       {
+        "libelle": "Impossible à réaliser",
+        "points": 0
+       },
+       {
+        "libelle": "Possible avec difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Possible sans difficulté",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "NS6. Se laver l'omoplate opposée en passant par devant",
+      "options": [
+       {
+        "libelle": "Impossible à réaliser",
+        "points": 0
+       },
+       {
+        "libelle": "Possible avec difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Possible sans difficulté",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "NS7. Soulever une bouteille d'un litre bras tendu pour se servir à boire",
+      "options": [
+       {
+        "libelle": "Impossible à réaliser",
+        "points": 0
+       },
+       {
+        "libelle": "Possible avec difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Possible sans difficulté",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "F. Force en élévation antérieure – Homme de moins de 50 ans (kg tenus, points = kg × 2,5, plafonné à 22)",
+      "options": [
+       {
+        "libelle": "0 kg",
+        "points": 0.0
+       },
+       {
+        "libelle": "0,5 kg",
+        "points": 1.25
+       },
+       {
+        "libelle": "1 kg",
+        "points": 2.5
+       },
+       {
+        "libelle": "1,5 kg",
+        "points": 3.75
+       },
+       {
+        "libelle": "2 kg",
+        "points": 5.0
+       },
+       {
+        "libelle": "2,5 kg",
+        "points": 6.25
+       },
+       {
+        "libelle": "3 kg",
+        "points": 7.5
+       },
+       {
+        "libelle": "3,5 kg",
+        "points": 8.75
+       },
+       {
+        "libelle": "4 kg",
+        "points": 10.0
+       },
+       {
+        "libelle": "4,5 kg",
+        "points": 11.25
+       }
+      ]
+     },
+     {
+      "libelle": "F. Force en élévation antérieure – Homme de 50 à 60 ans (kg tenus, points = kg × 3, plafonné à 22)",
+      "options": [
+       {
+        "libelle": "0 kg",
+        "points": 0
+       },
+       {
+        "libelle": "0,5 kg",
+        "points": 1.5
+       },
+       {
+        "libelle": "1 kg",
+        "points": 3
+       },
+       {
+        "libelle": "1,5 kg",
+        "points": 4.5
+       },
+       {
+        "libelle": "2 kg",
+        "points": 6
+       },
+       {
+        "libelle": "2,5 kg",
+        "points": 7.5
+       },
+       {
+        "libelle": "3 kg",
+        "points": 9
+       },
+       {
+        "libelle": "3,5 kg",
+        "points": 10.5
+       },
+       {
+        "libelle": "4 kg",
+        "points": 12
+       },
+       {
+        "libelle": "4,5 kg",
+        "points": 13.5
+       }
+      ]
+     },
+     {
+      "libelle": "F. Force en élévation antérieure – Homme de plus de 60 ans (kg tenus, points = kg × 4, plafonné à 22)",
+      "options": [
+       {
+        "libelle": "0 kg",
+        "points": 0
+       },
+       {
+        "libelle": "0,5 kg",
+        "points": 2.0
+       },
+       {
+        "libelle": "1 kg",
+        "points": 4
+       },
+       {
+        "libelle": "1,5 kg",
+        "points": 6.0
+       },
+       {
+        "libelle": "2 kg",
+        "points": 8
+       },
+       {
+        "libelle": "2,5 kg",
+        "points": 10.0
+       },
+       {
+        "libelle": "3 kg",
+        "points": 12
+       },
+       {
+        "libelle": "3,5 kg",
+        "points": 14.0
+       },
+       {
+        "libelle": "4 kg",
+        "points": 16
+       },
+       {
+        "libelle": "4,5 kg",
+        "points": 18.0
+       }
+      ]
+     },
+     {
+      "libelle": "F. Force en élévation antérieure – Femme de moins de 50 ans (kg tenus, points = kg × 4, plafonné à 22)",
+      "options": [
+       {
+        "libelle": "0 kg",
+        "points": 0
+       },
+       {
+        "libelle": "0,5 kg",
+        "points": 2.0
+       },
+       {
+        "libelle": "1 kg",
+        "points": 4
+       },
+       {
+        "libelle": "1,5 kg",
+        "points": 6.0
+       },
+       {
+        "libelle": "2 kg",
+        "points": 8
+       },
+       {
+        "libelle": "2,5 kg",
+        "points": 10.0
+       },
+       {
+        "libelle": "3 kg",
+        "points": 12
+       },
+       {
+        "libelle": "3,5 kg",
+        "points": 14.0
+       },
+       {
+        "libelle": "4 kg",
+        "points": 16
+       },
+       {
+        "libelle": "4,5 kg",
+        "points": 18.0
+       }
+      ]
+     },
+     {
+      "libelle": "F. Force en élévation antérieure – Femme de 50 à 60 ans (kg tenus, points = kg × 5, plafonné à 22)",
+      "options": [
+       {
+        "libelle": "0 kg",
+        "points": 0
+       },
+       {
+        "libelle": "0,5 kg",
+        "points": 2.5
+       },
+       {
+        "libelle": "1 kg",
+        "points": 5
+       },
+       {
+        "libelle": "1,5 kg",
+        "points": 7.5
+       },
+       {
+        "libelle": "2 kg",
+        "points": 10
+       },
+       {
+        "libelle": "2,5 kg",
+        "points": 12.5
+       },
+       {
+        "libelle": "3 kg",
+        "points": 15
+       },
+       {
+        "libelle": "3,5 kg",
+        "points": 17.5
+       },
+       {
+        "libelle": "4 kg",
+        "points": 20
+       },
+       {
+        "libelle": "4,5 kg",
+        "points": 22
+       }
+      ]
+     },
+     {
+      "libelle": "F. Force en élévation antérieure – Femme de plus de 60 ans (kg tenus, points = kg × 5, plafonné à 22)",
+      "options": [
+       {
+        "libelle": "0 kg",
+        "points": 0
+       },
+       {
+        "libelle": "0,5 kg",
+        "points": 2.5
+       },
+       {
+        "libelle": "1 kg",
+        "points": 5
+       },
+       {
+        "libelle": "1,5 kg",
+        "points": 7.5
+       },
+       {
+        "libelle": "2 kg",
+        "points": 10
+       },
+       {
+        "libelle": "2,5 kg",
+        "points": 12.5
+       },
+       {
+        "libelle": "3 kg",
+        "points": 15
+       },
+       {
+        "libelle": "3,5 kg",
+        "points": 17.5
+       },
+       {
+        "libelle": "4 kg",
+        "points": 20
+       },
+       {
+        "libelle": "4,5 kg",
+        "points": 22
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

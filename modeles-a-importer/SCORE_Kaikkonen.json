@@ -1,0 +1,173 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Score de Kaïkkonen",
+  "items": [
+   {
+    "libelle": "Score de Kaïkkonen – bilan fonctionnel de la cheville (/100)",
+    "type_code": "score",
+    "tags": "cheville,entorse,instabilité,sport,Kaïkkonen,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "Bilan fonctionnel de la cheville de Kaïkkonen : évaluation de la récupération après entorse, instabilité ou chirurgie de la cheville, sur 100 points, combinant une évaluation subjective et des tests objectifs (9 critères).\n\nCOMMENT REMPLIR\nUne réponse par critère. Tests réalisés sur la jambe lésée : montée de 2 étages (chronomètre ; le protocole d'origine cité par d'autres sources utilise la descente de 44 marches), élévations sur les talons puis sur la pointe du pied, appui monopodal, laxité antérieure de la tibio-tarsienne (tiroir), dorsiflexion.\n\nCALCUL (automatique)\nSomme des 9 critères (0 à 100).\n\nINTERPRÉTATION\nMoins de 50 : médiocre. De 50 à 70 : moyen. De 70 à 85 : bon. Plus de 85 : excellent.\nSources : tableau 2 de Yamalet UFN et al., ESI Preprints 2023 (PDF fourni par Gigi), qui reprend le bilan de Kaïkkonen (Kaïkkonen A et al., Am J Sports Med 1994) ; seuils d'interprétation de la même fiche."
+    },
+    "questions": [
+     {
+      "libelle": "1. Évaluation subjective de la cheville",
+      "options": [
+       {
+        "libelle": "Absence de toute gêne",
+        "points": 15
+       },
+       {
+        "libelle": "Quelques difficultés",
+        "points": 10
+       },
+       {
+        "libelle": "Gêne importante",
+        "points": 5
+       },
+       {
+        "libelle": "Gêne très importante",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "2. Peut marcher normalement",
+      "options": [
+       {
+        "libelle": "Oui",
+        "points": 15
+       },
+       {
+        "libelle": "Non",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "3. Peut courir normalement",
+      "options": [
+       {
+        "libelle": "Oui",
+        "points": 10
+       },
+       {
+        "libelle": "Non",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "4. Monter 2 étages (chronométré)",
+      "options": [
+       {
+        "libelle": "Moins de 18 s",
+        "points": 10
+       },
+       {
+        "libelle": "18 à 20 s",
+        "points": 5
+       },
+       {
+        "libelle": "Plus de 20 s",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "5. Se mettre sur les talons (nombre de fois)",
+      "options": [
+       {
+        "libelle": "Plus de 40",
+        "points": 10
+       },
+       {
+        "libelle": "30 à 39",
+        "points": 5
+       },
+       {
+        "libelle": "Moins de 30",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "6. Se mettre sur la pointe du pied (nombre de fois)",
+      "options": [
+       {
+        "libelle": "Plus de 40",
+        "points": 10
+       },
+       {
+        "libelle": "30 à 39",
+        "points": 5
+       },
+       {
+        "libelle": "Moins de 30",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "7. Appui monopodal",
+      "options": [
+       {
+        "libelle": "Plus de 55 s",
+        "points": 10
+       },
+       {
+        "libelle": "50 à 55 s",
+        "points": 5
+       },
+       {
+        "libelle": "Moins de 50 s",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "8. Laxité antérieure de la tibio-tarsienne",
+      "options": [
+       {
+        "libelle": "Stable",
+        "points": 10
+       },
+       {
+        "libelle": "Laxité modérée",
+        "points": 5
+       },
+       {
+        "libelle": "Laxité importante",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "9. Amplitude de dorsiflexion",
+      "options": [
+       {
+        "libelle": "Plus de 10°",
+        "points": 10
+       },
+       {
+        "libelle": "5 à 10°",
+        "points": 5
+       },
+       {
+        "libelle": "Moins de 5°",
+        "points": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

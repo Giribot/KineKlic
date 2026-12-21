@@ -1,0 +1,238 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Harris Hip Score",
+  "items": [
+   {
+    "libelle": "Harris – Hip Score (hanche)",
+    "type_code": "score",
+    "tags": "hanche,Harris,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "Harris Hip Score : 100 points = douleur (44) + fonction (47) + absence de déformation (4) + amplitudes (5). Les deux derniers volets sont mesurés par le soignant.\n\nCOMMENT REMPLIR\nChoisir une réponse par rubrique. Déformation : 4 points si aucune des quatre déformations n'est présente (flessum de hanche < 30°, adduction fixe < 10°, rotation interne en extension < 10°, inégalité de longueur < 3,2 cm), sinon 0. Amplitudes : saisir le score 0 à 5 calculé d'après le barème de Harris (somme des arcs pondérés × 0,05).\n\nCALCUL (automatique)\nSomme des points (0 à 100).\n\nINTERPRÉTATION\n< 70 mauvais ; 70-79 moyen ; 80-89 bon ; 90-100 excellent.\nSource : Harris WH. J Bone Joint Surg Am 1969;51:737-55."
+    },
+    "questions": [
+     {
+      "libelle": "Douleur",
+      "options": [
+       {
+        "libelle": "Aucune ou ignorée",
+        "points": 44
+       },
+       {
+        "libelle": "Légère, occasionnelle, sans retentissement",
+        "points": 40
+       },
+       {
+        "libelle": "Légère, sans effet sur l'activité moyenne",
+        "points": 30
+       },
+       {
+        "libelle": "Modérée, supportable avec concessions",
+        "points": 20
+       },
+       {
+        "libelle": "Marquée, limite sérieusement l'activité",
+        "points": 10
+       },
+       {
+        "libelle": "Invalidante, alitement",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Boiterie",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 11
+       },
+       {
+        "libelle": "Légère",
+        "points": 8
+       },
+       {
+        "libelle": "Modérée",
+        "points": 5
+       },
+       {
+        "libelle": "Sévère",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Aide à la marche",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 11
+       },
+       {
+        "libelle": "Canne pour les longues marches",
+        "points": 7
+       },
+       {
+        "libelle": "Canne la plupart du temps",
+        "points": 5
+       },
+       {
+        "libelle": "Une béquille",
+        "points": 3
+       },
+       {
+        "libelle": "Deux cannes",
+        "points": 2
+       },
+       {
+        "libelle": "Deux béquilles ou marche impossible",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Distance de marche",
+      "options": [
+       {
+        "libelle": "Illimitée",
+        "points": 11
+       },
+       {
+        "libelle": "Environ 1 km",
+        "points": 8
+       },
+       {
+        "libelle": "Quelques centaines de mètres",
+        "points": 5
+       },
+       {
+        "libelle": "À l'intérieur seulement",
+        "points": 2
+       },
+       {
+        "libelle": "Lit ou fauteuil",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Escaliers",
+      "options": [
+       {
+        "libelle": "Normalement sans rampe",
+        "points": 4
+       },
+       {
+        "libelle": "Normalement avec rampe",
+        "points": 2
+       },
+       {
+        "libelle": "D'une manière quelconque",
+        "points": 1
+       },
+       {
+        "libelle": "Impossible",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Chaussures et chaussettes",
+      "options": [
+       {
+        "libelle": "Avec facilité",
+        "points": 4
+       },
+       {
+        "libelle": "Avec difficulté",
+        "points": 2
+       },
+       {
+        "libelle": "Impossible",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Position assise",
+      "options": [
+       {
+        "libelle": "Confortable plus d'une heure sur un siège ordinaire",
+        "points": 5
+       },
+       {
+        "libelle": "30 min sur un siège haut",
+        "points": 3
+       },
+       {
+        "libelle": "Inconfortable sur tout siège",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Transports en commun",
+      "options": [
+       {
+        "libelle": "Possible",
+        "points": 1
+       },
+       {
+        "libelle": "Impossible",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Absence de déformation",
+      "options": [
+       {
+        "libelle": "Aucune des quatre déformations",
+        "points": 4
+       },
+       {
+        "libelle": "Au moins une déformation",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Amplitudes (score 0 à 5 calculé)",
+      "options": [
+       {
+        "libelle": "0",
+        "points": 0
+       },
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

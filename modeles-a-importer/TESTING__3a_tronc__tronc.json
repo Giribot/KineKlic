@@ -1,0 +1,85 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Tronc – Tronc",
+  "titre": "Testing musculaire complet – Tronc – Tronc",
+  "items": [
+   {
+    "libelle": "Grand droit de l'abdomen (flexion du tronc)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tronc,tronc",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nPubis (symphyse), crête pubienne → cartilages costaux des 5e à 7e côtes et processus xiphoïde. Nerfs intercostaux T5-T12 (nerf subcostal).\n\nCINÉSIOLOGIE\nFlexion du tronc, inclinaison de la cage thoracique vers le bassin ; bascule postérieure du bassin.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, genoux fléchis. Il décolle la tête et le thorax jusqu'à la pointe des omoplates : bras tendus vers l'avant (cotation 3), mains croisées sur la poitrine (4), mains derrière la tête (5). Les pieds restent à plat. Éviter la traction des psoas : lombaires toujours plaquées. Test d'endurance recommandé (position tenue, nombre de répétitions).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, bras tendus vers l'avant : soulève la tête et les épaules (cotation 2), la tête seulement (cotation 1).\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la paroi abdominale antérieure, le long de la ligne blanche).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Obliques de l'abdomen (flexion-rotation du tronc)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tronc,tronc",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nOblique externe : 8 dernières côtes → crête iliaque, ligne blanche ; oblique interne : fascia thoraco-lombaire, crête iliaque → 3-4 dernières côtes, ligne blanche. Nerfs intercostaux T7-T12, ilio-hypogastrique et ilio-inguinal (L1).\n\nCINÉSIOLOGIE\nRotation du tronc (oblique externe vers le côté opposé, oblique interne du même côté), flexion latérale et flexion du tronc.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, genoux fléchis. Il lève l'épaule vers le genou opposé (oblique externe du côté de l'épaule qui se lève). Cotation 3 : tronc en rotation complète avec la scapula décollée ; 4 : mains croisées devant la poitrine ; 5 : mains derrière la tête. Le test est valable pour chaque côté.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, bras en avant : rotation de la tête et des épaules vers un côté (cotation 2).\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : les flancs du tronc, sous les côtes et au-dessus de la crête iliaque).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Transverse de l'abdomen",
+    "type_code": "testing",
+    "tags": "testing musculaire,tronc,tronc",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nCartilages des 6 dernières côtes, fascia thoraco-lombaire, crête iliaque, ligament inguinal → ligne blanche. Nerfs intercostaux T7-T12, ilio-hypogastrique et ilio-inguinal (L1).\n\nCINÉSIOLOGIE\nResserre la paroi abdominale (sangle), stabilise le rachis lombo-pelvien, participe à l'expiration forcée.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal ou en quadrupédie. Consigne : « rentrer le ventre » sans bascule du bassin ni apnée (technique du « draw-in »). Palper la contraction 2 cm en dedans de l'épine iliaque antéro-supérieure. Cotation indicative : tenue de la contraction (secondes) et répétitions.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, bassin neutre, respiration continue : contraction sans mouvement du bassin.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la paroi, en dedans des épines iliaques antéro-supérieures).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Carré des lombes",
+    "type_code": "testing",
+    "tags": "testing musculaire,tronc,tronc",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nCrête iliaque, ligament ilio-lombaire → 12e côte et transverses de L1-L4. Nerf subcostal et plexus lombaire (T12-L3).\n\nCINÉSIOLOGIE\nInclinaison latérale du tronc, élévation du bassin (hip hiking) et stabilisation de la 12e côte.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, jambes tendues. Il remonte le bassin d'un côté (élévation de l'hémi-bassin) en tirant la jambe vers la tête. Résistance : sur la jambe, en tirant vers le bas, à la cheville (décubitus). Variante : décubitus latéral, élévation latérale du tronc. Éviter la flexion de hanche.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal : élévation de l'hémi-bassin gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la masse lombaire, en dehors des érecteurs du rachis, sous la 12e côte).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Extenseurs du tronc (érecteurs du rachis et multifides)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tronc,tronc",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nSacrum, crête iliaque, apophyses épineuses et transverses → côtes, apophyses de toute la colonne et occiput. Rameaux dorsaux des nerfs spinaux (C1-S3).\n\nCINÉSIOLOGIE\nExtension du tronc et du rachis, inclinaison latérale, stabilité de la posture érigée.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, les mains derrière la tête (5), le long du corps (4). Il décolle le thorax de la table jusqu'à la zone moyenne du tronc. Résistance : sur le dos du tronc ou stabilisation des jambes par l'examinateur. Le test de Sorensen (position maintenue le tronc au bord de la table) évalue l'endurance (valeur normale de 2 min environ).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus ventral : extension gravité éliminée, en position verticale (assis, il se redresse) pour les cotations 0 à 2.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : les masses musculaires de chaque côté des épineuses (rachis lombaire)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Muscles de l'inspiration (diaphragme, intercostaux, accessoires)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tronc,tronc",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nDiaphragme : processus xiphoïde, côtes 7-12, vertèbres L1-L3 → centre tendineux ; nerf phrénique (C3-C5). Intercostaux : nerfs intercostaux (T1-T11).\n\nCINÉSIOLOGIE\nInspiration (diaphragme : abaisse le centre phrénique et élève les côtes inférieures) ; les intercostaux et accessoires (SCM, scalènes) élèvent la cage thoracique.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal. Observer l'expansion thoraco-abdominale en inspiration profonde, palper le mouvement des côtes basses et du ventre. Mesurer la pression inspiratoire maximale (PImax) pour objectiver la force. La cotation 0-5 est indicative (observation du mouvement ventilatoire et de la toux).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient semi-assis : toux ou inspiration contre résistance de la main sur l'abdomen (cotation 2 à 3).\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le mouvement des côtes basses et de l'abdomen à l'inspiration).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Muscles de l'expiration (abdominaux, intercostaux internes)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tronc,tronc",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nAbdominaux (grand droit, obliques, transverse) ; intercostaux internes (nerfs T1-T11).\n\nCINÉSIOLOGIE\nExpiration forcée, toux, soufflement ; comprime les viscères et abaisse les côtes.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis ou en décubitus dorsal. Il tousse ou souffle fort contre la paume de l'examinateur. Mesurer la pression expiratoire maximale (PEmax). Cotation indicative : efficacité de la toux (5 : toux efficace, 3 : toux faible, 0 : absence de toux).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal : toux assistée ou faible, avec appui abdominal.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la contraction de la paroi abdominale à la toux).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Tronc",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

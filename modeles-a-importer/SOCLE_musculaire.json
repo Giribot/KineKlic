@@ -1,0 +1,113 @@
+{
+ "groupe": {
+  "parent_titre": "Musculaire",
+  "titre": "Socle – Musculaire",
+  "items": [
+   {
+    "libelle": "Contracture",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Absente"
+     },
+     {
+      "libelle": "Présente"
+     }
+    ]
+   },
+   {
+    "libelle": "Amyotrophie",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Absente"
+     },
+     {
+      "libelle": "Présente"
+     }
+    ]
+   },
+   {
+    "libelle": "Testing fléchisseurs",
+    "type_code": "testing",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Testing extenseurs",
+    "type_code": "testing",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Testing abducteurs",
+    "type_code": "testing",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Testing adducteurs",
+    "type_code": "testing",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Testing rotateurs latéraux",
+    "type_code": "testing",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Testing rotateurs médiaux",
+    "type_code": "testing",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Périmètre de référence 1 (cm)",
+    "type_code": "regle",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 100,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Périmètre de référence 2 (cm)",
+    "type_code": "regle",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0,
+     "valeur_max": 100,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Remarques musculaire",
+    "type_code": "texte",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

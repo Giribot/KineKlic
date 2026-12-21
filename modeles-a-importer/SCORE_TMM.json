@@ -1,0 +1,326 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "TMM",
+  "items": [
+   {
+    "libelle": "TMM – Test Moteur Minimum (/20)",
+    "type_code": "score",
+    "tags": "gériatrie,équilibre,chute,démence,TMM,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 20,
+     "description": "Test Moteur Minimum (TMM) : exploration de la motricité de base chez la personne âgée, y compris démente : décubitus, position assise, position debout, marche. 20 items cotés 1 (réussite) ou 0 (échec).\n\nCOMMENT REMPLIR\nObserver chaque item. Coter oui (1) ou non (0). Deux informations sont notées hors cotation : chute dans les 6 derniers mois et capacité à se relever du sol (à saisir dans les champs du bilan). Formulations paraphrasées.\n\nCALCUL (automatique)\nTotal sur 20, avec sous-totaux : décubitus /2, assis /3, debout /9, marche /6.\n\nINTERPRÉTATION\nRisque de chute augmenté lorsque le score est inférieur à 15 (seuil rapporté dans le mémoire source, qui l'écrit « 15 points sur 30 » alors que le test est coté sur 20). Corrélé au Get up and go et à l'appui monopodal.\nSource : fiche du TMM (annexe V) du mémoire de Biedermann S., IFMK de Nancy, 2006, « Tests d'équilibre chez les personnes âgées démentes et non démentes »."
+    },
+    "questions": [
+     {
+      "libelle": "Décubitus – Se tourne sur le côté",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Décubitus – S'assoit au bord de la table d'examen",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position assise – Équilibre assis normal (pas de rétropulsion)",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position assise – Incline le tronc en avant",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position assise – Se lève du fauteuil",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout – Station debout possible",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout – Sans aide humaine ou matérielle",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout – Station bipodale yeux fermés",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout – Station unipodale avec appui",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout – Équilibre debout normal (pas de rétropulsion)",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout – Réactions d'adaptation posturale",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout – Réaction parachute – membres supérieurs vers l'avant",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout – Réaction parachute – membres inférieurs vers l'avant",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Position debout – Réaction parachute – membres inférieurs vers l'arrière",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Marche – Marche possible",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Marche – Sans aide humaine ou matérielle",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Marche – Déroulement du pied au sol",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Marche – Absence de flexum du genou",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Marche – Équilibre dynamique normal (pas de rétropulsion)",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Marche – Demi-tour harmonieux",
+      "options": [
+       {
+        "libelle": "Non (échec)",
+        "points": 0
+       },
+       {
+        "libelle": "Oui (réussite)",
+        "points": 1
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Décubitus /2",
+      "questions": [
+       0,
+       1
+      ]
+     },
+     {
+      "libelle": "Position assise /3",
+      "questions": [
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "libelle": "Position debout /9",
+      "questions": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     },
+     {
+      "libelle": "Marche /6",
+      "questions": [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "groupe": {
+  "parent_titre": "Testing musculaire – Consignes générales",
+  "titre": "Testing musculaire complet – Consignes générales",
+  "items": [
+   {
+    "libelle": "Consignes générales et échelle de cotation (0 à 5)",
+    "type_code": "texte",
+    "tags": "testing musculaire,consignes",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "CONSIGNES GÉNÉRALES DU TESTING MUSCULAIRE MANUEL\n\nÉCHELLE DE COTATION (0 à 5, échelle MRC / Daniels)\n5 : force normale ; la position est tenue contre une forte résistance.\n4 : mouvement complet contre la pesanteur et une résistance modérée.\n3 : mouvement complet contre la pesanteur, sans résistance.\n2 : mouvement complet, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement.\n0 : aucune contraction.\nDes « + » et « − » peuvent être notés dans les remarques (4+, 3−…), mais la saisie reste de 0 à 5.\n\nPRINCIPES DE RÉALISATION\n1. Examiner d'abord l'amplitude passive du mouvement, puis expliquer et faire démontrer le mouvement.\n2. Commencer en position anti-gravité : si le patient tient la position (cotation 3), appliquer la résistance (4 ou 5) ; sinon, passer en position gravité éliminée (cotations 0 à 2).\n3. Stabiliser l'articulation proximale ; limiter les substitutions par d'autres muscles.\n4. Test « break » : résistance appliquée progressivement, puis relâchée, dans la direction opposée au mouvement, au point d'application indiqué, sans à-coup.\n5. Comparer toujours au côté sain, et tester le côté non atteint en premier.\n6. Noter la douleur, la fatigue, les contre-indications (fracture, post-opératoire, instabilité).\n\nLIMITES : la cotation 4 à 5 dépend du jugement de l'examinateur ; un dynamomètre manuel est recommandé pour suivre l'évolution des forces élevées.\n\nSources : MRC (Aids to the Examination of the Peripheral Nervous System), Daniels et Worthingham (Hislop, Avers, Brown), Kendall (Muscles, testing and function), échelle d'Oxford modifiée (Laycock) pour le plancher pelvien."
+    }
+   },
+   {
+    "libelle": "Conditions du testing (position, douleur, contre-indications)",
+    "type_code": "texte",
+    "tags": "testing musculaire,consignes",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

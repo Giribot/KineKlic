@@ -1,0 +1,145 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Tête et cou – Tête et visage",
+  "titre": "Testing musculaire complet – Tête et cou – Tête et visage",
+  "items": [
+   {
+    "libelle": "Frontal (occipito-frontal)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nGaléa aponévrotique → peau des sourcils. Nerf facial (VII), rameaux temporaux.\n\nCINÉSIOLOGIE\nÉlève les sourcils, plisse le front.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, face à l'examinateur. Il lève les sourcils (étonnement) ; observer les rides du front et la symétrie. Résistance : l'index sous le sourcil. Cotation : 0 immobile, 1 contraction légère, 2 mouvement ample, 3 mouvement complet, 4-5 mouvement complet contre résistance.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nMouvement lent du sourcil sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : le front, au-dessus des sourcils).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Corrugateur du sourcil et procerus",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nOs frontal (arcade sourcilière), os nasal → peau de la glabelle. Nerf facial (VII).\n\nCINÉSIOLOGIE\nFronce les sourcils (corrugateur) et abaisse la peau de la glabelle (procerus).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il fronce les sourcils (froncement, colère). Résistance : l'index entre les sourcils, vers l'ouverture. Observer les plis verticaux de la glabelle.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nFroncement doux sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : la glabelle et le sillon vertical entre les sourcils).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Orbiculaire de l'œil (partie palpébrale et orbitaire)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nOs frontal, maxillaire, ligament palpébral médial → peau des paupières et du pourtour de l'orbite. Nerf facial (VII).\n\nCINÉSIOLOGIE\nFerme les paupières, plisse la peau autour de l'orbite, protège l'œil (réflexe de clignement).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il ferme les yeux fortement. L'examinateur tente d'écarter les paupières avec les pouces : grade 5 si l'œil reste fermé. Mesurer l'ouverture palpébrale restante (lagophtalmie).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nFermeture douce des paupières, sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : la peau autour de l'œil, au niveau du rebord orbitaire).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Releveur de la paupière supérieure",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nPetite aile du sphénoïde → peau et tarse de la paupière supérieure. Nerf oculomoteur (III).\n\nCINÉSIOLOGIE\nÉlève la paupière supérieure (ouverture de l'œil).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, regard droit. Il ouvre largement les yeux. Mesurer la fente palpébrale (normale : 9-10 mm) et la course de la paupière en regardant vers le haut puis le bas (≥ 12 mm). Ptosis si la paupière recouvre plus de 2 mm de la cornée.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nOuverture lente de la paupière, sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : le sillon palpébral supérieur).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Grand zygomatique et petit zygomatique (élévateurs de la lèvre)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nOs zygomatique → angle de la bouche (grand), lèvre supérieure (petit). Nerf facial (VII), rameaux zygomatiques et buccaux.\n\nCINÉSIOLOGIE\nÉlève et tire en arrière la commissure labiale (sourire), élève la lèvre supérieure.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il sourit largement en découvrant les dents. Résistance : un doigt sur chaque commissure, vers l'intérieur et le bas. Observer la symétrie et la hauteur des commissures.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nSourire doux sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : le sillon naso-génien et la joue haute).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Risorius",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFascia parotido-massétérin → angle de la bouche. Nerf facial (VII), rameaux buccaux.\n\nCINÉSIOLOGIE\nTire la commissure labiale en arrière (sourire large, grimace).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il tire les commissures vers l'arrière en gardant la bouche fermée (sourire sans montrer les dents). Résistance : doigts sur les commissures vers l'intérieur.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nTirer légèrement les commissures sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : la joue, en dehors de la commissure).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Buccinateur",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nMaxillaire, mandibule, raphé ptérygo-mandibulaire → angle de la bouche, orbiculaire. Nerf facial (VII), rameaux buccaux.\n\nCINÉSIOLOGIE\nComprime la joue contre les dents (gonfler et dégonfler les joues, siffler, souffler) ; maintient le bol alimentaire.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il gonfle les joues et maintient l'air. L'examinateur appuie sur les joues avec les deux mains : grade 5 si l'air ne s'échappe pas. Observer les fuites labiales.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nGonfler les joues sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : la joue, entre le maxillaire et la mandibule).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Orbiculaire de la bouche",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFibres propres et muscles de la face attachés aux lèvres → peau et muqueuse des lèvres. Nerf facial (VII), rameaux buccaux.\n\nCINÉSIOLOGIE\nFerme et protrude les lèvres (siffler, embrasser), serre les lèvres.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il serre fortement les lèvres ou les projette en avant (« bouche en cul-de-poule »). Résistance : l'examinateur tente d'écarter les lèvres ou de tirer sur une abaisse-langue serrée entre les lèvres : 5 si tenue sans glissement.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nFermeture des lèvres sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : les lèvres, autour de l'orifice buccal).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Abaisseur de l'angle de la bouche et platysma",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nMandibule (ligne oblique) et fascia cervical → angle de la bouche et lèvre inférieure. Nerf facial (VII), rameaux mandibulaire marginal et cervical.\n\nCINÉSIOLOGIE\nAbaisse la commissure et la lèvre inférieure (expression de tristesse) ; le platysma tend la peau du cou.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il abaisse les commissures et la lèvre inférieure en montrant les dents du bas. Résistance : un doigt sous la commissure vers le haut. Palper la contraction du platysma sur le cou.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nAbaissement lent sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : la lèvre inférieure et la peau du cou (platysma)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Mentonnier",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFossette incisive de la mandibule → peau du menton. Nerf facial (VII), rameaux mandibulaires.\n\nCINÉSIOLOGIE\nÉlève et projette la lèvre inférieure et la peau du menton (moue).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il pousse la lèvre inférieure vers le haut en plissant le menton. Résistance : un doigt sous le menton vers le bas.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPlissement du menton sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : le menton, sous la lèvre inférieure).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Temporal",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFosse temporale → processus coronoïde de la mandibule. Nerf mandibulaire (V3), nerfs temporaux profonds.\n\nCINÉSIOLOGIE\nÉlévation et rétropulsion de la mandibule (fermeture de la bouche).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il serre les dents (position de fermeture), l'examinateur palpe la fosse temporale. Résistance : doigts sous le menton, tentant d'ouvrir la bouche. Comparer les deux côtés.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nFermeture lente sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : la fosse temporale, au-dessus de l'arcade zygomatique).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Masséter",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nArcade zygomatique → angle et face latérale de la branche de la mandibule. Nerf mandibulaire (V3), nerf massétérin.\n\nCINÉSIOLOGIE\nÉlévation de la mandibule, serrage des dents.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il serre les dents (occlusion maximale). L'examinateur palpe le ventre du masséter. Résistance : doigts sous le menton vers l'ouverture.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nOcclusion lente sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : la joue, sur la branche mandibulaire, juste en avant de l'angle).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Ptérygoïdiens médial et latéral",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,tête et visage",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nMédial : fosse ptérygoïde → face médiale de l'angle mandibulaire ; latéral : grande aile du sphénoïde → col de la mandibule et disque de l'ATM. Nerf mandibulaire (V3).\n\nCINÉSIOLOGIE\nMédial : élévation et diduction de la mandibule. Latéral : propulsion, ouverture et diduction controlatérale (mouvements de l'ATM).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Propulsion de la mandibule contre résistance d'une main sur le menton (ptérygoïdien latéral) ; diduction du côté opposé contre résistance sur le côté de la mandibule. Observer la déviation à l'ouverture (vers le côté atteint).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPropulsion et diduction lentes sans résistance.\n\nCOTATION (0 à 5)\n5 : mouvement complet contre une forte résistance, comparable au côté sain.\n4 : mouvement complet contre une résistance modérée.\n3 : mouvement complet sans résistance.\n2 : mouvement partiel (amplitude réduite).\n1 : contraction à peine visible ou palpable (palper : non palpable en externe (profond) ; observer le mouvement mandibulaire).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Tête et visage",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Membres inférieurs – Cheville et pied",
+  "titre": "Testing musculaire complet – Membres inférieurs – Cheville et pied",
+  "items": [
+   {
+    "libelle": "Tibial antérieur",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nCondyle latéral et face latérale du tibia, membrane interosseuse → face médiale du 1er cunéiforme et base du 1er métatarsien. Nerf fibulaire profond (L4-L5).\n\nCINÉSIOLOGIE\nDorsiflexion de la cheville et supination (inversion) du pied.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, jambe pendante au bord de la table. Il lève le pied en dorsiflexion avec inversion, orteils relâchés. Résistance : sur le bord médial du dos du pied, vers la flexion plantaire-éversion. Éviter l'extension des orteils (extenseurs).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, pied soutenu : dorsiflexion-inversion gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à la face antéro-médiale de la cheville, bord médial du pied).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Tibial postérieur",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nMembrane interosseuse, face postérieure du tibia et de la fibula → tubérosité du scaphoïde, cunéiformes, bases des 2e à 4e métatarsiens. Nerf tibial (L5-S1).\n\nCINÉSIOLOGIE\nInversion du pied (en flexion plantaire), maintien de la voûte longitudinale médiale ; stabilise la cheville.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus latéral du côté testé, jambe soutenue, pied hors de la table. Il inverse le pied en flexion plantaire légère. Résistance : sur le bord médial de l'avant-pied vers l'éversion-dorsiflexion. Éviter la flexion des orteils et du tibial antérieur.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, pied soutenu sur une table talquée : inversion gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon derrière la malléole médiale, en avant du fléchisseur des orteils).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Long fibulaire (long péronier latéral)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTête et diaphyse proximale de la fibula → base du 1er métatarsien et 1er cunéiforme (sous la plante). Nerf fibulaire superficiel (L5-S1).\n\nCINÉSIOLOGIE\nÉversion du pied et flexion plantaire du 1er rayon (maintien de l'arche transverse).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus latéral du côté sain ou assis. Il évite le pied en faisant descendre la tête du 1er métatarsien (flexion plantaire du 1er rayon). Résistance : sur le bord latéral et la plante de l'avant-pied vers l'inversion-dorsiflexion. Éviter la flexion plantaire par le triceps sural.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, pied sur une table talquée : éversion gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon derrière la malléole latérale et le ventre sur la face latérale de la jambe).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Court fibulaire (court péronier latéral)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nMoitié distale de la fibula → tubérosité du 5e métatarsien. Nerf fibulaire superficiel (L5-S1).\n\nCINÉSIOLOGIE\nÉversion et abduction du pied ; dorsiflexion accessoire.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nMême test que le long fibulaire (éversion contre résistance sur le bord latéral du pied). Le court fibulaire s'atteint par le tendon à la base du 5e métatarsien.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis : éversion gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à la base du 5e métatarsien, bord latéral du pied).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Gastrocnémien (triceps sural – jumeaux)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nCondyles fémoraux (chefs médial et latéral) → tubérosité calcanéenne via le tendon calcanéen. Nerf tibial (S1-S2).\n\nCINÉSIOLOGIE\nFlexion plantaire de la cheville (surtout genou tendu) et flexion du genou accessoire.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient debout sur un pied (genou tendu), main en appui léger. Il monte sur la pointe du pied, talon le plus haut possible, de façon répétée : 5 si au moins 20 élévations complètes (valeur de référence habituelle, à moduler selon l'âge) ; 4 si 10 à 19 ; 3 si 1 à 9 ; sous 3 si une élévation complète est impossible. Si impossible : décubitus ventral, genou tendu, résistance sur le calcanéum.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus ventral ou latéral, genou tendu, pied soutenu : flexion plantaire gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre des jumeaux, face postérieure de la jambe, et le tendon calcanéen).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Soléaire",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTête et tiers supérieur de la fibula, ligne du soléaire du tibia → tendon calcanéen. Nerf tibial (S1-S2).\n\nCINÉSIOLOGIE\nFlexion plantaire de la cheville, surtout genou fléchi ; stabilise la jambe sur le pied à l'appui (« muscle de la posture »).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient debout sur un pied avec genou fléchi à 45° (ou décubitus ventral genou à 90°). Il monte sur la pointe du pied. Résistance (si décubitus) : sur le calcanéum vers le bas, avec contre-appui sur l'avant-pied. Comparer au côté sain.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus ventral, genou fléchi à 90° : flexion plantaire gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre du muscle de chaque côté du gastrocnémien, et le tendon calcanéen).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Long extenseur des orteils",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nCondyle latéral du tibia, face antérieure de la fibula, membrane interosseuse → phalanges moyennes et distales des 2e à 5e orteils. Nerf fibulaire profond (L4-S1).\n\nCINÉSIOLOGIE\nExtension des orteils 2 à 5 et dorsiflexion de la cheville accessoire.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, jambe pendante. Il étend les orteils (MTP) en gardant les IP fléchies ou non. Résistance : sur le dos des orteils vers la flexion. Éviter la dorsiflexion forcée.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPied soutenu sur table talquée : extension des orteils gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : les tendons sur le dos du pied).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Long extenseur de l'hallux",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace antérieure de la fibula médiane, membrane interosseuse → base de la phalange distale du gros orteil. Nerf fibulaire profond (L4-S1).\n\nCINÉSIOLOGIE\nExtension du gros orteil (MTP et IP) ; aide à la dorsiflexion.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, pied soutenu. Il étend le gros orteil. Résistance : sur la face dorsale de la phalange distale ou proximale du gros orteil vers la flexion. Éviter l'extension du pied par le tibial antérieur.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPied sur table talquée : extension de l'hallux gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à la face dorsale de la cheville et du 1er métatarsien).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Long fléchisseur des orteils",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace postérieure du tibia → phalanges distales des 2e à 5e orteils. Nerf tibial (L5-S2).\n\nCINÉSIOLOGIE\nFlexion des IPD des orteils 2 à 5 ; flexion plantaire et inversion accessoires.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis ou décubitus dorsal. Il fléchit la phalange distale des 4 derniers orteils (« griffe »). Résistance : sur la pulpe des orteils, vers l'extension. Éviter la flexion plantaire du pied.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPied sur table talquée : flexion des orteils gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon derrière la malléole médiale ; le tendon en plante du pied (difficile)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Long fléchisseur de l'hallux",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace postérieure de la fibula → base de la phalange distale du gros orteil. Nerf tibial (L5-S2).\n\nCINÉSIOLOGIE\nFlexion de l'IP du gros orteil ; flexion plantaire et inversion accessoires.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis. Il fléchit la phalange distale du gros orteil (IP). Résistance : sur la pulpe de la phalange distale vers l'extension, la MTP stabilisée en position neutre.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPied sur table talquée : flexion de l'IP gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon sous le sustentaculum tali et la face plantaire du gros orteil).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Court fléchisseur des orteils et muscles de la plante (abducteur de l'hallux, abducteur du 5e orteil, lombricaux, interosseux)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,cheville et pied",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTubérosité calcanéenne, aponévrose plantaire → phalanges moyennes et proximales des orteils. Nerfs plantaires médial et latéral (S1-S3).\n\nCINÉSIOLOGIE\nFlexion des MTP et des IPP des orteils ; stabilité du pied en appui (voûte plantaire) ; abduction/adduction des orteils.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis ou décubitus dorsal. Il fléchit les orteils (MTP, IPP) vers la plante, ou serre une serviette (griffer). Résistance : sur la plante des orteils vers l'extension. L'abduction du 1er et du 5e orteil se teste séparément. Cotation indicative, test peu reproductible.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPied sur table talquée : flexion des orteils gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la plante du pied, sur l'éminence médiale (abducteur de l'hallux) et le bord latéral (abducteur du 5e orteil)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Cheville et pied",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

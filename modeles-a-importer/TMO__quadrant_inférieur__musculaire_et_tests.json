@@ -1,0 +1,307 @@
+{
+ "groupe": {
+  "parent_titre": "Quadrant inférieur – musculaire et tests",
+  "titre": "Quadrants TMO (inférieur / supérieur) – Quadrant inférieur – musculaire et tests",
+  "items": [
+   {
+    "libelle": "Hypertonicité (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Spinaux"
+     },
+     {
+      "libelle": "Carré des lombes"
+     },
+     {
+      "libelle": "Grand fessier"
+     },
+     {
+      "libelle": "Piriforme"
+     },
+     {
+      "libelle": "Psoas"
+     }
+    ]
+   },
+   {
+    "libelle": "Muscles stabilisateurs (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Recrutement normal"
+     },
+     {
+      "libelle": "Recrutement anormal"
+     }
+    ]
+   },
+   {
+    "libelle": "Transverse de l'abdomen (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Recrutement normal"
+     },
+     {
+      "libelle": "Recrutement anormal"
+     }
+    ]
+   },
+   {
+    "libelle": "Plancher pelvien (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Recrutement normal"
+     },
+     {
+      "libelle": "Recrutement anormal"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de McMurray (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test d'Apley (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test d'Ege (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de Lachman (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du tiroir antérieur (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du tiroir postérieur (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Valgus forcé (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Varus forcé (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Signe du rabot (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Signe de Smillie – Fairbank (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du choc astragalien (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Test du tiroir transversal (TTT) (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Négatif"
+     },
+     {
+      "libelle": "Positif"
+     }
+    ]
+   },
+   {
+    "libelle": "Palpation de l'interligne latérale (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune douleur"
+     },
+     {
+      "libelle": "Douloureuse"
+     }
+    ]
+   },
+   {
+    "libelle": "Palpation de l'interligne médiale (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucune douleur"
+     },
+     {
+      "libelle": "Douloureuse"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (tests TMO inf.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Questionnaire DN4 – score (TMO inf.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": "/10"
+    }
+   }
+  ]
+ }
+}

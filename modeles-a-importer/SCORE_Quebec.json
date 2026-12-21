@@ -1,0 +1,604 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Échelle de Québec",
+  "items": [
+   {
+    "libelle": "Échelle de Québec – incapacité dorso-lombaire (QBPDS)",
+    "type_code": "score",
+    "tags": "lombaire,rachis,Québec,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "Quebec Back Pain Disability Scale (QBPDS) : 20 activités quotidiennes, difficulté cotée de 0 (aucune difficulté) à 5 (impossible).\n\nCOMMENT REMPLIR\nLe patient indique, pour chacune des 20 activités, son degré de difficulté actuel.\n\nCALCUL (automatique)\nScore = somme des 20 items (0 à 100). Plus le score est élevé, plus l'incapacité est importante.\n\nINTERPRÉTATION\nPas de seuils universels ; différence minimale cliniquement importante : environ 15 à 20 points. À suivre dans le temps chez un même patient.\nSource : Kopec JA et al., Spine 1995;20:341-52 ; version française : Boudreau et al."
+    },
+    "questions": [
+     {
+      "libelle": "Sortir du lit",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Dormir six heures d'affilée",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Se retourner dans le lit",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Voyager une heure en voiture",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Rester debout 20 à 30 minutes",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Rester assis quatre heures",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Monter un étage d'escalier",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Marcher 300 à 400 mètres",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Marcher plusieurs kilomètres",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Atteindre des étagères hautes",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Lancer une balle",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Courir 100 mètres",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Sortir un aliment du réfrigérateur",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Faire son lit",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Enfiler chaussettes ou collants",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Se pencher au-dessus d'un évier 10 minutes",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Déplacer une chaise",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Pousser ou tirer une lourde porte",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Porter deux paniers de courses",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "Soulever 18 kilos",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Très peu difficile",
+        "points": 1
+       },
+       {
+        "libelle": "Un peu difficile",
+        "points": 2
+       },
+       {
+        "libelle": "Difficile",
+        "points": 3
+       },
+       {
+        "libelle": "Très difficile",
+        "points": 4
+       },
+       {
+        "libelle": "Impossible",
+        "points": 5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

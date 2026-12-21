@@ -1,0 +1,360 @@
+{
+ "groupe": {
+  "parent_titre": "Évaluation kinésithérapique",
+  "titre": "Sport & Santé (adulte et enfant-ado) – Évaluation kinésithérapique",
+  "items": [
+   {
+    "libelle": "Retour sur l'auto-évaluation du participant",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "IMC",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 10.0,
+     "valeur_max": 60.0,
+     "pas": 0.1,
+     "unite": "kg/m²"
+    }
+   },
+   {
+    "libelle": "Périmètre abdominal",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 40.0,
+     "valeur_max": 200.0,
+     "pas": 0.5,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Oxymétrie de repos",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 70.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Pulsations cardiaques de repos",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 30.0,
+     "valeur_max": 200.0,
+     "pas": 1.0,
+     "unite": "batt/min"
+    }
+   },
+   {
+    "libelle": "Tension artérielle de repos",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 5.0,
+     "valeur_max": 25.0,
+     "pas": 0.5,
+     "unite": "cmHg"
+    }
+   },
+   {
+    "libelle": "Test A – nombre de montées de genoux (marche sur place 2 min)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Test B – distance en 6 min",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 1000.0,
+     "pas": 1.0,
+     "unite": "m"
+    }
+   },
+   {
+    "libelle": "Échelle de Borg modifiée",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Pouls à l'arrêt de l'exercice",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 30.0,
+     "valeur_max": 220.0,
+     "pas": 1.0,
+     "unite": "batt/min"
+    }
+   },
+   {
+    "libelle": "Oxymétrie à l'arrêt de l'exercice",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 70.0,
+     "valeur_max": 100.0,
+     "pas": 1.0,
+     "unite": "%"
+    }
+   },
+   {
+    "libelle": "Pouls après 1 min d'arrêt",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 30.0,
+     "valeur_max": 220.0,
+     "pas": 1.0,
+     "unite": "batt/min"
+    }
+   },
+   {
+    "libelle": "Difficultés repérées / arrêt de l'exercice en cours",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Force de préhension (kg)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Levers de chaise 30 s (unités)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Difficultés repérées / compensations (force)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Appui unipodal (secondes)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Appui tandem (secondes, si unipodal incomplet)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Romberg (secondes)",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Distance doigts-sol",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": -20.0,
+     "valeur_max": 60.0,
+     "pas": 1.0,
+     "unite": "cm"
+    }
+   },
+   {
+    "libelle": "Limitations / restrictions / déformations",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Déformations rachidiennes et crâniennes",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Scoliose"
+     },
+     {
+      "libelle": "Scoliose opérée"
+     },
+     {
+      "libelle": "Attitude scoliotique"
+     },
+     {
+      "libelle": "Maladie de Scheuermann"
+     },
+     {
+      "libelle": "Autre problème rachidien"
+     },
+     {
+      "libelle": "Antécédents de déformation crânienne avec conséquences"
+     },
+     {
+      "libelle": "Rachis opéré"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres problèmes structurels",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Genu varum/valgum"
+     },
+     {
+      "libelle": "Hanche ostéochondrite - coxa valga/vara"
+     },
+     {
+      "libelle": "Prothèse de hanche"
+     },
+     {
+      "libelle": "Prothèse de genou"
+     },
+     {
+      "libelle": "Prothèse d'épaule"
+     },
+     {
+      "libelle": "Rhumatisme inflammatoire"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres éléments notoires",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Asthme"
+     },
+     {
+      "libelle": "Asthme d'effort"
+     },
+     {
+      "libelle": "Sphère cardio-respiratoire"
+     },
+     {
+      "libelle": "Troubles sensoriels"
+     },
+     {
+      "libelle": "Maladie diagnostiquée avec handicap invisible"
+     },
+     {
+      "libelle": "Maladie diagnostiquée avec handicap visible"
+     },
+     {
+      "libelle": "Troubles gynécologiques"
+     },
+     {
+      "libelle": "Troubles urinaires / anaux"
+     },
+     {
+      "libelle": "ALD"
+     },
+     {
+      "libelle": "Inactif ++"
+     },
+     {
+      "libelle": "Cécité"
+     },
+     {
+      "libelle": "Autres troubles visuels"
+     },
+     {
+      "libelle": "Troubles auditifs corrigés"
+     },
+     {
+      "libelle": "Troubles auditifs non corrigés"
+     }
+    ]
+   },
+   {
+    "libelle": "Attentes du participant",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Initiation d'une activité physique"
+     },
+     {
+      "libelle": "Reprise après moins de 6 mois d'arrêt"
+     },
+     {
+      "libelle": "Reprise après plus de 6 mois d'arrêt"
+     },
+     {
+      "libelle": "Augmentation à des fins de loisirs"
+     },
+     {
+      "libelle": "Augmentation à des fins de compétition"
+     }
+    ]
+   },
+   {
+    "libelle": "Projet d'activité physique",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

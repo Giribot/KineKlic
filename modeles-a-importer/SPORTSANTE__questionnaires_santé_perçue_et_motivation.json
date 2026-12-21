@@ -1,0 +1,316 @@
+{
+ "groupe": {
+  "parent_titre": "Questionnaires (santé perçue et motivation)",
+  "titre": "Sport & Santé (adulte et enfant-ado) – Questionnaires (santé perçue et motivation)",
+  "items": [
+   {
+    "libelle": "Niveau de Marshall (résultat)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Ressenti de son état de santé (EQ-5D, 0-10)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Mobilité (EQ-5D)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun problème pour se déplacer à pied"
+     },
+     {
+      "libelle": "Problèmes légers"
+     },
+     {
+      "libelle": "Problèmes modérés"
+     },
+     {
+      "libelle": "Problèmes sévères"
+     },
+     {
+      "libelle": "Incapable de se déplacer à pied"
+     }
+    ]
+   },
+   {
+    "libelle": "Autonomie de la personne (EQ-5D)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun problème pour se laver ou s'habiller seul(e)"
+     },
+     {
+      "libelle": "Problèmes légers"
+     },
+     {
+      "libelle": "Problèmes modérés"
+     },
+     {
+      "libelle": "Problèmes sévères"
+     },
+     {
+      "libelle": "Incapable de se laver ou de s'habiller seul(e)"
+     }
+    ]
+   },
+   {
+    "libelle": "Activités courantes (EQ-5D)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Aucun problème"
+     },
+     {
+      "libelle": "Problèmes légers"
+     },
+     {
+      "libelle": "Problèmes modérés"
+     },
+     {
+      "libelle": "Problèmes sévères"
+     },
+     {
+      "libelle": "Incapable d'accomplir ses activités courantes"
+     }
+    ]
+   },
+   {
+    "libelle": "Douleurs / inconfort (EQ-5D)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Ni douleur ni inconfort"
+     },
+     {
+      "libelle": "Léger(s)"
+     },
+     {
+      "libelle": "Modéré(s)"
+     },
+     {
+      "libelle": "Sévère(s)"
+     },
+     {
+      "libelle": "Extrême(s)"
+     }
+    ]
+   },
+   {
+    "libelle": "Anxiété / dépression (EQ-5D)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Ni anxieux(se) ni déprimé(e)"
+     },
+     {
+      "libelle": "Légèrement"
+     },
+     {
+      "libelle": "Modérément"
+     },
+     {
+      "libelle": "Sévèrement"
+     },
+     {
+      "libelle": "Extrêmement"
+     }
+    ]
+   },
+   {
+    "libelle": "Q-APP+ : troubles cardiaques ou hypertension signalés par un médecin",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Q-APP+ : douleur à la poitrine (repos, quotidien ou effort)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Q-APP+ : pertes d'équilibre, étourdissements ou perte de conscience (12 mois)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Q-APP+ : médicaments prescrits pour un trouble médical",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Q-APP+ : problèmes osseux ou articulaires aggravés par plus d'activité",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Q-APP+ : activités uniquement encadrées par un professionnel de santé",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "BREQ-2 : j'ai honte quand je ne bouge pas",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 1.0,
+     "valeur_max": 7.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "BREQ-2 : je bouge parce que les autres estiment que je dois le faire",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 1.0,
+     "valeur_max": 7.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "BREQ-2 : je bouge parce que je trouve ça agréable",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 1.0,
+     "valeur_max": 7.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "BREQ-2 : être physiquement actif correspond à ma personnalité",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 1.0,
+     "valeur_max": 7.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "BREQ-2 : l'activité physique est une perte de temps",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 1.0,
+     "valeur_max": 7.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "BREQ-2 : une activité physique régulière est importante",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 1.0,
+     "valeur_max": 7.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   }
+  ]
+ }
+}

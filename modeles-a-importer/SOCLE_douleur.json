@@ -1,0 +1,88 @@
+{
+ "groupe": {
+  "parent_titre": "Douleur",
+  "titre": "Socle – Douleur",
+  "items": [
+   {
+    "libelle": "Douleur (EVA)",
+    "type_code": "eva",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Horaire de la douleur",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Matin"
+     },
+     {
+      "libelle": "Soir"
+     },
+     {
+      "libelle": "Diurne"
+     },
+     {
+      "libelle": "Nocturne"
+     }
+    ]
+   },
+   {
+    "libelle": "Déclenchement",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À l'effort"
+     },
+     {
+      "libelle": "Sur un mouvement précis"
+     },
+     {
+      "libelle": "Au repos"
+     },
+     {
+      "libelle": "Permanente"
+     }
+    ]
+   },
+   {
+    "libelle": "Évolution",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Beaucoup mieux"
+     },
+     {
+      "libelle": "Mieux"
+     },
+     {
+      "libelle": "Sans changement"
+     },
+     {
+      "libelle": "Moins bien"
+     },
+     {
+      "libelle": "Beaucoup moins bien"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques douleur",
+    "type_code": "texte",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

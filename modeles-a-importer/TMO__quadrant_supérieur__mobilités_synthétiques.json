@@ -1,0 +1,780 @@
+{
+ "groupe": {
+  "parent_titre": "Quadrant supérieur – mobilités synthétiques",
+  "titre": "Quadrants TMO (inférieur / supérieur) – Quadrant supérieur – mobilités synthétiques",
+  "items": [
+   {
+    "libelle": "Flexion cervicale (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion cervicale (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension cervicale (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension cervicale (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation cervicale (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Rotation cervicale (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (rachis cervical TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Flexion épaule (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion épaule (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension épaule (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension épaule (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Abduction épaule (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Abduction épaule (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Adduction épaule (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Adduction épaule (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion du coude (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion du coude (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension du coude (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension du coude (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Pronation du coude (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Pronation du coude (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Supination du coude (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Supination du coude (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion du poignet (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion du poignet (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension du poignet (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension du poignet (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Abduction du poignet (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Abduction du poignet (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Adduction du poignet (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Adduction du poignet (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Pronation du poignet (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Pronation du poignet (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   },
+   {
+    "libelle": "Supination du poignet (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Complète"
+     },
+     {
+      "libelle": "Peu limitée"
+     },
+     {
+      "libelle": "Limitée"
+     },
+     {
+      "libelle": "Très limitée"
+     }
+    ]
+   },
+   {
+    "libelle": "Supination du poignet (TMO sup.) – précisions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Augmentée"
+     },
+     {
+      "libelle": "Diminuée"
+     },
+     {
+      "libelle": "Avec douleur"
+     },
+     {
+      "libelle": "Sans douleur"
+     },
+     {
+      "libelle": "Symétrique"
+     }
+    ]
+   }
+  ]
+ }
+}

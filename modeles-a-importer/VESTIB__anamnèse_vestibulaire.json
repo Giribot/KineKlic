@@ -1,0 +1,204 @@
+{
+ "groupe": {
+  "parent_titre": "Anamnèse vestibulaire",
+  "titre": "Vestibulaire – Anamnèse vestibulaire",
+  "items": [
+   {
+    "libelle": "Côté(s) atteint(s) (vestibulaire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Droit"
+     },
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Bilatéral"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficit vestibulaire – origine",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Périphérique"
+     },
+     {
+      "libelle": "Central"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficit vestibulaire – apparition",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Acquis"
+     },
+     {
+      "libelle": "Congénital"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficit vestibulaire – étendue",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Partiel"
+     },
+     {
+      "libelle": "Complet"
+     }
+    ]
+   },
+   {
+    "libelle": "Déficit vestibulaire – latéralité",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Unilatéral"
+     },
+     {
+      "libelle": "Bilatéral"
+     }
+    ]
+   },
+   {
+    "libelle": "Antécédents vestibulaires",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Épisode antérieur de vertige"
+     },
+     {
+      "libelle": "Chirurgie otologique"
+     },
+     {
+      "libelle": "TC"
+     },
+     {
+      "libelle": "Neurologiques"
+     },
+     {
+      "libelle": "Traumatisme"
+     }
+    ]
+   },
+   {
+    "libelle": "Conséquences de l'atteinte",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Atteinte canalaire"
+     },
+     {
+      "libelle": "Atteinte otolithique"
+     },
+     {
+      "libelle": "Hypotonie axiale"
+     },
+     {
+      "libelle": "Hypertonie axiale"
+     },
+     {
+      "libelle": "Intolérance aux mouvements"
+     },
+     {
+      "libelle": "Chutes fréquentes"
+     },
+     {
+      "libelle": "Positionnement spatial"
+     },
+     {
+      "libelle": "Motricité perturbée"
+     }
+    ]
+   },
+   {
+    "libelle": "Examens paracliniques",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Vidéonystagmographie"
+     },
+     {
+      "libelle": "Vidéonystagmoscopie"
+     },
+     {
+      "libelle": "Audiométrie"
+     },
+     {
+      "libelle": "Potentiels évoqués otolithiques"
+     },
+     {
+      "libelle": "Potentiels évoqués auditifs"
+     },
+     {
+      "libelle": "Posturographie dynamique"
+     },
+     {
+      "libelle": "Épreuves vestibulaires caloriques"
+     },
+     {
+      "libelle": "Impédancemétrie"
+     }
+    ]
+   },
+   {
+    "libelle": "Diagnostic vestibulaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Vertige paroxystique positionnel bénin (VPPB)"
+     },
+     {
+      "libelle": "Maladie de Ménière"
+     },
+     {
+      "libelle": "Névrite vestibulaire"
+     },
+     {
+      "libelle": "Neurinome du VIII"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (anamnèse vestibulaire)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

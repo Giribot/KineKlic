@@ -1,0 +1,263 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Ricci-Gagnon",
+  "items": [
+   {
+    "libelle": "Ricci-Gagnon – questionnaire d'activité physique (/45)",
+    "type_code": "score",
+    "tags": "activité physique,sédentarité,Ricci-Gagnon,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 9,
+     "score_max": 45,
+     "description": "Test d'auto-évaluation de l'activité physique (d'après Ricci et Gagnon, université de Montréal, modifié par Laureyns et Séné) : détermine un profil inactif, actif ou très actif.\n\nCOMMENT REMPLIR\nUne réponse par question ; chaque réponse vaut de 1 à 5 points selon sa colonne. Trois parties : A comportements sédentaires, B activités physiques de loisir (sports compris), C activités physiques quotidiennes. Formulations paraphrasées.\n\nCALCUL (automatique)\nTotal A + B + C (9 à 45) avec sous-totaux.\n\nINTERPRÉTATION\nMoins de 18 : inactif ; 18 à 35 : actif ; plus de 35 : très actif.\nSource : document Clinicprosport, janvier 2011, fourni par Gigi."
+    },
+    "questions": [
+     {
+      "libelle": "A. Temps passé en position assise par jour (loisirs, télé, ordinateur, travail)",
+      "options": [
+       {
+        "libelle": "Plus de 5 h",
+        "points": 1
+       },
+       {
+        "libelle": "4 à 5 h",
+        "points": 2
+       },
+       {
+        "libelle": "3 à 4 h",
+        "points": 3
+       },
+       {
+        "libelle": "2 à 3 h",
+        "points": 4
+       },
+       {
+        "libelle": "Moins de 2 h",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "B. Pratique régulière d'une ou plusieurs activités physiques",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 1
+       },
+       {
+        "libelle": "Oui",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "B. Fréquence de pratique de l'ensemble de ces activités",
+      "options": [
+       {
+        "libelle": "1 à 2 fois par mois",
+        "points": 1
+       },
+       {
+        "libelle": "1 fois par semaine",
+        "points": 2
+       },
+       {
+        "libelle": "2 fois par semaine",
+        "points": 3
+       },
+       {
+        "libelle": "3 fois par semaine",
+        "points": 4
+       },
+       {
+        "libelle": "4 fois par semaine",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "B. Durée moyenne de chaque séance d'activité physique",
+      "options": [
+       {
+        "libelle": "Moins de 15 min",
+        "points": 1
+       },
+       {
+        "libelle": "16 à 30 min",
+        "points": 2
+       },
+       {
+        "libelle": "31 à 45 min",
+        "points": 3
+       },
+       {
+        "libelle": "46 à 60 min",
+        "points": 4
+       },
+       {
+        "libelle": "Plus de 60 min",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "B. Perception habituelle de l'effort (1 très facile, 5 difficile)",
+      "options": [
+       {
+        "libelle": "1",
+        "points": 1
+       },
+       {
+        "libelle": "2",
+        "points": 2
+       },
+       {
+        "libelle": "3",
+        "points": 3
+       },
+       {
+        "libelle": "4",
+        "points": 4
+       },
+       {
+        "libelle": "5",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "C. Intensité d'activité physique requise par le travail",
+      "options": [
+       {
+        "libelle": "Légère",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Moyenne",
+        "points": 3
+       },
+       {
+        "libelle": "Intense",
+        "points": 4
+       },
+       {
+        "libelle": "Très intense",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "C. Heures par semaine de travaux légers hors travail (bricolage, jardinage, ménage)",
+      "options": [
+       {
+        "libelle": "Moins de 2 h",
+        "points": 1
+       },
+       {
+        "libelle": "3 à 4 h",
+        "points": 2
+       },
+       {
+        "libelle": "5 à 6 h",
+        "points": 3
+       },
+       {
+        "libelle": "7 à 9 h",
+        "points": 4
+       },
+       {
+        "libelle": "Plus de 10 h",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "C. Minutes de marche par jour",
+      "options": [
+       {
+        "libelle": "Moins de 15 min",
+        "points": 1
+       },
+       {
+        "libelle": "16 à 30 min",
+        "points": 2
+       },
+       {
+        "libelle": "31 à 45 min",
+        "points": 3
+       },
+       {
+        "libelle": "46 à 60 min",
+        "points": 4
+       },
+       {
+        "libelle": "Plus de 60 min",
+        "points": 5
+       }
+      ]
+     },
+     {
+      "libelle": "C. Étages montés à pied par jour en moyenne",
+      "options": [
+       {
+        "libelle": "Moins de 2",
+        "points": 1
+       },
+       {
+        "libelle": "3 à 5",
+        "points": 2
+       },
+       {
+        "libelle": "6 à 10",
+        "points": 3
+       },
+       {
+        "libelle": "11 à 15",
+        "points": 4
+       },
+       {
+        "libelle": "Plus de 16",
+        "points": 5
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "A – Sédentarité",
+      "questions": [
+       0
+      ]
+     },
+     {
+      "libelle": "B – Loisirs et sport",
+      "questions": [
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "libelle": "C – Activités quotidiennes",
+      "questions": [
+       5,
+       6,
+       7,
+       8
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

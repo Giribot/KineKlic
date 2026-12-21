@@ -1,0 +1,35 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Périnée – Périnée",
+  "titre": "Testing musculaire complet – Périnée – Périnée",
+  "items": [
+   {
+    "libelle": "Releveur de l'anus (plancher pelvien)",
+    "type_code": "testing",
+    "tags": "testing musculaire,périnée,périnée",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nOs pubis (faisceau pubo-rectal et pubo-coccygien), arc tendineux, épine ischiatique → raphé ano-coccygien, coccyx, paroi du rectum. Nerf du releveur de l'anus (S3-S4) et nerf pudendal (S2-S4).\n\nCINÉSIOLOGIE\nSoutien des organes pelviens, élévation et fermeture du hiatus urogénital, contribue à la continence urinaire et fécale.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, genoux fléchis (position gynécologique), examen digital par voie vaginale ou anale avec consentement. Consigne : « serrer comme pour retenir un gaz ou stopper un jet d'urine ». Cotation d'Oxford modifiée : 0 aucune contraction ; 1 contraction à peine perceptible (frémissement) ; 2 faible, sans élévation ; 3 modérée avec élévation de la paroi ; 4 bonne, avec élévation et résistance à la pression ; 5 forte, avec résistance forte et maintien. Noter aussi le maintien (secondes) et les répétitions.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal : contraction sans élévation, grades 0 à 2.\n\nCOTATION (échelle d'Oxford modifiée, 0 à 5)\n0 : aucune contraction.\n1 : contraction à peine perceptible (frémissement ou pulsation).\n2 : contraction faible, sans élévation.\n3 : contraction modérée, avec élévation de la paroi, sans résistance.\n4 : bonne contraction, avec élévation et résistance à une pression modérée.\n5 : contraction forte, avec résistance à une forte pression et maintien.\nRepère de palpation : le doigt de l'examinateur, 3 à 4 cm à l'intérieur, face postéro-latérale. Noter aussi la tenue (secondes) et le nombre de répétitions."
+    }
+   },
+   {
+    "libelle": "Sphincter externe de l'anus",
+    "type_code": "testing",
+    "tags": "testing musculaire,périnée,périnée",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nAnneau musculaire strié autour du canal anal, de la peau périanale au coccyx. Nerf rectal inférieur (branche du pudendal, S2-S4).\n\nCINÉSIOLOGIE\nFermeture volontaire du canal anal, continence fécale.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus latéral, genoux fléchis, toucher rectal avec consentement. Consigne : « serrer l'anus ». Évaluer la force (Oxford modifiée 0-5) et la tenue de la contraction. Le sphincter peut aussi s'apprécier par le réflexe anal à la stimulation cutanée.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nContraction volontaire minimale, grades 0 à 2.\n\nCOTATION (échelle d'Oxford modifiée, 0 à 5)\n0 : aucune contraction.\n1 : contraction à peine perceptible (frémissement ou pulsation).\n2 : contraction faible, sans élévation.\n3 : contraction modérée, avec élévation de la paroi, sans résistance.\n4 : bonne contraction, avec élévation et résistance à une pression modérée.\n5 : contraction forte, avec résistance à une forte pression et maintien.\nRepère de palpation : l'anneau musculaire autour du doigt, sous la peau périanale. Noter aussi la tenue (secondes) et le nombre de répétitions."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Périnée",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

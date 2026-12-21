@@ -1,0 +1,55 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Tête et cou – Cou",
+  "titre": "Testing musculaire complet – Tête et cou – Cou",
+  "items": [
+   {
+    "libelle": "Sterno-cléido-mastoïdien",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,cou",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nManubrium sternal et clavicule médiale → processus mastoïde et ligne nuchale supérieure. Nerf accessoire (XI) et branches de C2-C3.\n\nCINÉSIOLOGIE\nInclinaison homolatérale et rotation controlatérale de la tête ; bilatéral : flexion du cou (avec extension de la tête), élévation du sternum à l'inspiration forcée.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, tête tournée du côté opposé ; il lève la tête de la table en fléchissant le cou (et en l'inclinant du même côté). Résistance : sur la tempe vers la table. Pour les deux côtés : flexion du cou (menton rentré). Éviter l'élévation des épaules.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, tête soutenue : rotation-flexion gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le bord antérieur du cou, de la mastoïde au sternum).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Scalènes (antérieur, moyen, postérieur)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,cou",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTubercules des transverses de C2-C7 → 1re et 2e côtes. Branches antérieures des nerfs cervicaux (C3-C8).\n\nCINÉSIOLOGIE\nFlexion et inclinaison homolatérale du rachis cervical ; élévation des deux premières côtes à l'inspiration.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal. Il incline le cou latéralement (oreille vers l'épaule) en gardant le thorax au sol. Résistance : sur la tête, au-dessus de l'oreille, vers la table (inclinaison opposée). Éviter la rotation de la tête et l'élévation de l'épaule.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, tête soutenue : inclinaison latérale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le triangle latéral du cou, entre le sterno-cléido-mastoïdien et le trapèze (palpation douce)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Fléchisseurs profonds du cou (long du cou, long de la tête, droits antérieurs)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,cou",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nCorps vertébraux et transverses de C1 à T3 → occiput, atlas. Rameaux antérieurs C1-C6.\n\nCINÉSIOLOGIE\nFlexion de la tête et du rachis cervical (rétraction du menton) ; stabilité cervicale antérieure.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, genoux fléchis. Test cranio-cervical : « hocher la tête » (nodding) sans lever la tête de la table. Mesurer avec le biofeedback de pression (de 20 à 30 mmHg) ou décompter la durée de la contraction maintenue sans dégager le menton. Cotation indicative : durée (5 : 10 secondes, 10 répétitions).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal : contraction minimale sans élévation de la tête, 3 à 5 secondes.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : non palpable (profond, antérieur au rachis)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Extenseurs du cou (splénius, semi-épineux, érecteurs cervicaux)",
+    "type_code": "testing",
+    "tags": "testing musculaire,tête et cou,cou",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpineuses de C7-T6, ligament nuchal → processus mastoïde, occiput, transverses cervicales. Rameaux dorsaux C1-C8.\n\nCINÉSIOLOGIE\nExtension de la tête et du rachis cervical ; inclinaison et rotation homolatérales.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, tête dépassant la table (ou sur support). Il lève la tête (extension) jusqu'à ce que le visage soit parallèle à l'horizontale, menton légèrement rentré. Résistance : sur l'occiput, vers le bas. L'autre main protège sous le menton. Éviter l'élévation des épaules (trapèze).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, tête soutenue : extension gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la nuque, de chaque côté des épineuses cervicales).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Cou",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

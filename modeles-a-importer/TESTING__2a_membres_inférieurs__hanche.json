@@ -1,0 +1,125 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Membres inférieurs – Hanche",
+  "titre": "Testing musculaire complet – Membres inférieurs – Hanche",
+  "items": [
+   {
+    "libelle": "Psoas-iliaque (fléchisseur de la hanche)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nPsoas major : corps et transverses de T12 à L5 ; iliaque : fosse iliaque → petit trochanter. Nerf fémoral et branches du plexus lombaire (L1-L3).\n\nCINÉSIOLOGIE\nFlexion de la hanche (seul muscle mono-articulaire fléchisseur de la hanche) ; stabilise le rachis lombaire.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis au bord de la table, mains sur le bord, tronc légèrement incliné en arrière. Il lève la cuisse de la table en fléchissant la hanche (genou fléchi). Résistance : sur la face antérieure de la cuisse, au-dessus du genou, vers le bas. Éviter l'abduction et la rotation latérale (sartorius), l'abduction et la rotation médiale (tenseur du fascia lata) et l'inclinaison du tronc en arrière.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, membre soutenu par l'examinateur : flexion de la hanche gravité éliminée (genou fléchi).\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le pli de l'aine, sous le ligament inguinal, en dehors de l'artère fémorale).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Sartorius",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpine iliaque antéro-supérieure → face médiale du tibia proximal (patte d'oie). Nerf fémoral (L2-L3).\n\nCINÉSIOLOGIE\nFlexion, abduction et rotation latérale de la hanche ; flexion et rotation médiale du genou (position du « tailleur »).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, genoux fléchis à 90° au bord de la table. Il fléchit la hanche en abduction et rotation latérale, genou fléchi, le talon de la jambe testée vers la jambe opposée. Résistance : sur la face latérale de la cuisse (flexion-abduction) et à la cheville médiale (rotation latérale). Éviter la compensation par le droit fémoral.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, talon du côté testé glissant sur le tibia opposé, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre du muscle, de l'épine iliaque antéro-supérieure à la face médiale du genou).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Tenseur du fascia lata",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpine iliaque antéro-supérieure et crête iliaque antérieure → tractus ilio-tibial et tubercule de Gerdy. Nerf glutéal supérieur (L4-S1).\n\nCINÉSIOLOGIE\nFlexion, abduction et rotation médiale de la hanche ; tension du tractus ilio-tibial et stabilisation du genou.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, membre en abduction de 30° et rotation médiale, flexion de hanche de 45°. Résistance : sur la face antéro-latérale de la cuisse vers l'extension-adduction. Éviter la flexion pure (psoas).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, jambe soutenue, abduction-rotation médiale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre du muscle sous l'épine iliaque antéro-supérieure, face antéro-latérale de la cuisse proximale).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Grand fessier",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace externe de l'ilium (postérieure à la ligne glutéale postérieure), sacrum, coccyx, ligament sacro-tubéral → tubérosité glutéale du fémur et tractus ilio-tibial. Nerf glutéal inférieur (L5-S2).\n\nCINÉSIOLOGIE\nExtension et rotation latérale de la hanche ; stabilise le tronc en position debout et lors du pas.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, genou fléchi à 90° (pour exclure les ischio-jambiers). Il lève la cuisse de la table (extension de hanche). Résistance : sur la face postérieure de la cuisse, au-dessus du genou, vers le bas. Éviter l'extension lombaire et la rotation du bassin.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, membre soutenu par l'examinateur, hanche fléchie ; extension gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre du muscle, sur la fesse, en avant du pli fessier).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Moyen fessier",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace externe de l'ilium (entre les lignes glutéales antérieure et postérieure) → face latérale du grand trochanter. Nerf glutéal supérieur (L4-S1).\n\nCINÉSIOLOGIE\nAbduction de la hanche ; les fibres antérieures participent à la rotation médiale, les postérieures à la rotation latérale. Stabilise le bassin à l'appui monopodal (signe de Trendelenburg).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus latéral, jambe du dessous fléchie, hanche testée en légère extension et rotation neutre. Il lève la jambe en abduction. Résistance : sur la face latérale de la cuisse, au-dessus du genou ou de la cheville, vers le bas. Éviter la flexion, la rotation et l'élévation du bassin (carré des lombes).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, jambe soutenue sur table talquée : abduction gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la crête iliaque, juste en dessous du bord latéral de l'ilium).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Petit fessier",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace externe de l'ilium, sous le moyen fessier → bord antérieur du grand trochanter. Nerf glutéal supérieur (L4-S1).\n\nCINÉSIOLOGIE\nAbduction de la hanche et rotation médiale ; stabilise la tête fémorale dans le cotyle.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nSe teste avec le moyen fessier (abduction contre résistance). La part de rotation médiale se teste, patient assis, hanche et genou fléchis à 90° : il porte le pied en dehors (rotation médiale de la hanche). Résistance : à la cheville latérale vers la rotation latérale et au genou côté médial. Cotation indicative : sa palpation est impossible.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, jambe soutenue : rotation médiale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : non palpable (profond) ; juger sur le mouvement et la douleur).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Adducteurs de la hanche (long, court, grand adducteur)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nBranche inférieure du pubis, ischion → ligne âpre du fémur (grand adducteur : tubérosité ischiatique et tubercule des adducteurs). Nerf obturateur (L2-L4) ; grand adducteur aussi nerf sciatique (L4).\n\nCINÉSIOLOGIE\nAdduction de la hanche ; le long et le court participent à la flexion, le grand adducteur à l'extension de la hanche.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus latéral du côté testé, jambe supérieure maintenue en abduction par l'examinateur. Il lève la jambe du dessous vers celle du dessus (environ 75 % de l'amplitude). Résistance : sur la face médiale de la cuisse, au-dessus du genou, vers le bas. Éviter la rotation du bassin.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, jambe soutenue en abduction : adduction gravité éliminée, sans flexion ni rotation.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la face médiale de la cuisse, les tendons proximaux à l'aine).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Gracile",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nBranche inférieure du pubis → face médiale du tibia proximal (patte d'oie). Nerf obturateur (L2-L3).\n\nCINÉSIOLOGIE\nAdduction de la hanche, flexion et rotation médiale du genou.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nSe teste avec les adducteurs ; en décubitus dorsal, genou tendu, résistance à l'adduction, sa saillie se voit à la face médiale de la cuisse. Pas de test spécifique.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nAdduction en décubitus dorsal, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à la face médiale du genou, derrière le sartorius).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Pectiné",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nLigne pectinée du pubis → ligne pectinée du fémur. Nerf fémoral ou obturateur (L2-L3).\n\nCINÉSIOLOGIE\nFlexion et adduction de la hanche ; légère rotation latérale.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nSe teste comme les adducteurs, avec la flexion de la hanche (décubitus dorsal, il lève la jambe en flexion-adduction). Résistance : sur la cuisse antéro-médiale.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nFlexion-adduction en décubitus latéral, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le triangle fémoral, médialement au psoas).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Rotateurs latéraux de la hanche (piriforme, obturateurs, jumeaux, carré fémoral)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nSacrum, ischion, foramen obturé → fosse trochantérique et face postérieure du grand trochanter. Nerf du piriforme (L5-S2), nerfs spécifiques des autres (L4-S2).\n\nCINÉSIOLOGIE\nRotation latérale de la hanche ; stabilisateurs profonds de la hanche ; le piriforme devient abducteur à partir de 90° de flexion.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, hanche et genou fléchis à 90°. Il fait une rotation latérale (le pied se porte en dedans). Résistance : sur la cheville médiale (vers la rotation médiale) avec contre-appui sur la face latérale du genou. Alternative : décubitus ventral, genou fléchi à 90°. Éviter l'abduction.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, membre soutenu à plat : rotation latérale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : non palpable isolément (profond) ; le grand fessier se contracte par co-contraction).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Rotateurs médiaux de la hanche (petit fessier, moyen fessier antérieur, tenseur du fascia lata)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,hanche",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nIlium (face externe) → grand trochanter et tractus ilio-tibial. Nerf glutéal supérieur (L4-S1).\n\nCINÉSIOLOGIE\nRotation médiale de la hanche ; bras de levier plus court que celui des rotateurs latéraux.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, hanche et genou fléchis à 90°. Il fait une rotation médiale (le pied se porte en dehors). Résistance : sur la cheville latérale (vers la rotation latérale) avec contre-appui sur la face médiale du genou. Éviter l'abduction ou l'inclinaison du tronc.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, membre soutenu : rotation médiale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tenseur du fascia lata et le moyen fessier antérieur).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Hanche",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

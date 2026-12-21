@@ -1,0 +1,62 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Questionnaire de Marshall",
+  "items": [
+   {
+    "libelle": "Questionnaire de Marshall – niveau d'activité physique (/8)",
+    "type_code": "score",
+    "tags": "activité physique,sédentarité,prévention,Marshall,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 8,
+     "description": "Questionnaire de Marshall : auto-questionnaire de deux questions pour estimer en 30 secondes le niveau d'activité physique d'un patient (soins primaires ; cité dans la grille HAS d'évaluation de la douleur chronique, 2024).\n\nCOMMENT REMPLIR\nQuestion 1 : fréquence hebdomadaire de 20 minutes d'activité physique intense (jogging, charges lourdes, aérobic, vélo rapide). Question 2 : fréquence hebdomadaire de 30 minutes d'activité modérée ou de marche (marche rapide, vélo modéré, jardinage léger).\n\nCALCUL (automatique)\nSomme des deux questions (0 à 8) : Q1 plus de 3 fois = 4, 1 à 2 fois = 2, jamais = 0 ; Q2 plus de 5 fois = 4, 3 à 4 fois = 2, 1 à 2 fois = 1, jamais = 0.\n\nINTERPRÉTATION\nScore de 4 ou plus : patient suffisamment actif. Score de 0 à 3 : patient insuffisamment actif (sédentarité à prendre en charge).\nSources : La Revue du Praticien (outil Marshall) ; HAS, grille d'évaluation en soins primaires d'un adulte douloureux chronique (déc. 2024) ; textes fournis par Gigi."
+    },
+    "questions": [
+     {
+      "libelle": "Q1. Activité physique intense de 20 min (fois par semaine)",
+      "options": [
+       {
+        "libelle": "Plus de 3 fois",
+        "points": 4
+       },
+       {
+        "libelle": "1 à 2 fois",
+        "points": 2
+       },
+       {
+        "libelle": "Jamais",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Q2. Activité modérée ou marche de 30 min (fois par semaine)",
+      "options": [
+       {
+        "libelle": "Plus de 5 fois",
+        "points": 4
+       },
+       {
+        "libelle": "3 à 4 fois",
+        "points": 2
+       },
+       {
+        "libelle": "1 à 2 fois",
+        "points": 1
+       },
+       {
+        "libelle": "Jamais",
+        "points": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

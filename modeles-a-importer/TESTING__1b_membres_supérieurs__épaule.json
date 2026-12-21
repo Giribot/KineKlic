@@ -1,0 +1,135 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Membres supérieurs – Épaule",
+  "titre": "Testing musculaire complet – Membres supérieurs – Épaule",
+  "items": [
+   {
+    "libelle": "Deltoïde antérieur (faisceau claviculaire)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTiers latéral de la clavicule → tubérosité deltoïdienne de l'humérus. Nerf axillaire (C5-C6).\n\nCINÉSIOLOGIE\nFlexion de l'épaule (plan sagittal), rotation médiale, participe à l'abduction.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, épaule fléchie à 90°, légère rotation médiale, coude fléchi ou tendu. Il maintient le bras à l'horizontale. Résistance : sur la face antérieure de l'humérus, au-dessus du coude, vers le bas. Éviter l'élévation de la scapula et l'inclinaison du tronc en arrière.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, bras fléchi à l'horizontale et soutenu : flexion de l'épaule dans le plan horizontal, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le faisceau antérieur, sous la clavicule et en avant de l'acromion).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Deltoïde moyen (faisceau acromial)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nAcromion → tubérosité deltoïdienne de l'humérus. Nerf axillaire (C5-C6).\n\nCINÉSIOLOGIE\nAbduction de l'épaule dans le plan frontal, à partir de 15° environ ; fait équipe avec le supra-épineux.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, bras en abduction à 90°, coude fléchi, avant-bras en pronation. Résistance : sur la face latérale du bras, au-dessus du coude, vers le bas. Éviter l'élévation de l'épaule (trapèze supérieur) et l'inclinaison latérale du tronc.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, bras le long du corps sur une table talquée : abduction jusqu'à 90°, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le faisceau moyen, sous l'acromion, face latérale de l'épaule).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Deltoïde postérieur (faisceau spinal)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nBord inférieur de l'épine de la scapula → tubérosité deltoïdienne. Nerf axillaire (C5-C6).\n\nCINÉSIOLOGIE\nExtension de l'épaule, abduction horizontale, rotation latérale.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, bras en abduction à 90°, avant-bras pendant hors de la table, rotation neutre ou légèrement latérale. Il lève le bras à l'horizontale vers l'arrière. Résistance : sur le bord postérieur du bras, au-dessus du coude, vers le bas. Éviter l'adduction de la scapula (rhomboïdes) et la rotation du tronc.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu sur une table talquée en abduction à 90° : abduction horizontale vers l'arrière, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le faisceau postérieur, sous l'épine de la scapula).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Supra-épineux",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFosse supra-épineuse de la scapula → facette supérieure du tubercule majeur de l'humérus. Nerf supra-scapulaire (C5-C6).\n\nCINÉSIOLOGIE\nAbduction de l'épaule (initie les 15 premiers degrés) et centrage de la tête humérale dans la glène (coiffe des rotateurs).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis ou debout, bras à 90° d'abduction dans le plan de la scapula (30° en avant du plan frontal), rotation médiale (« canette vide », pouce vers le bas) ou neutre. Résistance : sur le bras au-dessus du coude, vers le bas. Test à interpréter avec la douleur (tendinopathie, rupture) ; la cotation d'une faiblesse isolée du muscle est difficile, car le deltoïde le supplée.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal, bras le long du corps : abduction de 0 à 30°, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la fosse supra-épineuse, sous le trapèze supérieur (palpation profonde)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Infra-épineux",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFosse infra-épineuse → facette moyenne du tubercule majeur. Nerf supra-scapulaire (C5-C6).\n\nCINÉSIOLOGIE\nRotation latérale de l'épaule, stabilisation de la tête humérale (coiffe).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, bras en abduction à 90°, coude fléchi à 90° et avant-bras pendant. Il fait une rotation latérale en levant l'avant-bras. Résistance : sur l'avant-bras, près du poignet, vers la rotation médiale, la main de stabilisation sous le bras. Variante : assis, bras le long du corps, coude à 90°, rotation latérale contre résistance. Éviter l'élévation de l'épaule et la rotation du tronc.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis ou en décubitus ventral, bras le long du corps, avant-bras sur la table : rotation latérale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la fosse infra-épineuse, sous l'épine de la scapula).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Petit rond",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nBord latéral de la scapula (partie supérieure) → facette inférieure du tubercule majeur. Nerf axillaire (C5-C6).\n\nCINÉSIOLOGIE\nRotation latérale de l'épaule et abduction horizontale accessoire.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nMême position que l'infra-épineux (décubitus ventral, abduction 90°, coude 90°). Résistance en rotation médiale sur l'avant-bras. Les deux muscles se testent ensemble ; la distinction repose sur la palpation (petit rond sur le bord latéral de la scapula) et l'atteinte nerveuse.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, avant-bras sur la table, bras le long du corps : rotation latérale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le bord latéral de la scapula, en dessous de l'infra-épineux).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Subscapulaire",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFosse subscapulaire → petit tubercule de l'humérus (tubercule mineur). Nerfs subscapulaires (C5-C7).\n\nCINÉSIOLOGIE\nRotation médiale de l'épaule, stabilisation antérieure de la tête humérale.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, bras en abduction à 90°, coude fléchi, avant-bras pendant. Il lève l'avant-bras vers l'avant (rotation médiale). Résistance : sur l'avant-bras, vers la rotation latérale, main de stabilisation sous le bras. Variante : test du lift-off (main dans le dos, décollement contre résistance) pour le subscapulaire isolé, à interpréter avec la douleur et l'amplitude.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis ou en décubitus ventral, bras le long du corps, avant-bras sur la table : rotation médiale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la face antérieure de la scapula, en profondeur (accessible par l'aisselle)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Grand rond",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nAngle inférieur de la scapula (face postérieure) → lèvre médiale de la gouttière bicipitale. Nerf subscapulaire inférieur (C5-C7).\n\nCINÉSIOLOGIE\nExtension, adduction et rotation médiale de l'épaule ; il est le « petit auxiliaire du grand dorsal ».\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, bras le long du corps, rotation médiale (paume vers le plafond), la main sur la fesse. Il lève le bras vers l'arrière et vers l'intérieur. Résistance : au-dessus du coude, vers le bas et l'extérieur (flexion-abduction). Éviter l'élévation de l'épaule et la rotation du tronc.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu : extension-adduction avec rotation médiale, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : l'angle inférieur de la scapula et le bord latéral, en avant du grand dorsal).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Grand dorsal",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpineuses de T7 à L5, fascia thoraco-lombaire, crête iliaque, 3 ou 4 dernières côtes, angle inférieur de la scapula → fond de la gouttière bicipitale. Nerf thoraco-dorsal (C6-C8).\n\nCINÉSIOLOGIE\nExtension, adduction et rotation médiale de l'épaule ; abaisse la scapula ; sur point fixe huméral, élève le tronc ou le bassin (appui).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, bras le long du corps en rotation médiale. Il lève le bras vers l'arrière en l'adduisant. Résistance : sur l'avant-bras ou le bras vers le bas et vers l'extérieur. Alternative : adduction contre résistance, bras à l'horizontale. Éviter l'élévation du tronc par la torsion lombaire.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, bras soutenu à l'horizontale : adduction de l'épaule (vers la hanche), gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le bord postéro-latéral du thorax, sous l'angle inférieur de la scapula (palper pendant une toux)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Grand pectoral – chef claviculaire",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nMoitié médiale de la clavicule → lèvre latérale de la gouttière bicipitale. Nerfs pectoraux latéral et médial (C5-C6, C7-T1).\n\nCINÉSIOLOGIE\nFlexion de l'épaule à partir de l'extension, adduction horizontale, rotation médiale.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, bras fléchi à 90°, rotation médiale, coude légèrement fléchi. Il rapproche le bras vers le côté opposé (adduction horizontale dirigée vers le milieu de la clavicule opposée). Résistance : sur le bras au-dessus du coude vers l'abduction horizontale. Éviter la rotation du tronc ou l'élévation de l'épaule.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu à l'horizontale sur une table talquée : adduction horizontale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : sous la clavicule, partie haute du pectoral).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Grand pectoral – chef sterno-costal",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nSternum, cartilages costaux des 6 premières côtes, aponévrose du grand oblique → lèvre latérale de la gouttière bicipitale. Nerfs pectoraux (C6-T1).\n\nCINÉSIOLOGIE\nAdduction et rotation médiale de l'épaule, extension à partir de la flexion, adduction horizontale oblique vers le bas.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, bras en abduction à 90°. Il adduit le bras obliquement vers la hanche opposée. Résistance : sur le bras au-dessus du coude, vers l'abduction oblique haute. Éviter l'élévation de l'épaule.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu : adduction horizontale oblique, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la partie basse du pectoral, sur le thorax en avant de l'aisselle).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Coracobrachial",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,épaule",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nProcessus coracoïde → face médiale de la diaphyse humérale (milieu). Nerf musculo-cutané (C5-C7).\n\nCINÉSIOLOGIE\nFlexion et adduction de l'épaule ; participe au centrage de la tête humérale.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, coude fléchi, bras en flexion à 90° avec abduction légère, rotation latérale. Il maintient la position. Résistance : sur la face antéro-médiale du bras au-dessus du coude, vers l'extension-abduction. Cotation indicative : le muscle ne se teste pas isolément du biceps et du deltoïde antérieur.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus dorsal ou latéral, bras soutenu : flexion et adduction, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le bord supéro-médial du bras, dans le creux axillaire, au-dessus du biceps).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Épaule",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

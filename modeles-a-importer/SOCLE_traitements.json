@@ -1,0 +1,96 @@
+{
+ "groupe": {
+  "parent_titre": "Traitements",
+  "titre": "Socle – Traitements",
+  "items": [
+   {
+    "libelle": "Techniques de base",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Massage"
+     },
+     {
+      "libelle": "Physiothérapie"
+     },
+     {
+      "libelle": "Mobilisations"
+     },
+     {
+      "libelle": "Renforcement musculaire"
+     },
+     {
+      "libelle": "Étirements"
+     },
+     {
+      "libelle": "Travail fonctionnel"
+     },
+     {
+      "libelle": "Rééducation proprioceptive"
+     },
+     {
+      "libelle": "Éducation et conseils"
+     }
+    ]
+   },
+   {
+    "libelle": "Contre la douleur et l'œdème",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Cryothérapie"
+     },
+     {
+      "libelle": "Massage antalgique"
+     },
+     {
+      "libelle": "Pressothérapie"
+     },
+     {
+      "libelle": "Drainage lymphatique"
+     },
+     {
+      "libelle": "Électro-antalgique"
+     },
+     {
+      "libelle": "Bandage compressif"
+     }
+    ]
+   },
+   {
+    "libelle": "Appareillage",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Orthèse"
+     },
+     {
+      "libelle": "Contention"
+     },
+     {
+      "libelle": "Strapping"
+     },
+     {
+      "libelle": "Bandage"
+     }
+    ]
+   },
+   {
+    "libelle": "Observations sur les traitements",
+    "type_code": "texte",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

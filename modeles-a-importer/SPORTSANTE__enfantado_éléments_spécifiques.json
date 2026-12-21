@@ -1,0 +1,110 @@
+{
+ "groupe": {
+  "parent_titre": "Enfant-ado (éléments spécifiques)",
+  "titre": "Sport & Santé (adulte et enfant-ado) – Enfant-ado (éléments spécifiques)",
+  "items": [
+   {
+    "libelle": "Addictions (enfant-ado)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Tabac"
+     },
+     {
+      "libelle": "Drogue"
+     },
+     {
+      "libelle": "Alcool"
+     },
+     {
+      "libelle": "Médicaments"
+     },
+     {
+      "libelle": "Jeux"
+     },
+     {
+      "libelle": "Écrans"
+     },
+     {
+      "libelle": "Sexe"
+     },
+     {
+      "libelle": "Compléments alimentaires (protéines)"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres problèmes de croissance",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Sever"
+     },
+     {
+      "libelle": "Osgood"
+     },
+     {
+      "libelle": "Maladie de Sinding-Larsen et Johansson"
+     },
+     {
+      "libelle": "Genu varum/valgum"
+     },
+     {
+      "libelle": "Hanche ostéochondrite - coxa valga/vara"
+     },
+     {
+      "libelle": "Inégalité de longueur des membres inférieurs"
+     }
+    ]
+   },
+   {
+    "libelle": "Éléments notoires (enfant-ado)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Asthme"
+     },
+     {
+      "libelle": "Asthme d'effort"
+     },
+     {
+      "libelle": "Sphère cardio-respiratoire"
+     },
+     {
+      "libelle": "Troubles sensoriels"
+     },
+     {
+      "libelle": "Hypoxie ou anoxie à la naissance"
+     },
+     {
+      "libelle": "Maladie rare avec handicap invisible"
+     },
+     {
+      "libelle": "Maladie rare avec handicap visible"
+     },
+     {
+      "libelle": "Troubles urinaires / anaux"
+     },
+     {
+      "libelle": "Troubles gynécologiques (règles douloureuses, endométriose)"
+     },
+     {
+      "libelle": "ALD"
+     },
+     {
+      "libelle": "Inactif ++"
+     }
+    ]
+   }
+  ]
+ }
+}

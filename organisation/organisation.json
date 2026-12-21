@@ -1,0 +1,503 @@
+{
+ "version": 1,
+ "source": "organisation inspirée (noms de catégories/bilans uniquement, aucun contenu ni illustration copiés)",
+ "categories": [
+  {
+   "id": "favoris",
+   "nom": "Favoris",
+   "description": "Vos modèles favoris (♥)",
+   "icone": "icones/favoris.svg",
+   "bilans": []
+  },
+  {
+   "id": "anatomie",
+   "nom": "Anatomie",
+   "description": "Par région : membres inférieurs, rachis, tête, membres supérieurs",
+   "icone": "icones/anatomie.svg",
+   "sous_categories": [
+    {
+     "nom": "Membres supérieurs",
+     "groupes": [
+      {
+       "nom": "Main",
+       "bilans": [
+        "Algodystrophie de la main",
+        "Arthrose digitale",
+        "Brûlure de la main",
+        "Cicatrice adhérente de la main",
+        "Doigt à ressaut",
+        "Entorse des doigts",
+        "Entorse du pouce",
+        "Fracture des phalanges",
+        "Fracture du métacarpe",
+        "Luxation interphalangienne",
+        "Lésion de la plaque palmaire",
+        "Maladie de Dupuytren",
+        "Séquelle post-traumatique de la main"
+       ]
+      },
+      {
+       "nom": "Épaule",
+       "bilans": [
+        "Arthrose acromio-claviculaire",
+        "Arthrose gléno-humérale",
+        "Bursite sous-acromiale",
+        "Capsulite rétractile",
+        "Conflit sous-acromial",
+        "Entorse acromio-claviculaire",
+        "Instabilité gléno-humérale",
+        "Luxation antérieure de l'épaule",
+        "Paralysie du nerf supra-scapulaire",
+        "Périarthrite scapulo-humérale",
+        "Rupture de la coiffe des rotateurs",
+        "Rupture transfixiante de la coiffe des rotateurs",
+        "Tendinopathie de la coiffe des rotateurs"
+       ]
+      },
+      {
+       "nom": "Bras / Coude",
+       "bilans": [
+        "Arthrose du coude",
+        "Bursite olécranienne",
+        "Compression du nerf radial",
+        "Compression du nerf ulnaire",
+        "Contracture musculaire de l'avant-bras",
+        "Déchirure musculaire du biceps brachial",
+        "Entorse du coude",
+        "Fracture de l'humérus",
+        "Fracture de la diaphyse humérale",
+        "Fracture de la tête radiale",
+        "Luxation du coude",
+        "Lésion du nerf radial au bras",
+        "Lésion musculaire du bras",
+        "Lésions ligamentaires du coude",
+        "Raideur articulaire du coude",
+        "Rupture du ligament collatéral ulnaire du pouce",
+        "Suivi post-chirurgical du coude",
+        "Syndrome du canal cubital",
+        "Séquelles de fracture du coude",
+        "Tendinopathie du biceps brachial",
+        "Tendinopathie du triceps brachial",
+        "Épicondylite",
+        "Épitrochléite"
+       ]
+      },
+      {
+       "nom": "Avant-bras / Poignet",
+       "bilans": [
+        "Arthrose du poignet",
+        "Arthrose trapézo-métacarpienne",
+        "Entorse du ligament triangulaire",
+        "Entorse du poignet",
+        "Fracture de l'ulna distal",
+        "Fracture du poignet",
+        "Fracture du radius distal",
+        "Instabilité du poignet",
+        "Luxation du poignet",
+        "Lésion du ligament scapho-lunaire",
+        "Syndrome du canal carpien",
+        "Syndrome du canal de Guyon",
+        "Tendinite de De Quervain",
+        "Tendinopathie des extenseurs du poignet",
+        "Tendinopathie des fléchisseurs du poignet"
+       ]
+      }
+     ],
+     "tuiles": [
+      "Épaule",
+      "Bras",
+      "Coude",
+      "Avant-bras",
+      "Poignet",
+      "Main",
+      "Doigts"
+     ]
+    },
+    {
+     "nom": "Rachis",
+     "groupes": [
+      {
+       "nom": "Cervical",
+       "bilans": [
+        "Arthrose cervicale",
+        "Cervicalgie commune",
+        "Cervicalgie posturale",
+        "Discopathie cervicale",
+        "Entorse cervicale",
+        "Instabilité cervicale",
+        "Névralgie cervico-brachiale",
+        "Radiculopathie cervicale",
+        "Syndrome de la charnière cervico-dorsale",
+        "Syndrome post-traumatique cervical",
+        "Torticolis"
+       ]
+      },
+      {
+       "nom": "Dorsal",
+       "bilans": [
+        "Arthrose dorsale",
+        "Contracture musculaire paravertébrale dorsale",
+        "Dorsalgie commune",
+        "Dorsalgie mécanique",
+        "Douleurs interscapulaires",
+        "Syndrome de Maigne",
+        "Syndrome de la charnière thoraco-lombaire",
+        "Syndrome facettaire dorsal",
+        "Tendinopathie des muscles paraspinaux dorsaux",
+        "Tensions myofasciales dorsales"
+       ]
+      },
+      {
+       "nom": "Lombaire",
+       "bilans": [
+        "Contracture musculaire lombaire",
+        "Discopathie dégénérative lombaire",
+        "Discopathie lombaire",
+        "Entorse lombaire",
+        "Hernie discale lombaire",
+        "Lombalgie commune",
+        "Lombocruralgie",
+        "Lombosciatique",
+        "Lumbago",
+        "Spondylodiscite mécanique",
+        "Spondylolisthésis lombaire",
+        "Syndrome du canal lombaire étroit",
+        "Syndrome facettaire lombaire"
+       ]
+      }
+     ],
+     "tuiles": [
+      "Cervical",
+      "Dorsal",
+      "Lombaire"
+     ]
+    },
+    {
+     "nom": "Membres inférieurs",
+     "groupes": [
+      {
+       "nom": "Cheville",
+       "bilans": [
+        "Arthrose de la cheville",
+        "Entorse latérale de la cheville",
+        "Entorse médiale de la cheville",
+        "Fracture malléolaire",
+        "Instabilité chronique de cheville",
+        "Séquelles de fracture de la cheville",
+        "Séquelles de luxation de la cheville",
+        "Tendinopathie d'Achille"
+       ]
+      },
+      {
+       "nom": "Pied",
+       "bilans": [
+        "Arthrose du pied",
+        "Fasciite plantaire",
+        "Fracture de fatigue du pied",
+        "Hallus rigidus",
+        "Hallux valgus",
+        "Pied creux",
+        "Pied plat",
+        "Syndrome de Morton"
+       ]
+      },
+      {
+       "nom": "Genou",
+       "bilans": [
+        "Bursite prépatellaire",
+        "Bursite rétrocalcanéenne",
+        "Entorse du genou",
+        "Gonalgie chronique",
+        "Gonarthrose",
+        "Instabilité rotulienne",
+        "Lésion de l'appareil extenseur",
+        "Lésion du ligament croisé antérieur (LCA)",
+        "Lésion du ligament latéral interne (LLI)",
+        "Lésion du ménisque externe",
+        "Lésion du ménisque interne",
+        "Prothèse totale du genou (PTG)",
+        "Prothèse unicompartimentale (PUC)",
+        "Syndrome d'hyperpression rotulienne externe",
+        "Syndrome de l'essuie-glace",
+        "Syndrome fémoro-patellaire",
+        "Tendinopathie de la patte d'oie",
+        "Tendinopathie rotulienne"
+       ]
+      },
+      {
+       "nom": "Hanche",
+       "bilans": [
+        "Contracture musculaire de la cuisse",
+        "Contusion musculaire de la cuisse",
+        "Coxarthrose",
+        "Déchirure musculaire des ischio-jambiers",
+        "Déchirure musculaire du quadriceps",
+        "Entorse de hanche",
+        "Fracture du col fémoral opérée",
+        "Luxation congénitale de hanche traitée",
+        "Ostéonécrose de la tête fémorale",
+        "Prothèse partielle de hanche",
+        "Prothèse totale de hanche",
+        "Pubalgie",
+        "Rupture partielle du muscle droit fémoral",
+        "Syndrome du piriforme",
+        "Tendinopathie des adducteurs",
+        "Tendinopathie des ischio-jambiers",
+        "Tendinopathie du moyen fessier",
+        "Tendinopathie du psoas-iliaque",
+        "Tendinopathie du quadriceps",
+        "Élongation musculaire de la cuisse"
+       ]
+      },
+      {
+       "nom": "Jambe",
+       "bilans": [
+        "Déchirure musculaire du mollet",
+        "Fracture de jambe",
+        "Périostite tibiale",
+        "Syndrome des loges",
+        "Tendinopathie des fibulaires",
+        "Tendinopathie du tibial postérieur"
+       ]
+      }
+     ],
+     "tuiles": [
+      "Hanche",
+      "Cuisse",
+      "Genou",
+      "Jambe",
+      "Cheville",
+      "Pied"
+     ]
+    },
+    {
+     "nom": "Autres",
+     "groupes": [
+      {
+       "nom": "Divers",
+       "bilans": [
+        "Tendinopathie des extenseurs",
+        "Tendinopathie des fléchisseurs"
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Tête",
+     "groupes": [
+      {
+       "nom": "Tête",
+       "bilans": [
+        "Traumatisme crânien"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "generaux",
+   "nom": "Bilans généraux",
+   "description": "Sport & Santé, prévention, bilans complets par segment",
+   "icone": "icones/generaux.svg",
+   "bilans": [
+    "Activité physique adaptée",
+    "Bilan prévention 18-25 ans",
+    "Bilan prévention 45-50 ans",
+    "Bilan prévention 60-65 ans",
+    "Bilan prévention 70-75 ans",
+    "Bilan Sport & Santé (adulte)",
+    "Bilan Sport & Santé (enfant/ado)",
+    "Libre",
+    "Membre inférieur complet",
+    "Membre supérieur complet",
+    "Rachis complet"
+   ]
+  },
+  {
+   "id": "geriatrie",
+   "nom": "Gériatrie",
+   "description": "Pathologies de la personne âgée",
+   "icone": "icones/geriatrie.svg",
+   "bilans": [
+    "Accident vasculaire cérébral",
+    "Arthrose des mains",
+    "Cervicalgie",
+    "Coxarthrose",
+    "Fracture de l'humérus",
+    "Fracture du col du fémur",
+    "Fracture du poignet",
+    "Fracture vertébrale ostéoporotique",
+    "Gonarthrose",
+    "Insuffisance cardiaque chronique",
+    "Lombalgie",
+    "Maladie de Parkinson",
+    "Polyarthrite rhumatoïde",
+    "Ostéoporose (prévention des fractures)",
+    "Syndrome de déconditionnement",
+    "Troubles de la marche / prévention des chutes"
+   ]
+  },
+  {
+   "id": "sport",
+   "nom": "Sport",
+   "description": "Sport & Santé, coureur à pied",
+   "icone": "icones/sport.svg",
+   "bilans": [
+    "Bilan Sport & Santé (adulte)",
+    "Bilan Sport & Santé (enfant/ado)",
+    "Coureur à pied"
+   ]
+  },
+  {
+   "id": "lymphoedeme",
+   "nom": "Lymphoedème",
+   "description": "Membre inférieur / supérieur",
+   "icone": "icones/lymphoedeme.svg",
+   "bilans": [
+    "Lymphoedème membre inférieur",
+    "Lymphoedème membre supérieur"
+   ]
+  },
+  {
+   "id": "respiratoire",
+   "nom": "Respiratoire",
+   "description": "Adulte, pédiatrie, pathologies",
+   "icone": "icones/respiratoire.svg",
+   "bilans": [
+    "Bronchiolite",
+    "Mucoviscidose",
+    "Pneumologie adulte",
+    "Respiratoire pédiatrique",
+    "Asthme",
+    "Asthme de l'enfant",
+    "Bronchite obstructive",
+    "BPCO",
+    "Maladies neuromusculaires (atteinte respiratoire)",
+    "Pathologies restrictives",
+    "Pneumopathie",
+    "Séquelles de Covid-19",
+    "Séquelles de chirurgie thoracique",
+    "Trachéobronchite",
+    "Troubles ventilatoires liés à l'obésité"
+   ]
+  },
+  {
+   "id": "urogyneco",
+   "nom": "Uro-gynécologie",
+   "description": "Rééducation périnéale, pelvi-périnéologie",
+   "icone": "icones/urogyneco.svg",
+   "bilans": [
+    "Rééducation périnéale",
+    "Uro-gynéco",
+    "Cicatrices périnéales douloureuses",
+    "Constipation fonctionnelle (plancher pelvien)",
+    "Douleurs pelviennes chroniques",
+    "Dyspareunie",
+    "Incontinence mixte",
+    "Incontinence urinaire d'effort",
+    "Prolapsus génital",
+    "Syndrome de la vessie hyperactive",
+    "Syndrome myofascial du plancher pelvien",
+    "Vaginisme"
+   ]
+  },
+  {
+   "id": "methodes",
+   "nom": "Méthodes",
+   "description": "McKenzie, thérapie manuelle, méthode Forestier",
+   "icone": "icones/methodes.svg",
+   "bilans": [
+    "Cervical McKenzie",
+    "Lombaire McKenzie",
+    "Thoracique McKenzie",
+    "Quadrant inférieur (thérapie manuelle)",
+    "Quadrant supérieur (thérapie manuelle)",
+    "Méthode Michèle Forestier"
+   ]
+  },
+  {
+   "id": "oncologie",
+   "nom": "Oncologie",
+   "description": "Cancer du sein, cancers spécifiques",
+   "icone": "icones/oncologie.svg",
+   "bilans": [
+    "Cancer du sein",
+    "Cancer spécifique"
+   ]
+  },
+  {
+   "id": "maxillo",
+   "nom": "Maxillo-facial",
+   "description": "Oro-facial, ATM, paralysie faciale",
+   "icone": "icones/maxillo.svg",
+   "bilans": [
+    "Maxillo-facial",
+    "Oro-facial (expert)",
+    "Paralysie faciale",
+    "Algies myofasciales du massif facial",
+    "Bruxisme",
+    "Douleurs oro-faciales chroniques",
+    "Dysfonction temporo-mandibulaire (DTM)",
+    "Névralgies faciales",
+    "Séquelles de chirurgie maxillo-faciale",
+    "Séquelles de fracture mandibulaire",
+    "Séquelles de fracture du maxillaire",
+    "Trismus",
+    "Troubles de la déglutition",
+    "Troubles de la mastication",
+    "Troubles posturaux de la mâchoire"
+   ]
+  },
+  {
+   "id": "neuro",
+   "nom": "Neurologie",
+   "description": "Central et périphérique",
+   "icone": "icones/neuro.svg",
+   "bilans": [
+    "AVC / Hémiplégie",
+    "Neuro centrale",
+    "Neuro périphérique",
+    "Parkinson",
+    "Sclérose en plaques (SEP)",
+    "Amyotrophie spinale infantile",
+    "Ataxie cérébelleuse",
+    "Charcot-Marie-Tooth",
+    "Méralgie paresthésique",
+    "Névralgie cervico-brachiale",
+    "Paralysie cérébrale",
+    "Paraplégie",
+    "Sciatique",
+    "SLA",
+    "Spina bifida",
+    "Guillain-Barré",
+    "Syndrome de Morton",
+    "Tétraplégie",
+    "Traumatisme crânien"
+   ]
+  },
+  {
+   "id": "vestibulaire",
+   "nom": "Vestibulaire",
+   "description": "Vertiges et équilibre",
+   "icone": "icones/vestibulaire.svg",
+   "bilans": [
+    "Vestibulaire",
+    "Déficit vestibulaire bilatéral",
+    "Déficit vestibulaire unilatéral",
+    "Maladie de Ménière",
+    "Migraine vestibulaire",
+    "Presbyvestibulie",
+    "Vertige persistant postural-perceptif (VPPP)",
+    "VPPB"
+   ]
+  },
+  {
+   "id": "perso",
+   "nom": "Mes modèles",
+   "description": "Vos modèles personnalisés (ex. Neuro Centrale)",
+   "icone": "icones/perso.svg",
+   "bilans": []
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Fugl-Meyer membre supérieur – sensibilité",
+  "items": [
+   {
+    "libelle": "Fugl-Meyer membre supérieur (FMA-UE) – sensibilité (/12)",
+    "type_code": "score",
+    "tags": "neuro,AVC,membre supérieur,sensibilité,Fugl-Meyer,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 12,
+     "description": "Volet sensibilité du Fugl-Meyer du membre supérieur : toucher léger (bras-avant-bras, paume) et sens de position (épaule, coude, poignet, interphalangienne du pouce). Chaque item de 0 à 2 ; total 0 à 12.\n\nCALCUL (automatique)\nSomme des 6 items.\n\nSources : Fugl-Meyer AR et al., Scand J Rehabil Med 1975;7:13-31 ; protocoles FMA-UE et FMA-LE, University of Gothenburg (gu.se/en/neuroscience-physiology/fugl-meyer-assessment), libres d'usage clinique ou de recherche non commercial avec citation de l'article original et de la page ; lien fourni par Gigi. Formulations raccourcies et paraphrasées ; se référer au protocole et au manuel officiels pour les consignes détaillées."
+    },
+    "questions": [
+     {
+      "libelle": "Toucher léger – bras et avant-bras",
+      "options": [
+       {
+        "libelle": "0 – Anesthésie",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Hypoesthésie ou dysesthésie",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Normal",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Toucher léger – paume de la main",
+      "options": [
+       {
+        "libelle": "0 – Anesthésie",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Hypoesthésie ou dysesthésie",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Normal",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Sens de position – épaule",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Petites altérations",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Normal",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Sens de position – coude",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Petites altérations",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Normal",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Sens de position – poignet",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Petites altérations",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Normal",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Sens de position – interphalangienne du pouce",
+      "options": [
+       {
+        "libelle": "0 – Absent",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Petites altérations",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Normal",
+        "points": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

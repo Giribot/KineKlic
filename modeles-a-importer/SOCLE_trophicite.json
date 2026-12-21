@@ -1,0 +1,55 @@
+{
+ "groupe": {
+  "parent_titre": "Trophicité",
+  "titre": "Socle – Trophicité",
+  "items": [
+   {
+    "libelle": "Signes trophiques",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Œdème"
+     },
+     {
+      "libelle": "Épanchement"
+     },
+     {
+      "libelle": "Hématome"
+     },
+     {
+      "libelle": "Chaleur"
+     },
+     {
+      "libelle": "Rougeur"
+     },
+     {
+      "libelle": "Lésion cutanée"
+     },
+     {
+      "libelle": "Cicatrice"
+     },
+     {
+      "libelle": "Trouble de sudation"
+     }
+    ]
+   },
+   {
+    "libelle": "Signe du godet",
+    "type_code": "ouinon",
+    "tags": "socle",
+    "bilateral": 1,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques trophicité",
+    "type_code": "texte",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

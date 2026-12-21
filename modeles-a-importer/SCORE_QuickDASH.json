@@ -1,0 +1,318 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "QuickDASH",
+  "items": [
+   {
+    "libelle": "QuickDASH (membre supérieur)",
+    "type_code": "score",
+    "tags": "membre supérieur,DASH,QuickDASH,score",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "pourcentage",
+     "formule": "moyenne : QuickDASH",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "QuickDASH : version courte (11 items) du questionnaire DASH, auto-évaluation des symptômes et de la fonction du membre supérieur (épaule, bras, main) sur les 7 derniers jours. Chaque item est coté de 1 à 5 (ici 0 à 4 points).\n\nCALCUL (automatique)\nScore = ((somme des items ÷ nombre d'items remplis) − 1) × 25, soit un score de 0 à 100. Le score ne se calcule pas si plus d'un item est manquant.\n\nINTERPRÉTATION\n0 = aucune incapacité ; 100 = incapacité maximale. Différence minimale cliniquement importante : environ 15 points.\nSource : Beaton DE et al., J Bone Joint Surg Am 2005;87:1038-46. Usage clinique libre ; une licence est demandée pour un usage commercial ou de recherche (Institute for Work & Health, Toronto)."
+    },
+    "questions": [
+     {
+      "libelle": "Dévisser un couvercle serré ou neuf",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Effectuer des tâches ménagères lourdes (sols, murs)",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Porter des sacs de provisions ou une mallette",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Se laver le dos",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Couper la nourriture avec un couteau",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Loisirs nécessitant de la force ou des chocs (bricolage, tennis, golf…)",
+      "options": [
+       {
+        "libelle": "Aucune difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Difficulté légère",
+        "points": 1
+       },
+       {
+        "libelle": "Difficulté moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Difficulté importante",
+        "points": 3
+       },
+       {
+        "libelle": "Impossible",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Gêne dans les relations avec famille, amis, voisins (7 derniers jours)",
+      "options": [
+       {
+        "libelle": "Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "Légèrement",
+        "points": 1
+       },
+       {
+        "libelle": "Moyennement",
+        "points": 2
+       },
+       {
+        "libelle": "Beaucoup",
+        "points": 3
+       },
+       {
+        "libelle": "Extrêmement",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Limitation dans le travail ou les activités habituelles",
+      "options": [
+       {
+        "libelle": "Pas du tout limité",
+        "points": 0
+       },
+       {
+        "libelle": "Légèrement limité",
+        "points": 1
+       },
+       {
+        "libelle": "Moyennement limité",
+        "points": 2
+       },
+       {
+        "libelle": "Très limité",
+        "points": 3
+       },
+       {
+        "libelle": "Incapable",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur de l'épaule, du bras ou de la main",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Légère",
+        "points": 1
+       },
+       {
+        "libelle": "Moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Picotements ou fourmillements douloureux",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Légère",
+        "points": 1
+       },
+       {
+        "libelle": "Moyenne",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Sommeil perturbé par la douleur de l'épaule",
+      "options": [
+       {
+        "libelle": "Pas du tout perturbé",
+        "points": 0
+       },
+       {
+        "libelle": "Un peu perturbé",
+        "points": 1
+       },
+       {
+        "libelle": "Moyennement perturbé",
+        "points": 2
+       },
+       {
+        "libelle": "Très perturbé",
+        "points": 3
+       },
+       {
+        "libelle": "Tellement perturbé que je ne peux pas dormir",
+        "points": 4
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "QuickDASH",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

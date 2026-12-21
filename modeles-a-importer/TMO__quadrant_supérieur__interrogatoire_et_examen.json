@@ -1,0 +1,308 @@
+{
+ "groupe": {
+  "parent_titre": "Quadrant supérieur – interrogatoire et examen",
+  "titre": "Quadrants TMO (inférieur / supérieur) – Quadrant supérieur – interrogatoire et examen",
+  "items": [
+   {
+    "libelle": "Sévérité (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mineure"
+     },
+     {
+      "libelle": "Modérée"
+     },
+     {
+      "libelle": "Majeure"
+     }
+    ]
+   },
+   {
+    "libelle": "Irritabilité (TMO sup.)",
+    "type_code": "regle",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "valeur_min": 0.0,
+     "valeur_max": 10.0,
+     "pas": 1.0,
+     "unite": ""
+    }
+   },
+   {
+    "libelle": "Nature (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mécanique"
+     },
+     {
+      "libelle": "Inflammatoire"
+     }
+    ]
+   },
+   {
+    "libelle": "Symptômes associés (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Faiblesse des membres supérieurs"
+     },
+     {
+      "libelle": "Faiblesse des membres inférieurs"
+     },
+     {
+      "libelle": "Fourmillements"
+     },
+     {
+      "libelle": "Céphalées"
+     },
+     {
+      "libelle": "Sensation d'engourdissement"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (interrogatoire TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Statique rachidienne sagittale (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Hypercyphose dorsale"
+     },
+     {
+      "libelle": "Cyphose dorsolombaire"
+     },
+     {
+      "libelle": "Hyperlordose lombaire"
+     },
+     {
+      "libelle": "Dos plat"
+     },
+     {
+      "libelle": "Inversion des courbures"
+     },
+     {
+      "libelle": "Insuffisance de courbure et dos plat"
+     },
+     {
+      "libelle": "Insuffisance de courbure et dos creux"
+     }
+    ]
+   },
+   {
+    "libelle": "Statique rachidienne frontale (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Scoliose"
+     },
+     {
+      "libelle": "Courbure unique"
+     },
+     {
+      "libelle": "Double courbure"
+     },
+     {
+      "libelle": "Triple courbure"
+     },
+     {
+      "libelle": "Bassin oblique cause haute"
+     },
+     {
+      "libelle": "Bassin oblique cause basse"
+     },
+     {
+      "libelle": "Bassin oblique mixte"
+     }
+    ]
+   },
+   {
+    "libelle": "Posture debout (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Dos plat"
+     },
+     {
+      "libelle": "Hypercyphose thoracique"
+     },
+     {
+      "libelle": "Ragus antérieur"
+     },
+     {
+      "libelle": "Sway back"
+     },
+     {
+      "libelle": "Chest gripper"
+     },
+     {
+      "libelle": "Butt gripper"
+     }
+    ]
+   },
+   {
+    "libelle": "Flexion debout (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Arrêt prématuré (EIPS G en avant)"
+     },
+     {
+      "libelle": "Arrêt prématuré (EIPS D en avant)"
+     }
+    ]
+   },
+   {
+    "libelle": "Extension debout (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Normale"
+     },
+     {
+      "libelle": "Arrêt prématuré (EIPS G en avant)"
+     },
+     {
+      "libelle": "Arrêt prématuré (EIPS D en avant)"
+     }
+    ]
+   },
+   {
+    "libelle": "Déviation latérale (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Droite"
+     }
+    ]
+   },
+   {
+    "libelle": "Posture / attitude antalgique (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Élévation de l'épaule"
+     },
+     {
+      "libelle": "Abaissement de l'épaule"
+     },
+     {
+      "libelle": "Rétropulsion de l'épaule"
+     },
+     {
+      "libelle": "Antéropulsion de l'épaule"
+     }
+    ]
+   },
+   {
+    "libelle": "Rythme scapulo-huméral (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Bascule en flexion normale"
+     },
+     {
+      "libelle": "Bascule en flexion précoce"
+     },
+     {
+      "libelle": "Aucune bascule en flexion"
+     },
+     {
+      "libelle": "Bascule en extension normale"
+     },
+     {
+      "libelle": "Bascule en extension précoce"
+     },
+     {
+      "libelle": "Aucune bascule en extension"
+     }
+    ]
+   },
+   {
+    "libelle": "Décentrage (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antérieur"
+     },
+     {
+      "libelle": "Supérieur"
+     },
+     {
+      "libelle": "Acromio-claviculaire"
+     },
+     {
+      "libelle": "Sterno-claviculaire"
+     },
+     {
+      "libelle": "Spin"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (examen TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

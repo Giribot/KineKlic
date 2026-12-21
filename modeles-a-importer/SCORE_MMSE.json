@@ -1,0 +1,476 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "MMSE (GRECO)",
+  "items": [
+   {
+    "libelle": "MMSE – Mini Mental State Examination, version GRECO (/30)",
+    "type_code": "score",
+    "tags": "gériatrie,cognition,démence,MMSE,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 30,
+     "description": "Mini Mental State Examination (Folstein 1975), version consensuelle du GRECO : repérage global des troubles cognitifs. 30 items cotés 1 point (réussi) ou 0 (échec).\n\nCOMMENT REMPLIR\nPasser l'examen selon les consignes du document GRECO. Orientation /10, apprentissage /3, attention et calcul /5, rappel /3, langage /8, praxies constructives /1. Pour l'attention, compter les soustractions successives (ou, si meilleur, l'épellation de MONDE à l'envers). Les libellés ci-dessous sont des paraphrases : le test lui-même est protégé par licence, utiliser la version officielle pour le passer.\n\nCALCUL (automatique)\nTotal sur 30, avec sous-totaux par domaine.\n\nINTERPRÉTATION (repères usuels, non issus du document source)\nUn score inférieur à 24 évoque une altération cognitive ; les seuils dépendent de l'âge et du niveau d'études, et le MMSE ne pose pas à lui seul un diagnostic.\nSource : Folstein MF et al., J Psychiatr Res 1975;12:189-98 ; version GRECO, Kalafat M et al., Rev Neuropsychol 2003."
+    },
+    "questions": [
+     {
+      "libelle": "Orientation – année",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Orientation – saison",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Orientation – mois",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Orientation – jour du mois",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Orientation – jour de la semaine",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Lieu – nom de l'établissement",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Lieu – ville",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Lieu – département",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Lieu – région",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Lieu – étage",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Apprentissage – mot 1 répété (cigare, fleur ou clé ou tulipe, porte : une série au choix)",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Apprentissage – mot 2 répété",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Apprentissage – mot 3 répété",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Attention – 100 moins 7 : 93",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Attention – 86",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Attention – 79",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Attention – 72",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Attention – 65",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Rappel – mot 1",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Rappel – mot 2",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Rappel – mot 3",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Langage – nomme un crayon",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Langage – nomme une montre",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Langage – répète la phrase « pas de mais, de si, ni de et »",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Langage – prend la feuille de la main droite",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Langage – plie la feuille en deux",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Langage – jette la feuille par terre",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Langage – lit et exécute « fermez les yeux »",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Langage – écrit une phrase entière",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Praxies constructives – recopie le dessin",
+      "options": [
+       {
+        "libelle": "Échec",
+        "points": 0
+       },
+       {
+        "libelle": "Réussi",
+        "points": 1
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Orientation /10",
+      "questions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     },
+     {
+      "libelle": "Apprentissage /3",
+      "questions": [
+       10,
+       11,
+       12
+      ]
+     },
+     {
+      "libelle": "Attention et calcul /5",
+      "questions": [
+       13,
+       14,
+       15,
+       16,
+       17
+      ]
+     },
+     {
+      "libelle": "Rappel /3",
+      "questions": [
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "libelle": "Langage /8",
+      "questions": [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28
+      ]
+     },
+     {
+      "libelle": "Praxies /1",
+      "questions": [
+       29
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

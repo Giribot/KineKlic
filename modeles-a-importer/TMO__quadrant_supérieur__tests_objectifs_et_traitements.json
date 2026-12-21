@@ -1,0 +1,385 @@
+{
+ "groupe": {
+  "parent_titre": "Quadrant supérieur – tests, objectifs et traitements",
+  "titre": "Quadrants TMO (inférieur / supérieur) – Quadrant supérieur – tests, objectifs et traitements",
+  "items": [
+   {
+    "libelle": "Rupture du rythme (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Tests de conflit – réalisé et positif (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Neer"
+     },
+     {
+      "libelle": "Hawkins"
+     },
+     {
+      "libelle": "Gerber"
+     },
+     {
+      "libelle": "Yocum"
+     },
+     {
+      "libelle": "Cross arm"
+     },
+     {
+      "libelle": "Test de l'armé"
+     }
+    ]
+   },
+   {
+    "libelle": "Tests de la coiffe – réalisé et positif (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Jobe"
+     },
+     {
+      "libelle": "Patte"
+     },
+     {
+      "libelle": "Lift-off test"
+     },
+     {
+      "libelle": "Palm-up test"
+     },
+     {
+      "libelle": "Belly-press test"
+     },
+     {
+      "libelle": "Gerber"
+     },
+     {
+      "libelle": "Signe du clairon"
+     }
+    ]
+   },
+   {
+    "libelle": "Test de la manivelle (Crank test) (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positif"
+     },
+     {
+      "libelle": "Négatif"
+     }
+    ]
+   },
+   {
+    "libelle": "Manœuvre de Leclerc (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Positive"
+     },
+     {
+      "libelle": "Négative"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (tests épaule TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Tests du canal carpien (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Test de Phalen"
+     },
+     {
+      "libelle": "Test de Tinel (nerf médian)"
+     },
+     {
+      "libelle": "Test de Thomas"
+     },
+     {
+      "libelle": "Test du garrot (Gilliatt et Wilson)"
+     },
+     {
+      "libelle": "Test de Koppel"
+     }
+    ]
+   },
+   {
+    "libelle": "Tests spécifiques du poignet (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Signe de Tinel (nerf ulnaire)"
+     },
+     {
+      "libelle": "Test de Finkelstein (ténosynovite de De Quervain)"
+     },
+     {
+      "libelle": "Test d'Allen (Hammer syndrome)"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (tests poignet TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Perturbation activités de vie quotidienne (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation activités sportives (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation activités professionnelles (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Oui"
+     },
+     {
+      "libelle": "Non"
+     }
+    ]
+   },
+   {
+    "libelle": "Activités impossibles (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Travail"
+     },
+     {
+      "libelle": "Sport"
+     },
+     {
+      "libelle": "Loisirs"
+     },
+     {
+      "libelle": "Conduite"
+     },
+     {
+      "libelle": "Monter et descendre des escaliers"
+     },
+     {
+      "libelle": "Marcher en pente et en descente"
+     },
+     {
+      "libelle": "Marcher en terrain inégal"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (vie quotidienne TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Objectifs structurels (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Stimuler la fonction sensitive"
+     },
+     {
+      "libelle": "Préserver la force musculaire"
+     },
+     {
+      "libelle": "Lutter contre la raideur articulaire"
+     },
+     {
+      "libelle": "Lutter contre la raideur musculaire"
+     },
+     {
+      "libelle": "Préserver l'équilibre"
+     },
+     {
+      "libelle": "Lutter contre la spasticité"
+     },
+     {
+      "libelle": "Préserver la proprioception"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs fonctionnels (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Préserver la fonction motrice"
+     },
+     {
+      "libelle": "Récupérer la marche"
+     },
+     {
+      "libelle": "Retrouver la préhension"
+     },
+     {
+      "libelle": "Lutter contre la perte d'autonomie"
+     },
+     {
+      "libelle": "Permettre l'habillage"
+     },
+     {
+      "libelle": "Permettre l'alimentation"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs (TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Techniques de base (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Massage"
+     },
+     {
+      "libelle": "Physiothérapie"
+     },
+     {
+      "libelle": "Techniques mobilisatrices"
+     },
+     {
+      "libelle": "Renforcement musculaire"
+     },
+     {
+      "libelle": "Extensibilité musculaire"
+     },
+     {
+      "libelle": "Travail fonctionnel"
+     },
+     {
+      "libelle": "Rééducation neuro-musculaire"
+     },
+     {
+      "libelle": "Rééducation proprioceptive"
+     },
+     {
+      "libelle": "Éducation et conseils"
+     }
+    ]
+   },
+   {
+    "libelle": "Massages (TMO sup.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgique"
+     },
+     {
+      "libelle": "Décontracturant"
+     },
+     {
+      "libelle": "Circulatoire"
+     },
+     {
+      "libelle": "Défibrosant"
+     },
+     {
+      "libelle": "Transverse profond"
+     },
+     {
+      "libelle": "Palper-rouler"
+     },
+     {
+      "libelle": "DLM"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres traitements (TMO sup.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

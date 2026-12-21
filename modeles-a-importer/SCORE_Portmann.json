@@ -1,0 +1,167 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Classification de Portmann",
+  "items": [
+   {
+    "libelle": "Classification de Portmann – testing musculaire de la face (/20)",
+    "type_code": "score",
+    "tags": "neuro,maxillo-facial,paralysie faciale,Portmann,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 20,
+     "description": "Classification de Portmann : testing musculaire de la face en 7 zones aboutissant à un score sur 20. Plus le résultat est faible, plus l'atteinte est grave (0 = pire, 20 = meilleur).\n\nCOMMENT REMPIR\nSix muscles testés (frontal, orbiculaire de l'orbite, risorius, zygomatique, orbiculaire de la bouche, mentonnier) : 0 aucune contraction, 1 ébauche, 2 contraction ample mais sans force, 3 contraction normale. Mouvements demandés : frontal (hausser les sourcils), orbiculaire de l'orbite (fermer les yeux doucement puis fortement), risorius (tirer la commissure en arrière), zygomatique (sourire en montrant les dents), orbiculaire de la bouche (siffler, faire la moue, gonfler les joues), mentonnier (plisser la peau du menton, avancer la lèvre inférieure). Cotation : 0 aucune contraction, 1 ébauche (faible ou asymétrique), 2 mouvement incomplet mais fonctionnel, 3 normal et symétrique. Septième zone : tonus de repos (0 hypotonie majeure avec effacement des traits, 1 asymétrie modérée, 2 symétrie normale).\n\nCALCUL (automatique)\nSomme : 6 × 3 + 2 = 20 au maximum.\n\nINTERPRÉTATION\nPas de seuil publié retenu. À utiliser en suivi évolutif.\nSources : liste des 7 zones et description (score sur 20) issues de la description. La structure (6 muscles de 0 à 3 + tonus de 0 à 2 = 20) est confirmée par un texte descriptif fourni par Gigi, mais pas par la publication originale. Complément usuel : House-Brackmann au bilan initial, Sunnybrook pour les séquelles (syncinésies)."
+    },
+    "questions": [
+     {
+      "libelle": "Frontal",
+      "options": [
+       {
+        "libelle": "Aucune contraction",
+        "points": 0
+       },
+       {
+        "libelle": "Ébauche de contraction",
+        "points": 1
+       },
+       {
+        "libelle": "Contraction ample mais sans force",
+        "points": 2
+       },
+       {
+        "libelle": "Contraction normale",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Orbiculaire de l'orbite",
+      "options": [
+       {
+        "libelle": "Aucune contraction",
+        "points": 0
+       },
+       {
+        "libelle": "Ébauche de contraction",
+        "points": 1
+       },
+       {
+        "libelle": "Contraction ample mais sans force",
+        "points": 2
+       },
+       {
+        "libelle": "Contraction normale",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Risorius",
+      "options": [
+       {
+        "libelle": "Aucune contraction",
+        "points": 0
+       },
+       {
+        "libelle": "Ébauche de contraction",
+        "points": 1
+       },
+       {
+        "libelle": "Contraction ample mais sans force",
+        "points": 2
+       },
+       {
+        "libelle": "Contraction normale",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Zygomatique",
+      "options": [
+       {
+        "libelle": "Aucune contraction",
+        "points": 0
+       },
+       {
+        "libelle": "Ébauche de contraction",
+        "points": 1
+       },
+       {
+        "libelle": "Contraction ample mais sans force",
+        "points": 2
+       },
+       {
+        "libelle": "Contraction normale",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Orbiculaire de la bouche",
+      "options": [
+       {
+        "libelle": "Aucune contraction",
+        "points": 0
+       },
+       {
+        "libelle": "Ébauche de contraction",
+        "points": 1
+       },
+       {
+        "libelle": "Contraction ample mais sans force",
+        "points": 2
+       },
+       {
+        "libelle": "Contraction normale",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Mentonnier",
+      "options": [
+       {
+        "libelle": "Aucune contraction",
+        "points": 0
+       },
+       {
+        "libelle": "Ébauche de contraction",
+        "points": 1
+       },
+       {
+        "libelle": "Contraction ample mais sans force",
+        "points": 2
+       },
+       {
+        "libelle": "Contraction normale",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Tonus au repos",
+      "options": [
+       {
+        "libelle": "Aucun",
+        "points": 0
+       },
+       {
+        "libelle": "Partiel",
+        "points": 1
+       },
+       {
+        "libelle": "Normal",
+        "points": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

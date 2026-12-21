@@ -1,0 +1,85 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Membres inférieurs – Genou",
+  "titre": "Testing musculaire complet – Membres inférieurs – Genou",
+  "items": [
+   {
+    "libelle": "Droit fémoral",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,genou",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpine iliaque antéro-inférieure et sourcil cotyloïdien → base de la patella et tubérosité tibiale. Nerf fémoral (L2-L4).\n\nCINÉSIOLOGIE\nExtension du genou et flexion de la hanche (muscle bi-articulaire).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, genou fléchi à 90° au bord de la table, mains sur la table, tronc légèrement incliné en arrière (hanche étendue à 20° pour mettre le droit fémoral en position de force). Il tend le genou jusqu'à 20° de flexion (pas d'hyperextension). Résistance : sur la face antérieure de la jambe, au-dessus de la cheville, vers la flexion. Éviter l'inclinaison du tronc en arrière.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, membre soutenu par l'examinateur : extension du genou gravité éliminée, hanche fléchie.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre du muscle, face antérieure de la cuisse, sous l'épine iliaque antéro-inférieure).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Vaste médial (quadriceps)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,genou",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nLigne intertrochantérique, ligne âpre (lèvre médiale) → base de la patella côté médial. Nerf fémoral (L2-L4).\n\nCINÉSIOLOGIE\nExtension du genou ; stabilise la patella (vaste médial oblique). Seul à être actif dans les derniers degrés d'extension.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nMême test que le droit fémoral : extension du genou en fin de course. Contrôler la contraction du vaste médial, souvent déficitaire après un traumatisme ou une chirurgie du genou. Résistance : sur la jambe, au-dessus de la cheville.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral : extension du genou gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le ventre du muscle, face médiale de la cuisse, au-dessus de la patella).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Vastes latéral et intermédiaire (quadriceps)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,genou",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFace antérieure et latérale du fémur (grand trochanter, ligne âpre) → base de la patella et tubérosité tibiale. Nerf fémoral (L2-L4).\n\nCINÉSIOLOGIE\nExtension du genou ; le vaste intermédiaire est le plus profond et le plus puissant de l'appareil extenseur.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nMême test que le droit fémoral (extension du genou en position assise). Résistance : sur la jambe, au-dessus de la cheville, vers la flexion. Éviter l'extension du genou en rotation latérale du pied (substitution des vastes).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral : extension du genou gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le vaste latéral, face latérale de la cuisse).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Biceps fémoral (ischio-jambiers latéraux)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,genou",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nChef long : tubérosité ischiatique ; chef court : ligne âpre → tête de la fibula. Nerf tibial (chef long, L5-S2) et nerf fibulaire commun (chef court, L5-S2).\n\nCINÉSIOLOGIE\nFlexion du genou avec rotation latérale ; chef long : extension de la hanche.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, genou fléchi à 45° (ou 70°), jambe en rotation latérale légère. Il fléchit le genou. Résistance : sur la jambe au-dessus de la cheville, vers l'extension du genou. Éviter la flexion de la hanche (relever des fesses) et la flexion plantaire du pied.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, membre soutenu : flexion du genou gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à la face postéro-latérale du genou, vers la tête de la fibula).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Semi-tendineux (ischio-jambiers médiaux)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,genou",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTubérosité ischiatique → face médiale du tibia proximal (patte d'oie). Nerf tibial (L5-S2).\n\nCINÉSIOLOGIE\nFlexion du genou avec rotation médiale ; extension de la hanche.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nMême position que le biceps fémoral, jambe en rotation médiale légère. Résistance : sur la jambe, au-dessus de la cheville, vers l'extension. Éviter la rotation latérale de la hanche.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, membre soutenu : flexion du genou gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon cordiforme à la face médiale du creux poplité).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Semi-membraneux (ischio-jambiers médiaux)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,genou",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTubérosité ischiatique → face postérieure du condyle médial du tibia (tendon récurrent). Nerf tibial (L5-S2).\n\nCINÉSIOLOGIE\nFlexion du genou avec rotation médiale ; extension de la hanche ; tension de la capsule postérieure.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nMême test que le semi-tendineux. Palper le tendon plus profond et plus large à la face médiale, sous le semi-tendineux.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral : flexion du genou gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon large à la face médiale du creux poplité, sous le semi-tendineux).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Poplité",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres inférieurs,genou",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nCondyle latéral du fémur → face postérieure du tibia proximal. Nerf tibial (L4-S1).\n\nCINÉSIOLOGIE\nRotation médiale du tibia (« déverrouille » le genou) ; flexion initiale du genou.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, genou fléchi à 90°. Il fait une rotation médiale du tibia (pointe du pied vers l'intérieur). Résistance : sur le pied/la cheville vers la rotation latérale. Cotation indicative : test non spécifique.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, jambe soutenue : rotation médiale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : peu palpable (profond) ; sous le gastrocnémien dans le creux poplité).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Genou",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

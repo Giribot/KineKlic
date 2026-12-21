@@ -1,0 +1,173 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "UDI-6",
+  "items": [
+   {
+    "libelle": "UDI-6 – gêne liée aux symptômes urogénitaux (/18)",
+    "type_code": "score",
+    "tags": "périnéal,incontinence,symptômes urinaires,UDI-6,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 18,
+     "description": "Urogenital Distress Inventory, forme courte (UDI-6, Uebersax et al.) : 6 symptômes, chacun coté selon la gêne ressentie de 0 (pas du tout) à 3 (beaucoup).\n\nCALCUL (automatique)\nSomme des 6 items (0 à 18), avec sous-totaux : symptômes irritatifs (items 1-2), d'effort (3-4), obstructifs ou douloureux (5-6). Plus le score est élevé, plus la gêne est importante. Pas de seuil dans la source.\n\nSource : ANAES, Prise en charge de l'incontinence urinaire de la femme en médecine générale, argumentaire, mai 2003, annexes (PDF fourni par Gigi). Formulations paraphrasées."
+    },
+    "questions": [
+     {
+      "libelle": "Mictions fréquentes",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Fuites liées à un besoin urgent",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Fuites liées à l'effort physique, à la toux ou à l'éternuement",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Petites fuites (gouttes)",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté à vider la vessie",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur ou gêne dans le bas-ventre ou la région génitale",
+      "options": [
+       {
+        "libelle": "0 – Pas du tout",
+        "points": 0
+       },
+       {
+        "libelle": "1 – Un peu",
+        "points": 1
+       },
+       {
+        "libelle": "2 – Modérément",
+        "points": 2
+       },
+       {
+        "libelle": "3 – Beaucoup",
+        "points": 3
+       }
+      ]
+     }
+    ],
+    "sous_totaux": [
+     {
+      "libelle": "Irritatifs (1-2)",
+      "questions": [
+       0,
+       1
+      ]
+     },
+     {
+      "libelle": "Effort (3-4)",
+      "questions": [
+       2,
+       3
+      ]
+     },
+     {
+      "libelle": "Obstructifs / douleur (5-6)",
+      "questions": [
+       4,
+       5
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

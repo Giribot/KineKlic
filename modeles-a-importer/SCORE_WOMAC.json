@@ -1,0 +1,624 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "WOMAC",
+  "items": [
+   {
+    "libelle": "WOMAC – arthrose du genou et de la hanche",
+    "type_code": "score",
+    "tags": "genou,hanche,WOMAC,arthrose,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 96,
+     "description": "WOMAC (Western Ontario and McMaster Universities Osteoarthritis Index), version Likert : 24 questions sur les 48 dernières heures, douleur (5), raideur (2), fonction (17), cotées de 0 à 4.\n\nCOMMENT REMPLIR\nLe patient répond seul, pour l'articulation étudiée.\n\nCALCUL (automatique)\nTotal = somme des 24 items (0 à 96). Sous-scores à relire dans les sections : douleur /20, raideur /8, fonction /68. Pour un pourcentage : total × 100 / 96. Plus le score est élevé, plus l'atteinte est importante.\n\nINTERPRÉTATION\nPas de seuils universels ; suivre l'évolution chez le même patient.\nSource : Bellamy N et al. J Rheumatol 1988;15:1833-40 (licence : usage clinique libre, usage en recherche soumis à l'autorisation des auteurs). Formulations paraphrasées."
+    },
+    "questions": [
+     {
+      "libelle": "Douleur – Marche sur terrain plat",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Forte",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur – Montée ou descente d'escaliers",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Forte",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur – Nuit, au lit",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Forte",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur – Position assise ou allongée",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Forte",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur – Station debout",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Forte",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Raideur – Raideur au réveil",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Forte",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Raideur – Raideur plus tard dans la journée",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Forte",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Descendre les escaliers",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Monter les escaliers",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Se lever d'un siège",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Rester debout",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Se pencher vers le sol",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Marcher sur terrain plat",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Monter ou descendre d'une voiture",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Faire ses courses",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Enfiler des chaussettes",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Se lever du lit",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Retirer ses chaussettes",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Rester allongé au lit",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Entrer ou sortir de la baignoire",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Rester assis",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – S'asseoir ou se lever des toilettes",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Gros travaux ménagers",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Difficulté – Travaux ménagers légers",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Faible",
+        "points": 1
+       },
+       {
+        "libelle": "Modérée",
+        "points": 2
+       },
+       {
+        "libelle": "Importante",
+        "points": 3
+       },
+       {
+        "libelle": "Extrême",
+        "points": 4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

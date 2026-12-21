@@ -1,0 +1,100 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Score de Wang",
+  "items": [
+   {
+    "libelle": "Score de Wang – sévérité de la bronchiolite du nourrisson (/12)",
+    "type_code": "score",
+    "tags": "respiratoire,pédiatrie,bronchiolite,Wang,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 12,
+     "description": "Score de Wang (Wang Bronchiolitis Severity Score) : évaluation clinique rapide et reproductible de l'état respiratoire d'un nourrisson atteint de bronchiolite, avant ou après la kinésithérapie respiratoire. 4 critères, total de 0 (meilleur) à 12 (pire).\n\nCOMMENT REMPLIR\nUne réponse par critère : fréquence respiratoire (0 à 3), wheezing (0 à 3), tirage (0 à 3), état général (0 ou 3 seulement).\n\nCALCUL (automatique)\nSomme des 4 critères (0 à 12).\n\nINTERPRÉTATION (repères)\nScore < 4 : bronchiolite bénigne, pas de kinésithérapie respiratoire, simple surveillance. Score de 4 à 9 : bronchiolite modérée, kinésithérapie indiquée. Score > 9 : bronchiolite sévère, kinésithérapie à discuter (peut être néfaste). Les seuils varient selon les publications.\nSources : Wang EE et al., Pediatr Pulmonol 1992 (grille cotée vérifiée dans plusieurs publications) ; critères et interprétation issus de la description."
+    },
+    "questions": [
+     {
+      "libelle": "Fréquence respiratoire",
+      "options": [
+       {
+        "libelle": "< 30 / minute",
+        "points": 0
+       },
+       {
+        "libelle": "31 à 45 / minute",
+        "points": 1
+       },
+       {
+        "libelle": "46 à 60 / minute",
+        "points": 2
+       },
+       {
+        "libelle": "> 60 / minute",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Wheezing",
+      "options": [
+       {
+        "libelle": "Aucun",
+        "points": 0
+       },
+       {
+        "libelle": "Audible en fin d'expiration ou à l'auscultation",
+        "points": 1
+       },
+       {
+        "libelle": "Audible sur toute l'expiration ou sans stéthoscope",
+        "points": 2
+       },
+       {
+        "libelle": "Audible à l'inspiration et à l'expiration sans stéthoscope",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "Tirage",
+      "options": [
+       {
+        "libelle": "Aucun",
+        "points": 0
+       },
+       {
+        "libelle": "Intercostal seulement",
+        "points": 1
+       },
+       {
+        "libelle": "Sus-sternal ou xiphoïdien",
+        "points": 2
+       },
+       {
+        "libelle": "Sévère avec battement des ailes du nez",
+        "points": 3
+       }
+      ]
+     },
+     {
+      "libelle": "État général",
+      "options": [
+       {
+        "libelle": "Normal",
+        "points": 0
+       },
+       {
+        "libelle": "Instable, léthargique, difficultés alimentaires",
+        "points": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

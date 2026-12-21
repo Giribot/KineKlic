@@ -1,0 +1,149 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Jorge-Wexner",
+  "items": [
+   {
+    "libelle": "Jorge-Wexner – incontinence anale",
+    "type_code": "score",
+    "tags": "périnée,incontinence,Wexner,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 20,
+     "description": "Score de Jorge-Wexner (Cleveland Clinic) : sévérité de l'incontinence anale, 5 items cotés de 0 à 4.\n\nCOMMENT REMPLIR\nLe patient indique la fréquence des fuites de selles solides, liquides, de gaz, le port de protection et le retentissement sur le mode de vie.\n\nCALCUL (automatique)\nSomme (0 = continence parfaite, 20 = incontinence complète).\n\nINTERPRÉTATION\nPlus le score est élevé, plus l'incontinence est sévère ; pas de seuil officiel (≥ 9 souvent retenu comme incontinence significative).\nSource : Jorge JM, Wexner SD. Dis Colon Rectum 1993;36:77-97."
+    },
+    "questions": [
+     {
+      "libelle": "Selles solides",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement (moins d'1 fois/mois)",
+        "points": 1
+       },
+       {
+        "libelle": "Parfois (moins d'1 fois/semaine)",
+        "points": 2
+       },
+       {
+        "libelle": "Souvent (au moins 1 fois/semaine)",
+        "points": 3
+       },
+       {
+        "libelle": "Toujours (au moins 1 fois/jour)",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Selles liquides",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement (moins d'1 fois/mois)",
+        "points": 1
+       },
+       {
+        "libelle": "Parfois (moins d'1 fois/semaine)",
+        "points": 2
+       },
+       {
+        "libelle": "Souvent (au moins 1 fois/semaine)",
+        "points": 3
+       },
+       {
+        "libelle": "Toujours (au moins 1 fois/jour)",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Gaz",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement (moins d'1 fois/mois)",
+        "points": 1
+       },
+       {
+        "libelle": "Parfois (moins d'1 fois/semaine)",
+        "points": 2
+       },
+       {
+        "libelle": "Souvent (au moins 1 fois/semaine)",
+        "points": 3
+       },
+       {
+        "libelle": "Toujours (au moins 1 fois/jour)",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Port de protection",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement (moins d'1 fois/mois)",
+        "points": 1
+       },
+       {
+        "libelle": "Parfois (moins d'1 fois/semaine)",
+        "points": 2
+       },
+       {
+        "libelle": "Souvent (au moins 1 fois/semaine)",
+        "points": 3
+       },
+       {
+        "libelle": "Toujours (au moins 1 fois/jour)",
+        "points": 4
+       }
+      ]
+     },
+     {
+      "libelle": "Modification du mode de vie",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 0
+       },
+       {
+        "libelle": "Rarement (moins d'1 fois/mois)",
+        "points": 1
+       },
+       {
+        "libelle": "Parfois (moins d'1 fois/semaine)",
+        "points": 2
+       },
+       {
+        "libelle": "Souvent (au moins 1 fois/semaine)",
+        "points": 3
+       },
+       {
+        "libelle": "Toujours (au moins 1 fois/jour)",
+        "points": 4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

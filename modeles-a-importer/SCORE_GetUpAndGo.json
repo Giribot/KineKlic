@@ -1,0 +1,49 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Get up and go",
+  "items": [
+   {
+    "libelle": "Get up and go test (cotation 1 à 5)",
+    "type_code": "score",
+    "tags": "gériatrie,équilibre,chute,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 1,
+     "score_max": 5,
+     "description": "Get up and go (version cotée 1 à 5, HAS) : le patient se lève d'un siège avec accoudoirs (hauteur 46 cm), marche 3 mètres à vitesse confortable, fait demi-tour, revient s'asseoir. Un essai d'entraînement est possible.\n\nCOMMENT REMPLIR\nCoter l'ensemble de l'épreuve selon l'instabilité observée.\n\nCALCUL (automatique)\nGrade de 1 à 5.\n\nINTERPRÉTATION\n1 = aucune instabilité ; 5 = très anormal avec risque permanent de chute. Pour la version chronométrée, utiliser l'item « Timed Up and Go » (durée en secondes) des bilans.\nSource : HAS, Référentiel d'évaluation fonctionnelle de l'AVC (2006), d'après Mathias S et al. Arch Phys Med Rehabil 1986."
+    },
+    "questions": [
+     {
+      "libelle": "Qualité de l'épreuve",
+      "options": [
+       {
+        "libelle": "1 – aucune instabilité",
+        "points": 1
+       },
+       {
+        "libelle": "2 – très légèrement anormal (lenteur)",
+        "points": 2
+       },
+       {
+        "libelle": "3 – moyennement anormal (hésitation, compensations des bras ou du tronc)",
+        "points": 3
+       },
+       {
+        "libelle": "4 – anormal (le patient trébuche)",
+        "points": 4
+       },
+       {
+        "libelle": "5 – très anormal (risque permanent de chute)",
+        "points": 5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

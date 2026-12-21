@@ -1,0 +1,316 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Tinetti (POMA)",
+  "items": [
+   {
+    "libelle": "Tinetti – équilibre et marche (POMA)",
+    "type_code": "score",
+    "tags": "gériatrie,chute,Tinetti,POMA,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 28,
+     "description": "Test de Tinetti (Performance-Oriented Mobility Assessment) : observation de l'équilibre (16 points) et de la marche (12 points), total 28.\n\nCOMMENT REMPLIR\nLe patient est installé sur une chaise rigide sans accoudoirs, puis marche environ 4,5 m (aide technique habituelle autorisée). Le soignant cote chaque item.\n\nCALCUL (automatique)\nSomme des points (0 à 28). Équilibre = 10 premières lignes (16), marche = 7 suivantes (12).\n\nINTERPRÉTATION\n≥ 25 risque de chute faible ; 19-24 risque modéré ; < 19 risque élevé.\nSource : Tinetti ME. J Am Geriatr Soc 1986;34:119-26. Formulations paraphrasées."
+    },
+    "questions": [
+     {
+      "libelle": "Équilibre assis",
+      "options": [
+       {
+        "libelle": "Se penche ou glisse",
+        "points": 0
+       },
+       {
+        "libelle": "Stable",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Se lever de la chaise",
+      "options": [
+       {
+        "libelle": "Impossible sans aide",
+        "points": 0
+       },
+       {
+        "libelle": "Possible avec les bras",
+        "points": 1
+       },
+       {
+        "libelle": "Possible sans les bras",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Tentatives pour se lever",
+      "options": [
+       {
+        "libelle": "Impossible sans aide",
+        "points": 0
+       },
+       {
+        "libelle": "Plus d'une tentative",
+        "points": 1
+       },
+       {
+        "libelle": "Une seule tentative",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Équilibre debout immédiat (5 premières secondes)",
+      "options": [
+       {
+        "libelle": "Instable",
+        "points": 0
+       },
+       {
+        "libelle": "Stable avec appui ou aide",
+        "points": 1
+       },
+       {
+        "libelle": "Stable sans appui",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Équilibre debout prolongé",
+      "options": [
+       {
+        "libelle": "Instable",
+        "points": 0
+       },
+       {
+        "libelle": "Stable mais base large ou canne",
+        "points": 1
+       },
+       {
+        "libelle": "Stable, pieds rapprochés, sans appui",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Poussée sternale légère (pieds joints)",
+      "options": [
+       {
+        "libelle": "Commence à tomber",
+        "points": 0
+       },
+       {
+        "libelle": "Vacille mais se rattrape",
+        "points": 1
+       },
+       {
+        "libelle": "Stable",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Yeux fermés (pieds joints)",
+      "options": [
+       {
+        "libelle": "Instable",
+        "points": 0
+       },
+       {
+        "libelle": "Stable",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Demi-tour de 360° – continuité des pas",
+      "options": [
+       {
+        "libelle": "Pas discontinus",
+        "points": 0
+       },
+       {
+        "libelle": "Pas continus",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Demi-tour de 360° – stabilité",
+      "options": [
+       {
+        "libelle": "Instable",
+        "points": 0
+       },
+       {
+        "libelle": "Stable",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "S'asseoir",
+      "options": [
+       {
+        "libelle": "Dangereux (tombe sur le siège)",
+        "points": 0
+       },
+       {
+        "libelle": "Utilise les bras ou mouvement non fluide",
+        "points": 1
+       },
+       {
+        "libelle": "Sûr et fluide",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Initiation de la marche",
+      "options": [
+       {
+        "libelle": "Hésitations ou tentatives multiples",
+        "points": 0
+       },
+       {
+        "libelle": "Aucune hésitation",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Pas – pied droit dépasse le gauche",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Pas – pied droit décolle complètement",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Pas – pied gauche dépasse le droit",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Pas – pied gauche décolle complètement",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Symétrie des pas",
+      "options": [
+       {
+        "libelle": "Inégaux",
+        "points": 0
+       },
+       {
+        "libelle": "Égaux",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Continuité des pas",
+      "options": [
+       {
+        "libelle": "Discontinus",
+        "points": 0
+       },
+       {
+        "libelle": "Continus",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Trajectoire",
+      "options": [
+       {
+        "libelle": "Déviation nette",
+        "points": 0
+       },
+       {
+        "libelle": "Déviation légère ou aide",
+        "points": 1
+       },
+       {
+        "libelle": "Rectiligne sans aide",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Tronc",
+      "options": [
+       {
+        "libelle": "Balancement marqué ou aide",
+        "points": 0
+       },
+       {
+        "libelle": "Pas de balancement mais flexion ou bras écartés",
+        "points": 1
+       },
+       {
+        "libelle": "Aucun",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Écartement des talons à la marche",
+      "options": [
+       {
+        "libelle": "Talons écartés",
+        "points": 0
+       },
+       {
+        "libelle": "Talons presque joints",
+        "points": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

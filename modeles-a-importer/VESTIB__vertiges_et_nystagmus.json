@@ -1,0 +1,227 @@
+{
+ "groupe": {
+  "parent_titre": "Vertiges et nystagmus",
+  "titre": "Vestibulaire – Vertiges et nystagmus",
+  "items": [
+   {
+    "libelle": "Nombre de crises de vertige",
+    "type_code": "numerique",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Durée du vertige",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "< 1 min (VPPB)"
+     },
+     {
+      "libelle": "Plusieurs heures (névrite vestibulaire)"
+     },
+     {
+      "libelle": "Quelques heures (maladie de Ménière)"
+     }
+    ]
+   },
+   {
+    "libelle": "Type de vertige",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Vertige « vrai » rotatoire"
+     },
+     {
+      "libelle": "Complet"
+     },
+     {
+      "libelle": "Incomplet"
+     },
+     {
+      "libelle": "Harmonieux"
+     },
+     {
+      "libelle": "Dysharmonieux"
+     },
+     {
+      "libelle": "Intense"
+     },
+     {
+      "libelle": "Peu intense"
+     },
+     {
+      "libelle": "Sensation vertigineuse"
+     }
+    ]
+   },
+   {
+    "libelle": "Facteurs déclenchants du vertige",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Mouvements de la tête (VPPB)"
+     },
+     {
+      "libelle": "Hypertension à glotte fermée"
+     },
+     {
+      "libelle": "Brutal"
+     },
+     {
+      "libelle": "Progressif"
+     }
+    ]
+   },
+   {
+    "libelle": "Signes associés au vertige",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Syndrome vestibulaire"
+     },
+     {
+      "libelle": "Hypoacousie"
+     },
+     {
+      "libelle": "Acouphènes"
+     },
+     {
+      "libelle": "Sensation de plénitude de l'oreille"
+     },
+     {
+      "libelle": "Paresthésies"
+     },
+     {
+      "libelle": "Diplopie"
+     },
+     {
+      "libelle": "Céphalées"
+     },
+     {
+      "libelle": "Sueurs"
+     },
+     {
+      "libelle": "Végétatif"
+     },
+     {
+      "libelle": "Ophtalmologiques"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (vertiges)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Nystagmus – observation",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "À l'œil nu"
+     },
+     {
+      "libelle": "Vidéonystagmoscopie"
+     },
+     {
+      "libelle": "Lunettes de Bartels"
+     },
+     {
+      "libelle": "Lunettes de Frenzel"
+     }
+    ]
+   },
+   {
+    "libelle": "Nystagmus – déclenchement",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Spontané"
+     },
+     {
+      "libelle": "Provoqué droit (signe de la fistule)"
+     },
+     {
+      "libelle": "Provoqué gauche (signe de la fistule)"
+     },
+     {
+      "libelle": "Provoqué droit (manœuvre de Dix et Hallpike)"
+     },
+     {
+      "libelle": "Provoqué gauche (manœuvre de Dix et Hallpike)"
+     }
+    ]
+   },
+   {
+    "libelle": "Nystagmus – direction",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Droit"
+     },
+     {
+      "libelle": "Gauche"
+     },
+     {
+      "libelle": "Horaire"
+     },
+     {
+      "libelle": "Antihoraire"
+     },
+     {
+      "libelle": "Vertical supérieur"
+     },
+     {
+      "libelle": "Vertical inférieur"
+     }
+    ]
+   },
+   {
+    "libelle": "Nystagmus – origine",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Périphérique"
+     },
+     {
+      "libelle": "Centrale"
+     }
+    ]
+   },
+   {
+    "libelle": "Remarques (nystagmus)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

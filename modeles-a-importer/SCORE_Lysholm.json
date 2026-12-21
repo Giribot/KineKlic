@@ -1,0 +1,204 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Lysholm",
+  "items": [
+   {
+    "libelle": "Lysholm – score du genou",
+    "type_code": "score",
+    "tags": "genou,Lysholm,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 0,
+     "score_min": 0,
+     "score_max": 100,
+     "description": "Score de Lysholm : 8 critères évaluant les symptômes et la fonction du genou (surtout après lésion ligamentaire ou méniscale). Maximum 100.\n\nCOMMENT REMPLIR\nUne réponse par critère, celle qui décrit le mieux l'état actuel.\n\nCALCUL (automatique)\nSomme des points : boiterie 5, appui 5, blocage 15, instabilité 25, douleur 25, gonflement 10, escaliers 10, accroupissement 5.\n\nINTERPRÉTATION (usuelle)\n95-100 excellent ; 84-94 bon ; 65-83 moyen ; ≤ 64 mauvais. Plus le score est élevé, meilleur est le genou.\nSource : Lysholm J, Gillquist J. Am J Sports Med 1982;10:150-4 ; version de Tegner & Lysholm, Clin Orthop 1985;198:43-9."
+    },
+    "questions": [
+     {
+      "libelle": "Boiterie",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 5
+       },
+       {
+        "libelle": "Légère ou intermittente",
+        "points": 3
+       },
+       {
+        "libelle": "Importante et constante",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Appui",
+      "options": [
+       {
+        "libelle": "Aucune aide",
+        "points": 5
+       },
+       {
+        "libelle": "Canne ou béquille",
+        "points": 2
+       },
+       {
+        "libelle": "Appui impossible",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Blocage",
+      "options": [
+       {
+        "libelle": "Aucun blocage ni sensation d'accrochage",
+        "points": 15
+       },
+       {
+        "libelle": "Sensation d'accrochage sans blocage",
+        "points": 10
+       },
+       {
+        "libelle": "Blocage occasionnel",
+        "points": 6
+       },
+       {
+        "libelle": "Blocages fréquents",
+        "points": 2
+       },
+       {
+        "libelle": "Articulation bloquée à l'examen",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Instabilité (dérobement)",
+      "options": [
+       {
+        "libelle": "Jamais",
+        "points": 25
+       },
+       {
+        "libelle": "Rarement, lors d'efforts sportifs",
+        "points": 20
+       },
+       {
+        "libelle": "Souvent lors d'efforts sportifs",
+        "points": 15
+       },
+       {
+        "libelle": "Occasionnelle dans la vie quotidienne",
+        "points": 10
+       },
+       {
+        "libelle": "Fréquente dans la vie quotidienne",
+        "points": 5
+       },
+       {
+        "libelle": "À chaque pas",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 25
+       },
+       {
+        "libelle": "Légère, inconstante, effort intense",
+        "points": 20
+       },
+       {
+        "libelle": "Marquée lors d'un effort intense",
+        "points": 15
+       },
+       {
+        "libelle": "Marquée après plus de 2 km de marche",
+        "points": 10
+       },
+       {
+        "libelle": "Marquée après moins de 2 km de marche",
+        "points": 5
+       },
+       {
+        "libelle": "Constante",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Gonflement",
+      "options": [
+       {
+        "libelle": "Aucun",
+        "points": 10
+       },
+       {
+        "libelle": "Après effort intense",
+        "points": 6
+       },
+       {
+        "libelle": "Après effort ordinaire",
+        "points": 2
+       },
+       {
+        "libelle": "Constant",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Montée d'escaliers",
+      "options": [
+       {
+        "libelle": "Aucun problème",
+        "points": 10
+       },
+       {
+        "libelle": "Légèrement gênée",
+        "points": 6
+       },
+       {
+        "libelle": "Une marche à la fois",
+        "points": 2
+       },
+       {
+        "libelle": "Impossible",
+        "points": 0
+       }
+      ]
+     },
+     {
+      "libelle": "Accroupissement",
+      "options": [
+       {
+        "libelle": "Aucun problème",
+        "points": 5
+       },
+       {
+        "libelle": "Légèrement gêné",
+        "points": 4
+       },
+       {
+        "libelle": "Pas au-delà de 90° de flexion",
+        "points": 2
+       },
+       {
+        "libelle": "Impossible",
+        "points": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

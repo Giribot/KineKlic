@@ -1,0 +1,75 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Membres supérieurs – Poignet",
+  "titre": "Testing musculaire complet – Membres supérieurs – Poignet",
+  "items": [
+   {
+    "libelle": "Fléchisseur radial du carpe",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,poignet",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle médial → base du 2e métacarpien. Nerf médian (C6-C7).\n\nCINÉSIOLOGIE\nFlexion et inclinaison radiale du poignet.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en supination appuyé sur la table. Il fléchit le poignet en l'inclinant du côté radial, doigts relâchés. Résistance : sur le versant radial de la paume, vers l'extension et l'inclinaison ulnaire. Éviter la flexion des doigts.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, avant-bras en position neutre sur la table talquée : flexion radiale du poignet gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à la face antérieure du poignet, côté radial).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Long palmaire (palmaire long)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,poignet",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle médial → rétinaculum des fléchisseurs et aponévrose palmaire. Nerf médian (C7-C8). Absent chez environ 15 % des sujets.\n\nCINÉSIOLOGIE\nFlexion du poignet et tension de l'aponévrose palmaire (flexion de la coupe de la main).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en supination. Il oppose le pouce au 5e doigt en creusant la paume et fléchit le poignet. Résistance : sur la paume vers l'extension.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nAvant-bras en position neutre, flexion du poignet gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon central, face antérieure du poignet (s'il existe)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Fléchisseur ulnaire du carpe",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,poignet",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle médial et olécrâne → pisiforme, hamulus de l'hamatum, base du 5e métacarpien. Nerf ulnaire (C7-T1).\n\nCINÉSIOLOGIE\nFlexion et inclinaison ulnaire du poignet.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en supination. Il fléchit le poignet vers le côté ulnaire. Résistance : sur le bord ulnaire de la paume vers l'extension-inclinaison radiale. Éviter la flexion des doigts.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nAvant-bras en position neutre sur table talquée : flexion ulnaire gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon qui mène au pisiforme, face antéro-médiale du poignet).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Long extenseur radial du carpe",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,poignet",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nCrête supracondylaire latérale de l'humérus → base du 2e métacarpien (face dorsale). Nerf radial (C6-C7).\n\nCINÉSIOLOGIE\nExtension et inclinaison radiale du poignet.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en pronation, appuyé sur la table, poignet au bord. Il étend le poignet en l'inclinant du côté radial, doigts relâchés. Résistance : sur le dos de la main côté radial vers la flexion-inclinaison ulnaire. Éviter l'extension des doigts.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nAvant-bras en position neutre sur la table talquée : extension radiale gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à la base du 2e métacarpien, côté radial du dos de la main).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Court extenseur radial du carpe",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,poignet",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle latéral → base du 3e métacarpien (face dorsale). Nerf radial (branche profonde, C6-C7).\n\nCINÉSIOLOGIE\nExtension du poignet, légère inclinaison radiale ; stabilisateur du poignet pour la préhension.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en pronation. Il étend le poignet en position axiale. Résistance : sur le dos de la main au niveau des 2e-3e métacarpiens vers la flexion. Souvent testé avec le long extenseur radial du carpe.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nAvant-bras en position neutre sur la table : extension du poignet gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon à la base du 3e métacarpien (fossette dorsale)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Extenseur ulnaire du carpe",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,poignet",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpicondyle latéral et bord postérieur de l'ulna → base du 5e métacarpien. Nerf radial (nerf interosseux postérieur, C7-C8).\n\nCINÉSIOLOGIE\nExtension et inclinaison ulnaire du poignet.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, avant-bras en pronation. Il étend le poignet en l'inclinant du côté ulnaire. Résistance : sur le bord ulnaire du dos de la main vers la flexion-inclinaison radiale. Éviter l'extension des doigts.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nAvant-bras en position neutre : extension ulnaire gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le tendon entre la tête de l'ulna et la base du 5e métacarpien).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Poignet",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

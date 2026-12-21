@@ -1,0 +1,85 @@
+{
+ "groupe": {
+  "parent_titre": "Testing – Membres supérieurs – Ceinture scapulaire",
+  "titre": "Testing musculaire complet – Membres supérieurs – Ceinture scapulaire",
+  "items": [
+   {
+    "libelle": "Trapèze supérieur",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,ceinture scapulaire",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉcaille de l'occipital, ligament nuchal, épineuse de C7 → tiers latéral de la clavicule et acromion. Nerf accessoire (XI) et branches de C3-C4.\n\nCINÉSIOLOGIE\nÉlève la scapula et la clavicule, participe à la rotation supérieure de la scapula ; en point fixe scapulaire, extension et inclinaison homolatérale du cou avec rotation controlatérale.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, bras le long du corps. Il élève l'épaule vers l'oreille en inclinant légèrement la tête du même côté. Résistance : une main sur le dessus de l'épaule (acromion/clavicule) vers le bas, l'autre main stabilise la tête. Éviter l'élévation par les élévateurs de la scapula seuls (palper les fibres obliques près de la clavicule).\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus ventral, tête tournée du côté opposé, épaule soutenue : élévation de l'épaule sur la table, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le bord supérieur du cou, entre l'occiput et l'acromion).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Trapèze moyen",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,ceinture scapulaire",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpineuses de C7 à T3 et ligament supra-épineux → bord médial de l'acromion et bord supérieur de l'épine de la scapula. Nerf accessoire (XI), C3-C4.\n\nCINÉSIOLOGIE\nAdduit (rétracte) la scapula, la stabilise sur le thorax lors de l'abduction horizontale du bras.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, bras en abduction à 90° (rotation latérale, pouce vers le plafond), épaule au bord de la table. Il lève le bras à l'horizontale en rapprochant la scapula de la colonne. Résistance : sur l'angle latéral de la scapula, vers l'avant et l'extérieur (ou sur le bras, humérus au-dessus du coude). Éviter la rotation inférieure de la scapula (rhomboïdes) : le bras doit rester en rotation latérale.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu à l'horizontale sur une table talquée : adduction de la scapula, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : entre le bord médial de la scapula et les épineuses (vers T2-T3)).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Trapèze inférieur",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,ceinture scapulaire",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpineuses de T4 à T12 → tubercule du trigone de l'épine de la scapula. Nerf accessoire (XI), C3-C4.\n\nCINÉSIOLOGIE\nAbaisse et adduit la scapula, participe à la rotation supérieure de la scapula lors de l'élévation du bras.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, bras en élévation oblique vers le haut à 125° environ (en V, pouce vers le plafond). Il lève le bras en maintenant la scapula abaissée et adductée. Résistance : sur l'angle latéral de la scapula vers le haut et l'extérieur, ou sur le bras au-dessus du coude. Éviter l'élévation de l'épaule par le trapèze supérieur.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus latéral, bras fléchi à 145° soutenu : adduction-abaissement de la scapula vers la colonne, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le long de la colonne, sous l'épine de la scapula, vers T6-T10).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Rhomboïdes (grand et petit)",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,ceinture scapulaire",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nÉpineuses de C7-T1 (petit) et T2-T5 (grand) → bord médial de la scapula, sous l'épine. Nerf dorsal de la scapula (C4-C5).\n\nCINÉSIOLOGIE\nAdduisent la scapula avec rotation inférieure (cavité glénoïde vers le bas) et élèvent légèrement son bord médial.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus ventral, main dans le dos (rotation médiale de l'épaule) ou bras en abduction, coude fléchi. Il lève la main du dos en rapprochant la scapula. Résistance : sur le bord médial de la scapula, vers l'extérieur et le bas. Éviter l'élévation par le trapèze supérieur et la bascule antérieure de la scapula.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu sur une table talquée : adduction de la scapula avec rotation inférieure, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : le bord médial de la scapula, sous le trapèze).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Élévateur de la scapula",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,ceinture scapulaire",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nTubercules postérieurs des transverses de C1 à C4 → angle supérieur et bord médial de la scapula (au-dessus de l'épine). Nerf dorsal de la scapula (C3-C5).\n\nCINÉSIOLOGIE\nÉlève la scapula avec rotation inférieure ; en point fixe scapulaire, inclinaison et rotation homolatérales du cou.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis, bras le long du corps, paume vers le haut. Il élève l'épaule en la portant légèrement en arrière et en inclinant la tête de ce côté. Résistance : sur l'angle supérieur de la scapula/le haut de l'épaule vers le bas. Éviter la participation seule du trapèze supérieur.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient en décubitus ventral, épaule soutenue : élévation de la scapula, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : l'angle supérieur de la scapula, en avant du trapèze).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Dentelé antérieur",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,ceinture scapulaire",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\nFaces externes des 8 ou 9 premières côtes → bord médial de la scapula (face antérieure). Nerf thoracique long (C5-C7).\n\nCINÉSIOLOGIE\nProtraction de la scapula, la plaque contre le thorax, rotation supérieure lors de l'élévation du bras. Sa faiblesse donne une scapula alata.\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient assis ou en décubitus dorsal, bras fléchi à 90° environ, coude tendu. Il pousse le poing vers le plafond (protraction) sans que le bord médial de la scapula ne se décolle. Résistance : sur le poing/l'avant-bras vers le bas et vers l'arrière, la main de stabilisation sur le thorax. Éviter la rotation du tronc et l'élévation de l'épaule. Observer le décollement du bord médial de la scapula.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu sur une table talquée, fléchi à 90° : protraction de la scapula, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : la paroi latérale du thorax, en avant du bord de la scapula).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Petit pectoral",
+    "type_code": "testing",
+    "tags": "testing musculaire,membres supérieurs,ceinture scapulaire",
+    "bilateral": 1,
+    "masque_express": 0,
+    "parametre": {
+     "description": "ANATOMIE\n3e à 5e côtes → processus coracoïde. Nerf pectoral médial (C8-T1).\n\nCINÉSIOLOGIE\nAbaisse la scapula et la bascule vers l'avant ; en point fixe scapulaire, élève les côtes (inspiration).\n\nRÉALISATION DU TEST (cotations 3 à 5 : contre la pesanteur et résistance)\nPatient en décubitus dorsal, bras le long du corps. Il pousse l'épaule vers le bas et l'avant (abaissement-protraction de la scapula). Résistance : sur l'épaule, en arrière et vers le haut. Cotation indicative : le muscle est profond, sa palpation est difficile et sa faiblesse isolée est rare.\n\nGRAVITÉ ÉLIMINÉE (cotations 0 à 2)\nPatient assis, bras soutenu : abaissement et protraction de l'épaule, gravité éliminée.\n\nCOTATION (0 à 5)\n5 : normal ; la position est tenue contre une forte résistance, comparable au côté sain.\n4 : la position est tenue contre une résistance modérée.\n3 : amplitude complète contre la pesanteur, sans résistance.\n2 : amplitude complète, gravité éliminée.\n1 : contraction visible ou palpable, sans mouvement (palper : sous le bord inférieur du grand pectoral, près du processus coracoïde).\n0 : aucune contraction."
+    }
+   },
+   {
+    "libelle": "Remarques testing – Ceinture scapulaire",
+    "type_code": "texte",
+    "tags": "testing musculaire",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "groupe": {
+  "parent_titre": "Objectifs et traitements vestibulaires",
+  "titre": "Vestibulaire – Objectifs et traitements vestibulaires",
+  "items": [
+   {
+    "libelle": "Objectifs fonctionnels (vestibulaire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Lutter contre les vertiges"
+     },
+     {
+      "libelle": "Lutter contre l'anxiété"
+     },
+     {
+      "libelle": "Lutter contre les troubles locomoteurs"
+     },
+     {
+      "libelle": "Lutter contre les acouphènes"
+     },
+     {
+      "libelle": "Réduire le risque de chute"
+     },
+     {
+      "libelle": "Améliorer la qualité de vie"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs (vestibulaire)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Rééducation vestibulaire",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Stratégies d'habituation"
+     },
+     {
+      "libelle": "Travail des réflexes vestibulo-oculaires"
+     },
+     {
+      "libelle": "Travail des réflexes vestibulo-spinaux"
+     },
+     {
+      "libelle": "Conseils"
+     }
+    ]
+   },
+   {
+    "libelle": "Techniques spécifiques (vestibulaire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Manœuvres instrumentales"
+     },
+     {
+      "libelle": "Manœuvre libératoire de Semont"
+     },
+     {
+      "libelle": "Fauteuil rotatoire"
+     },
+     {
+      "libelle": "Rampes d'oculomotricité"
+     },
+     {
+      "libelle": "Stimulations optocinétiques"
+     },
+     {
+      "libelle": "Plate-forme de posturologie"
+     },
+     {
+      "libelle": "Réalité virtuelle"
+     }
+    ]
+   },
+   {
+    "libelle": "Lieu et conditions",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Ambulatoire"
+     },
+     {
+      "libelle": "Hospitalisation"
+     },
+     {
+      "libelle": "Repos et lit préalable"
+     },
+     {
+      "libelle": "Reprise précoce de l'appui"
+     },
+     {
+      "libelle": "Isolement lumineux et sonore"
+     },
+     {
+      "libelle": "Chambre seul"
+     }
+    ]
+   },
+   {
+    "libelle": "Techniques de base (vestibulaire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Massage"
+     },
+     {
+      "libelle": "Physiothérapie"
+     },
+     {
+      "libelle": "Techniques mobilisatrices"
+     },
+     {
+      "libelle": "Renforcement musculaire"
+     },
+     {
+      "libelle": "Extensibilité musculaire"
+     },
+     {
+      "libelle": "Travail fonctionnel"
+     },
+     {
+      "libelle": "Rééducation neuro-musculaire"
+     },
+     {
+      "libelle": "Rééducation proprioceptive"
+     },
+     {
+      "libelle": "Éducation et conseils"
+     }
+    ]
+   },
+   {
+    "libelle": "Physiothérapie (vestibulaire)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Électro-antalgique"
+     },
+     {
+      "libelle": "Électrostimulation musculaire"
+     },
+     {
+      "libelle": "Cryothérapie"
+     },
+     {
+      "libelle": "Thermothérapie"
+     },
+     {
+      "libelle": "Ultrasons"
+     },
+     {
+      "libelle": "Ondes de choc"
+     },
+     {
+      "libelle": "Pressothérapie"
+     },
+     {
+      "libelle": "Balnéothérapie"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres traitements (vestibulaire)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "À noter (observations vestibulaire)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

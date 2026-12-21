@@ -1,0 +1,81 @@
+{
+ "groupe": {
+  "parent_titre": "Fonctionnel",
+  "titre": "Socle – Fonctionnel",
+  "items": [
+   {
+    "libelle": "Gestes de la vie quotidienne impossibles",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "S'habiller seul"
+     },
+     {
+      "libelle": "Manger seul"
+     },
+     {
+      "libelle": "Se laver seul"
+     },
+     {
+      "libelle": "Écrire"
+     },
+     {
+      "libelle": "Atteindre un rangement en hauteur"
+     },
+     {
+      "libelle": "Porter un objet lourd"
+     },
+     {
+      "libelle": "Porter un objet léger"
+     }
+    ]
+   },
+   {
+    "libelle": "Côté dominant",
+    "type_code": "choix",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Droitier"
+     },
+     {
+      "libelle": "Gaucher"
+     }
+    ]
+   },
+   {
+    "libelle": "Perturbation des activités professionnelles",
+    "type_code": "ouinon",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Perturbation des activités sportives",
+    "type_code": "ouinon",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Perturbation des activités de loisir",
+    "type_code": "ouinon",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Remarques fonctionnel",
+    "type_code": "texte",
+    "tags": "socle",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}

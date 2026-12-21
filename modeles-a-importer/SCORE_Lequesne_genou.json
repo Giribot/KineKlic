@@ -1,0 +1,251 @@
+{
+ "groupe": {
+  "parent_titre": "Tests & scores",
+  "titre": "Lequesne genou",
+  "items": [
+   {
+    "libelle": "Lequesne – indice algo-fonctionnel du genou",
+    "type_code": "score",
+    "tags": "genou,Lequesne,gonarthrose,score",
+    "bilateral": 0,
+    "masque_express": 0,
+    "parametre": {
+     "calcul": "auto",
+     "arrondi": 1,
+     "score_min": 0,
+     "score_max": 24,
+     "description": "Indice algo-fonctionnel de Lequesne (genou) : suivi de la gonarthrose. 3 volets de 8 points maximum : douleur ou gêne, périmètre de marche, activités quotidiennes.\n\nCOMMENT REMPLIR\nUne réponse par question ; le périmètre de marche est majoré de 1 point avec une canne, de 2 avec deux cannes.\n\nCALCUL (automatique)\nSomme des points (0 à 24). Plus le score est élevé, plus le handicap est important.\n\nINTERPRÉTATION\n1-4 handicap léger ; 5-7 modéré ; 8-10 important ; 11-13 très important ; ≥ 14 extrêmement important. Un score ≥ 10-12 oriente vers la discussion d'une prothèse.\nSource : Lequesne M et al. Scand J Rheumatol 1987;suppl 65:85-9 ; Lequesne MG. J Rheumatol 1997;24:779-81."
+    },
+    "questions": [
+     {
+      "libelle": "Douleur nocturne",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Seulement à certains mouvements ou postures",
+        "points": 1
+       },
+       {
+        "libelle": "Même sans bouger",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Dérouillage matinal",
+      "options": [
+       {
+        "libelle": "Moins de 1 minute",
+        "points": 0
+       },
+       {
+        "libelle": "Jusqu'à 15 minutes",
+        "points": 1
+       },
+       {
+        "libelle": "Plus de 15 minutes",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Station debout prolongée (30 min) augmente la douleur",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur à la marche",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Seulement après une certaine distance",
+        "points": 1
+       },
+       {
+        "libelle": "Dès le début et croissante",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Douleur pour se relever d'un siège sans les bras",
+      "options": [
+       {
+        "libelle": "Non",
+        "points": 0
+       },
+       {
+        "libelle": "Oui",
+        "points": 1
+       }
+      ]
+     },
+     {
+      "libelle": "Périmètre de marche maximal",
+      "options": [
+       {
+        "libelle": "Illimité",
+        "points": 0
+       },
+       {
+        "libelle": "Plus de 1 km mais limité",
+        "points": 1
+       },
+       {
+        "libelle": "Environ 1 km (15 min)",
+        "points": 2
+       },
+       {
+        "libelle": "500 à 900 m",
+        "points": 3
+       },
+       {
+        "libelle": "300 à 500 m",
+        "points": 4
+       },
+       {
+        "libelle": "100 à 300 m",
+        "points": 5
+       },
+       {
+        "libelle": "Moins de 100 m",
+        "points": 6
+       }
+      ]
+     },
+     {
+      "libelle": "Aide à la marche",
+      "options": [
+       {
+        "libelle": "Aucune",
+        "points": 0
+       },
+       {
+        "libelle": "Une canne ou béquille",
+        "points": 1
+       },
+       {
+        "libelle": "Deux cannes ou béquilles",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Monter un étage",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Assez facilement",
+        "points": 0.5
+       },
+       {
+        "libelle": "Avec difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 1.5
+       },
+       {
+        "libelle": "Impossible",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Descendre un étage",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Assez facilement",
+        "points": 0.5
+       },
+       {
+        "libelle": "Avec difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 1.5
+       },
+       {
+        "libelle": "Impossible",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "S'accroupir ou se mettre à genoux",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Assez facilement",
+        "points": 0.5
+       },
+       {
+        "libelle": "Avec difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 1.5
+       },
+       {
+        "libelle": "Impossible",
+        "points": 2
+       }
+      ]
+     },
+     {
+      "libelle": "Marcher en terrain irrégulier",
+      "options": [
+       {
+        "libelle": "Sans difficulté",
+        "points": 0
+       },
+       {
+        "libelle": "Assez facilement",
+        "points": 0.5
+       },
+       {
+        "libelle": "Avec difficulté",
+        "points": 1
+       },
+       {
+        "libelle": "Avec beaucoup de difficulté",
+        "points": 1.5
+       },
+       {
+        "libelle": "Impossible",
+        "points": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "groupe": {
+  "parent_titre": "Quadrant inférieur – objectifs et traitements",
+  "titre": "Quadrants TMO (inférieur / supérieur) – Quadrant inférieur – objectifs et traitements",
+  "items": [
+   {
+    "libelle": "Objectifs structurels (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Stimuler la fonction sensitive"
+     },
+     {
+      "libelle": "Préserver la force musculaire"
+     },
+     {
+      "libelle": "Lutter contre la raideur articulaire"
+     },
+     {
+      "libelle": "Lutter contre la raideur musculaire"
+     },
+     {
+      "libelle": "Préserver l'équilibre"
+     },
+     {
+      "libelle": "Lutter contre la spasticité"
+     },
+     {
+      "libelle": "Préserver la proprioception"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs fonctionnels (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Préserver la fonction motrice"
+     },
+     {
+      "libelle": "Récupérer la marche"
+     },
+     {
+      "libelle": "Retrouver la préhension"
+     },
+     {
+      "libelle": "Lutter contre la perte d'autonomie"
+     },
+     {
+      "libelle": "Permettre l'habillage"
+     },
+     {
+      "libelle": "Permettre l'alimentation"
+     }
+    ]
+   },
+   {
+    "libelle": "Objectifs AVQ (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Retrouver la capacité à travailler"
+     },
+     {
+      "libelle": "Retrouver les capacités sportives"
+     },
+     {
+      "libelle": "Retrouver la capacité à conduire"
+     },
+     {
+      "libelle": "Améliorer la vie sociale"
+     },
+     {
+      "libelle": "Permettre la reprise des loisirs"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres objectifs (TMO inf.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   },
+   {
+    "libelle": "Techniques de base (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Massage"
+     },
+     {
+      "libelle": "Physiothérapie"
+     },
+     {
+      "libelle": "Techniques mobilisatrices"
+     },
+     {
+      "libelle": "Renforcement musculaire"
+     },
+     {
+      "libelle": "Extensibilité musculaire"
+     },
+     {
+      "libelle": "Travail fonctionnel"
+     },
+     {
+      "libelle": "Rééducation neuro-musculaire"
+     },
+     {
+      "libelle": "Rééducation proprioceptive"
+     },
+     {
+      "libelle": "Éducation et conseils"
+     }
+    ]
+   },
+   {
+    "libelle": "Massages (TMO inf.)",
+    "type_code": "choix",
+    "tags": "kk-organisation",
+    "bilateral": 1,
+    "masque_express": 0,
+    "options": [
+     {
+      "libelle": "Antalgique"
+     },
+     {
+      "libelle": "Décontracturant"
+     },
+     {
+      "libelle": "Circulatoire"
+     },
+     {
+      "libelle": "Défibrosant"
+     },
+     {
+      "libelle": "Transverse profond"
+     },
+     {
+      "libelle": "Palper-rouler"
+     },
+     {
+      "libelle": "DLM"
+     }
+    ]
+   },
+   {
+    "libelle": "Autres traitements (TMO inf.)",
+    "type_code": "texte",
+    "tags": "kk-organisation",
+    "bilateral": 0,
+    "masque_express": 0
+   }
+  ]
+ }
+}
