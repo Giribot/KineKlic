@@ -312,11 +312,28 @@ ol.leg li::before{content:counter(n);position:absolute;left:0;top:0;width:22px;h
 </section>
 
 <section id="raccourcis"><h2>18. Raccourcis et conseils</h2>
+<h3>Au clavier</h3>
 <ul>
-<li><kbd>Ctrl</kbd>+<kbd>S</kbd> : enregistrer le bilan.</li>
+<li><kbd>Ctrl</kbd>+<kbd>S</kbd> : enregistrer le bilan. <kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd> : annuler / rétablir (aussi les boutons « Annuler » et « Rétablir » de la carte « Confort de saisie »).</li>
+<li><b>Testing musculaire</b> : sur une cotation, tapez <kbd>0</kbd> à <kbd>5</kbd> : la valeur est enregistrée et le focus passe à la cotation suivante (gauche, droite, muscle suivant…). <kbd>Tab</kbd> / <kbd>Maj</kbd>+<kbd>Tab</kbd> : suivante / précédente sans valider ; <kbd>←</kbd> <kbd>→</kbd> : choisir une valeur sans passer à la suivante.</li>
+<li><kbd>Entrée</kbd> dans un champ chiffré ou de texte court : passe au champ suivant.</li>
+<li><kbd>F1</kbd> (ou « Mode d'emploi ») : ouvre l'aide directement à la rubrique de l'écran affiché.</li>
 <li><kbd>Échap</kbd> : fermer une photo agrandie ou une fenêtre.</li>
-<li>Recherche globale en haut : la <b>clé du PDF</b> ouvre directement le bilan correspondant.</li>
-<li>Faites une <b>sauvegarde complète</b> avant toute mise à jour de l'application. Pour mettre à jour, remplacez <code>index.html</code>, <code>js/gildas-data.js</code> (et les dossiers fournis) en conservant <code>gsaisie.json</code>, <code>image/</code> et <code>sauvegardes/</code>.</li>
+</ul>
+<h3>Confort de saisie (réglages propres à cet ordinateur)</h3>
+<ul>
+<li><b>Vue compacte du testing</b> : une ligne par muscle (gauche et droite côte à côte) ; la description reste dans le volet « Description ».</li>
+<li><b>Enregistrement automatique</b> (désactivé par défaut) : toutes les 60 s s'il y a des modifications, avec l'indication « ✓ Enregistré automatiquement à hh:mm » à côté du titre.</li>
+<li><b>Reprendre où j'en étais</b> : bouton en haut du bilan, qui revient au dernier champ touché. Sur la fiche du patient, « Reprendre le brouillon » rouvre le dernier bilan non terminé.</li>
+<li>La rubrique en cours est surlignée dans « Par chapitre » ; cliquez dessus pour y aller.</li>
+<li><b>Favoris</b> : dans le Catalogue, l'étoile épingle un bilan ou un test (affiché en premier) ; le filtre « ★ Favoris » ne montre qu'eux.</li>
+<li><b>Thème</b> (bouton lune en haut) : automatique, sombre ou clair. <b>Mode tactile</b> (bouton main) : boutons et champs plus grands pour une tablette.</li>
+</ul>
+<h3>Sauvegardes et mises à jour</h3>
+<ul>
+<li>Un petit nombre de jours rouge à côté de l'icône « Données » indique l'ancienneté de la dernière sauvegarde complète (conseillée au moins une fois par semaine).</li>
+<li>Fenêtre « Données » → <b>Mises à jour</b> : « Vérifier maintenant » consulte GitHub (un seul petit fichier, aucune donnée de patient) et, si une nouvelle version existe, <b>vous la propose sans rien installer</b> : vous choisissez de télécharger, de reporter ou d'ignorer cette version. La vérification automatique au démarrage est <b>désactivée par défaut</b>. Cela demande une connexion Internet et un dépôt public ; sinon un message l'indique, et l'application continue de fonctionner normalement hors ligne.</li>
+<li>Faites une <b>sauvegarde complète</b> avant toute mise à jour. Pour mettre à jour, remplacez <code>index.html</code>, <code>aide.html</code>, <code>js/</code>, <code>img/</code> et <code>modeles-a-importer/</code> en conservant <code>gsaisie.json</code>, <code>image/</code> et <code>sauvegardes/</code>.</li>
 </ul>
 </section>
 

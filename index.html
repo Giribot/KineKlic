@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
 <title>KinéKlic</title>
 <style>
 /* Icônes Material Symbols embarquées (fonts/, licence Apache 2.0) : fonctionnent sans Internet (clé USB) */
@@ -377,6 +377,39 @@ h2.cath{font-size:18px;font-weight:500;margin:24px 0 10px;color:var(--primary);d
   .eprinthead{display:block;margin-bottom:8px;font-size:12px}
   .kv:nth-of-type(even),.pmodel,.peval,.tot,.sidetag,.pdoc .chip{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+/* ---- ergonomie v6.9 ---- */
+:root[data-theme=dark]{--primary:#a7c8ff;--on-primary:#003060;--primary-container:#00468a;--on-primary-container:#d5e3ff;--sec:#3e4759;
+  --surface:#111318;--s1:#1d2025;--s2:#272a2f;--on:#e1e2e8;--on-var:#c3c6cf;--outline:#8d9199;--outline-var:#43474e;--group:#8fc1ff;--ok:#7bd88f;--warn:#ffb951;--error:#ffb4ab;color-scheme:dark}
+:root[data-theme=light]{--primary:#1a5fa8;--on-primary:#fff;--primary-container:#d5e3ff;--on-primary-container:#001c3b;--sec:#dbe2f9;--group:#1a6fc4;
+  --surface:#f8f9ff;--s1:#eef1f8;--s2:#e4e8f1;--on:#191c20;--on-var:#43474e;--outline:#73777f;--outline-var:#c3c6cf;--ok:#2e7d32;--warn:#b26a00;--error:#ba1a1a;color-scheme:light}
+.dirty.saved,#dirty.saved{color:var(--ok);font-weight:500}
+.chap-prog a.cur{background:var(--sec);border-radius:8px;box-shadow:inset 3px 0 0 var(--primary)}
+.ergo .ergochk{font-size:13px;align-items:flex-start;flex-wrap:nowrap;margin-top:8px;gap:6px}.ergo .ergochk input{margin-top:2px}
+.ergo .btn{padding:0 12px;height:36px}.ergo .btn:disabled{opacity:.4;cursor:default}
+.ergokeys{margin-top:8px;font-size:12px;color:var(--on-var)}.ergokeys summary{cursor:pointer}.ergokeys ul{margin:6px 0 0;padding-left:18px}
+.it.flash{animation:kkflash 1.8s ease}@keyframes kkflash{0%,60%{background:var(--primary-container)}100%{background:transparent}}
+.databtn.actif{background:var(--sec);color:var(--primary)}
+.sauvlbl{font-size:11px;font-weight:500;margin-left:2px;color:var(--error)}
+.catcard{position:relative}.catcard>.favbtn{position:absolute;top:8px;right:8px}.catcard .cattitle{padding-right:30px}
+.favbtn{border:0;background:none;cursor:pointer;color:var(--outline);padding:0 4px;vertical-align:middle}.favbtn.on{color:#e0a100}.favbtn .ms{font-size:20px}.favbtn.on .ms{font-variation-settings:'FILL' 1,'wght' 400,'GRAD' 0,'opsz' 24}
+/* vue compacte du testing : une ligne par muscle */
+#formbody.compact .it[data-type=testing]{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;padding:3px 0}
+#formbody.compact .it[data-type=testing] .lbl{margin:0;flex:1 1 220px}
+#formbody.compact .it[data-type=testing] .sides{display:flex;flex-wrap:nowrap;gap:12px;flex:0 0 auto}
+#formbody.compact .it[data-type=testing] .side-col{display:flex;align-items:center;gap:6px}
+#formbody.compact .it[data-type=testing] .side-col h4{margin:0;min-width:48px}
+#formbody.compact .it[data-type=testing] .seg button{padding:3px 11px}
+#formbody.compact .it[data-type=testing] details.desc{order:5;flex:1 0 100%;font-size:12px}
+#formbody.compact .it[data-type=testing] details.desc summary{font-size:12px;color:var(--on-var)}
+/* mode tactile : cibles plus grandes */
+body.tactile{font-size:16px}
+body.tactile .btn,body.tactile .tabs a{min-height:48px}
+body.tactile .seg button{padding:12px 20px;min-width:52px}body.tactile .seg.sm button{padding:8px 14px}
+body.tactile input,body.tactile select,body.tactile textarea{font-size:16px;min-height:44px}
+body.tactile .chip{padding:10px 16px}body.tactile .pm{min-width:44px;min-height:44px}
+body.tactile .iconbtn{min-width:44px;min-height:44px}
+body.tactile #formbody.compact .it[data-type=testing] .seg button{padding:10px 16px}
+@media print{.favbtn,.ergo{display:none!important}}
 </style>
 </head>
 <body>
@@ -387,9 +420,9 @@ h2.cath{font-size:18px;font-weight:500;margin:24px 0 10px;color:var(--primary);d
     <a href="#/catalogue" data-t="catalogue"><span class="ms">library_books</span>Catalogue</a>
     <a href="#/modeles" data-t="modeles"><span class="ms">edit_document</span>Modèles</a>
     <a href="#/kines" data-t="kines"><span class="ms">stethoscope</span>Praticiens</a>
-    <a href="aide.html" target="_blank" rel="noopener" title="Mode d'emploi pas à pas (s'ouvre dans un nouvel onglet)"><span class="ms">help_center</span>Mode d'emploi</a>
+    <a href="aide.html" id="aideLink" target="_blank" rel="noopener" title="Mode d'emploi pas à pas : ouvre la rubrique de l'écran affiché dans un nouvel onglet (touche F1)"><span class="ms">help_center</span>Mode d'emploi</a>
   </nav>
-  <button type="button" class="databtn" id="dataBtn" title="Données : fichier gsaisie.json, sauvegardes" aria-label="Données"><span class="ms">database</span></button>
+  <button type="button" class="databtn" id="dataBtn" title="Données : fichier gsaisie.json, sauvegardes" aria-label="Données"><span class="ms">database</span><span class="sauvlbl" id="sauvLbl"></span></button>
   <button type="button" class="databtn logbtn" id="logBtn" title="Journal : tous les messages et erreurs" aria-label="Journal des messages"><span class="ms">receipt_long</span><span class="logbadge" id="logBadge" style="display:none">0</span></button>
   <button type="button" class="helpbtn" id="helpBtn" title="Aide : légende des icônes" aria-label="Aide : légende des icônes"></button>
   <div class="gsearch"><label class="search"><span class="ms">key</span><input id="gq" placeholder="Clé du PDF ou nom du patient…" autocomplete="off" spellcheck="false"></label><div class="res" id="gres"></div></div>
@@ -454,7 +487,10 @@ async function download(action, params){ try { const f = await GD.exportFile(par
 function derniereSauv(){ try { const d = localStorage.getItem('gildas_derniere_sauv'); return d ? new Date(d) : null; } catch(e){ return null; } }
 function sauvAncienne(){ const d = derniereSauv(); return !d || (Date.now() - d.getTime()) > 7 * 86400000; }
 function sauvInfo(){ const d = derniereSauv(); return d ? `Dernière sauvegarde complète : <b>${d.toLocaleDateString('fr-FR')} à ${d.toLocaleTimeString('fr-FR', {hour: '2-digit', minute: '2-digit'})}</b>${sauvAncienne() ? ' – <span style="color:#b3261e">plus de 7 jours, pensez à en refaire une</span>' : ''}` : '<span style="color:#b3261e">Aucune sauvegarde complète faite depuis ce navigateur.</span> Conseil : une copie sur un autre disque que la clé.'; }
-function majAlerteSauv(){ $('#dataBtn').classList.toggle('alerte', sauvAncienne()); $('#dataBtn').title = 'Données et sauvegardes' + (sauvAncienne() ? ' – sauvegarde complète conseillée' : ''); }
+function majAlerteSauv(){ const d = derniereSauv(), n = d ? Math.floor((Date.now() - d.getTime()) / 86400000) : null, vieux = sauvAncienne();
+  $('#dataBtn').classList.toggle('alerte', vieux);
+  $('#dataBtn').title = 'Données et sauvegardes' + (d ? ` – dernière sauvegarde complète ${n === 0 ? "aujourd'hui" : 'il y a ' + n + ' jour' + (n > 1 ? 's' : '')}` : ' – aucune sauvegarde complète faite sur cet ordinateur') + (vieux ? ' : pensez à en refaire une' : '');
+  const l = $('#sauvLbl'); if (l) l.textContent = !vieux ? '' : d ? n + ' j' : '!'; }
 function showData(){
   const i = GD.info(); if (!i) return;
   dialog('Données', `<table class="datainfo">
@@ -659,6 +695,7 @@ async function viewPatient(id){
       <button class="btn tonal" id="ctxBtn"><span class="ms">edit_note</span>${ctx ? 'Modifier' : 'Remplir'}</button></div>` : ''}
     <div class="toolbar"><h1 class="grow" style="font-size:20px">Formulaires</h1>
       ${forms.length ? `<a class="btn tonal" href="#/evolution/${id}" title="Tableau récapitulatif des valeurs de tous les bilans, par date"><span class="ms">monitoring</span>Évolution (${forms.length} bilan${forms.length > 1 ? 's' : ''})</a>` : ''}
+      ${(() => { const br = forms.filter(f => f.statut !== 'termine').sort((a, b) => String(b.date_saisie).localeCompare(String(a.date_saisie)) || b.id - a.id)[0]; return br ? `<a class="btn tonal" href="#/form/${br.id}" title="Rouvrir le dernier bilan resté en brouillon"><span class="ms">history</span>Reprendre le brouillon du ${fmtDate(br.date_saisie)}</a>` : ''; })()}
       <button class="btn filled" id="newF"><span class="ms">note_add</span>${forms.length ? 'Nouveau bilan' : 'Démarrer un formulaire vierge'}</button></div>
     <div class="card">${forms.length ? `<table class="list"><thead><tr><th>Date</th><th>Modèle</th><th>Type</th><th>Titre</th><th>Statut</th><th style="width:180px">Remplissage</th><th></th></tr></thead><tbody>${
       forms.map(f => `<tr class="click" data-id="${f.id}"><td>${fmtDate(f.date_saisie)}</td><td>${esc(f.modele_nom)}</td><td>${esc(f.type_bilan)}</td><td>${esc(f.titre)}</td>
@@ -899,7 +936,7 @@ async function viewForm(id){
   $('#unfoldAll').onclick = () => { document.querySelectorAll('#formbody section.chap').forEach(s => setFold(s, true)); document.querySelectorAll('#formbody .it.itfold, #formbody .grp.gfold').forEach(i => basculerTest(i, true)); };
   $('#foldAll').onclick = () => { document.querySelectorAll('#formbody section.chap').forEach(s => setFold(s, false)); document.querySelectorAll('#formbody .it.itfold, #formbody .grp.gfold').forEach(i => basculerTest(i, false)); };
   if (!isCtx) for (const sel of ['#h_date','#h_type','#h_prat','#h_titre','#h_statut']) $(sel).onchange = () => setDirty();
-  $('#save').onclick = saveForm;
+  $('#save').onclick = () => saveForm();
   if (!isCtx) $('#strucF').onclick = async () => { if (DIRTY){ if (!confirm('Enregistrer les modifications avant de modifier la structure ?')) return; await saveForm(); }
     try { const r = await api('formulaire_structure', {id: F.id}, {}); location.hash = '#/modele/' + r.modele_id; } catch(e){ snackErr(e); } };   // v6.4 : donne au bilan sa propre copie de structure si besoin
   if (!isCtx) $('#mobF').onclick = async () => {
@@ -944,6 +981,7 @@ async function viewForm(id){
   }
   document.onkeydown = e => { if ((e.ctrlKey || e.metaKey) && e.key === 's' && location.hash.startsWith('#/form/')){ e.preventDefault(); saveForm(); } };
   updateRate();
+  if (window.ergoForm) window.ergoForm();   // v6.9 : confort de saisie (js/ergo.js)
 }
 /** Déroule / enroule un test ; sans argument de force, inverse l'état actuel. Les valeurs restent dans la page (masquées), donc enregistrées normalement. */
 function basculerTest(el, ouvrir){   // el = un item « test » (.it.itfold) ou un groupe-test (.grp.gfold)
@@ -1109,7 +1147,7 @@ function renderItem(f, it, par, dansTest){
   const test = it.type_code === 'score' && !dansTest, cle = String(it.id);   // un test (grille cotée) peut s'enrouler : coche verte quand il est enroulé et rempli
   if (test && !ITOPEN.has(cle)) ITOPEN.set(cle, (f.reponses || []).some(r => String(r.item_id) === cle));
   const ouvert = !test || ITOPEN.get(cle);
-  let h = `<div class="it${test ? ' itfold' : ''}${ouvert ? '' : ' itclosed'}" id="it-${it.id}" data-item="${it.id}" data-express="${Number(it.masque_express)}"><div class="lbl${test ? ' foldlbl' : ''}"${test ? ` tabindex="0" role="button" aria-expanded="${ouvert}" title="Cliquer pour dérouler / enrouler ce test"` : ''}>${test ? '<span class="ms chev">expand_more</span>' : ''}${esc(it.libelle)}
+  let h = `<div class="it${test ? ' itfold' : ''}${ouvert ? '' : ' itclosed'}" id="it-${it.id}" data-item="${it.id}" data-type="${it.type_code}" data-express="${Number(it.masque_express)}"><div class="lbl${test ? ' foldlbl' : ''}"${test ? ` tabindex="0" role="button" aria-expanded="${ouvert}" title="Cliquer pour dérouler / enrouler ce test"` : ''}>${test ? '<span class="ms chev">expand_more</span>' : ''}${esc(it.libelle)}
     ${itemIcons(it)}${test ? '<span class="ms tchk" title="Test rempli">check_circle</span>' : ''}</div>`;
   if (pr.description) h += `<details class="desc"><summary>Description</summary>${esc(pr.description)}</details>`;
   h += `<div class="sides">`;
@@ -1333,9 +1371,9 @@ function cotesMasques(f){
 /** Toutes les valeurs d'un formulaire : côtés affichés (écran) + côtés masqués (état), triées pour pouvoir être comparées. */
 const valeursDe = (f, data = collect()) => [...(data.get(f) || []), ...cotesMasques(f)].sort((a, b) => (`${a.item_id}|${a.cote}|${a.mode}`).localeCompare(`${b.item_id}|${b.cote}|${b.mode}`));
 const sigDe = (f, data) => JSON.stringify([valeursDe(f, data), Object.entries(f.lat).sort(), noteList(f)]);
-async function saveForm(){
+async function saveForm(silencieux){
   try {
-    document.activeElement?.blur?.();   // valide (et ramène à la plage) la case en cours de saisie avant de lire l'écran
+    if (!silencieux) document.activeElement?.blur?.();   // valide (et ramène à la plage) la case en cours de saisie avant de lire l'écran
     const data = collect(), isCtx = F.modele_role === 'contexte';
     if (!isCtx && !$('#h_date').value){ snack('La date du bilan est obligatoire : saisissez une date avant d\'enregistrer.', 'erreur'); return; }
     const body = {id: F.id, rev: F.rev ?? 0, reponses: valeursDe(F, data), lateralite: latList(F), notes: noteList(F)};
@@ -1345,7 +1383,8 @@ async function saveForm(){
     if (ctxModifiee) body.contexte = {id: F.contexte.id, rev: F.contexte.rev ?? 0, reponses: valeursDe(F.contexte, data), lateralite: latList(F.contexte), notes: noteList(F.contexte)};
     const r = await api('formulaire_save', {}, body);
     F.rev = r.rev; if (ctxModifiee){ F.contexte.rev = r.contexte_rev; F.contexte._sig = sigCtx; }
-    DIRTY = false; $('#dirty').textContent = ''; snack(`Enregistré : ${r.valeurs} valeur(s) – remplissage ${r.taux} %${F.contexte && !ctxModifiee ? ' (fiche patient inchangée)' : ''}`);
+    DIRTY = false; if (window.marquerEnregistre) window.marquerEnregistre(silencieux === true); else $('#dirty').textContent = '';
+    if (silencieux !== true) snack(`Enregistré : ${r.valeurs} valeur(s) – remplissage ${r.taux} %${F.contexte && !ctxModifiee ? ' (fiche patient inchangée)' : ''}`);
   } catch(e){ snackErr(e); }
 }
 
@@ -1856,9 +1895,13 @@ async function viewCatalogue(pid){
     <p class="muted">Choisissez un <b>bilan prêt à l'emploi</b> ou cochez des <b>tests et scores</b>, puis « Utiliser pour un patient » : le bilan est créé pour lui, ou le test est ajouté à l'un de ses bilans (rien n'est écrasé, aucune valeur saisie n'est modifiée).</p>
     <div class="catsrc" id="csrc" role="tablist"><button class="catsrcb" data-src="fournis" role="tab"><span class="ms">inventory_2</span>Bilans fournis <span class="muted">${bilans.length + scoresT.length}</span></button><button class="catsrcb" data-src="mes" role="tab"><span class="ms">person</span>Mes bilans <span class="muted">${mes.length}</span></button></div>
     <div class="catbar"><label class="search"><span class="ms">search</span><input id="cq" placeholder="Rechercher un bilan, un score, un mot-clé (épaule, équilibre, incontinence…)" autocomplete="off"></label>
-      <div class="chips" id="cvue" ${src === 'mes' ? 'hidden' : ''}><button class="chip on" data-v="tout">Tout</button><button class="chip" data-v="b">Bilans prêts à l'emploi (${bilans.length})</button><button class="chip" data-v="s">Tests et scores (${scoresT.length})</button></div></div>
+      <div class="chips" id="cvue" ${src === 'mes' ? 'hidden' : ''}><button class="chip on" data-v="tout">Tout</button><button class="chip" data-v="b">Bilans prêts à l'emploi (${bilans.length})</button><button class="chip" data-v="s">Tests et scores (${scoresT.length})</button><button class="chip" data-v="f" title="Seulement vos favoris (étoile)">★ Favoris</button></div></div>
     <div id="cbody"></div>
     <div class="selbar" id="selbar" hidden><span id="selcount"></span><span class="grow"></span><button class="btn text" id="selclr">Tout décocher</button><button class="btn" id="selgo"><span class="ms">person_add</span>Utiliser pour un patient</button></div>`;
+  const FAV = (() => { try { return new Set(JSON.parse(localStorage.getItem('kk_fav') || '[]')); } catch(e){ return new Set(); } })();
+  const favSave = () => { try { localStorage.setItem('kk_fav', JSON.stringify([...FAV])); } catch(e){} };
+  const star = k => `<button type="button" class="favbtn ${FAV.has(k) ? 'on' : ''}" data-fav="${esc(k)}" title="${FAV.has(k) ? 'Retirer des favoris' : 'Ajouter aux favoris (affichés en premier)'}" aria-label="Favori" aria-pressed="${FAV.has(k)}"><span class="ms">star</span></button>`;
+  const favPremier = (l, cle) => [...l].sort((a, b) => (FAV.has(cle(b)) ? 1 : 0) - (FAV.has(cle(a)) ? 1 : 0));
   const match = (...t) => !q.trim() || normFr(t.join(' ')).includes(normFr(q.trim()));
   const badge = gs => { const o = ou(gs); return o.length ? `<span class="catbadge ok" title="${esc(o.join(', '))}"><span class="ms sm">check_circle</span>Déjà dans « ${esc(o[0])} »${o.length > 1 ? ' +' + (o.length - 1) : ''}</span>` : ''; };
   const draw = () => {
@@ -1876,8 +1919,8 @@ async function viewCatalogue(pid){
     }
     if (vue !== 's'){
       for (const c of CAT_ORDRE){
-        const l = bilans.filter(b => b.cat === c && match(b.nom, b.desc, b.cat, b.chap.join(' '))); if (!l.length) continue;
-        h += `<h2 class="cath">${esc(c)} <span class="muted">${l.length}</span></h2><div class="catgrid">${l.map(b => `<div class="catcard"><div class="cattitle">${esc(b.nom)}</div><div class="muted catmeta">${b.chap.length} chapitre${b.chap.length > 1 ? 's' : ''} · ${b.nbi} items</div>
+        const l = favPremier(bilans.filter(b => b.cat === c && match(b.nom, b.desc, b.cat, b.chap.join(' ')) && (vue !== 'f' || FAV.has('b:' + b.nom))), b => 'b:' + b.nom); if (!l.length) continue;
+        h += `<h2 class="cath">${esc(c)} <span class="muted">${l.length}</span></h2><div class="catgrid">${l.map(b => `<div class="catcard">${star('b:' + b.nom)}<div class="cattitle">${esc(b.nom)}</div><div class="muted catmeta">${b.chap.length} chapitre${b.chap.length > 1 ? 's' : ''} · ${b.nbi} items</div>
           <div class="catdesc">${esc(b.desc)}</div>${badge(b.groupes)}
           <details><summary>Voir le contenu</summary><ul>${b.chap.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>
           <div class="catact"><button class="btn" data-use-b="${bilans.indexOf(b)}"><span class="ms">person_add</span>Utiliser pour un patient</button><button class="btn outlined" data-mod-b="${bilans.indexOf(b)}" title="Ajoute ce bilan à vos modèles, sans patient"><span class="ms">library_add</span>Mes modèles</button></div></div>`).join('')}</div>`;
@@ -1885,14 +1928,14 @@ async function viewCatalogue(pid){
     }
     if (vue !== 'b'){
       for (const [nom, l0] of themes){
-        const l = l0.filter(t => { const i = info(t); return match(t.titre, nom, i.desc, i.tags.join(' ')); }); if (!l.length) continue;
+        const l = favPremier(l0.filter(t => { const i = info(t); return match(t.titre, nom, i.desc, i.tags.join(' ')) && (vue !== 'f' || FAV.has('s:' + t.fichier)); }), t => 's:' + t.fichier); if (!l.length) continue;
         h += `<h2 class="cath">${esc(nom)} <span class="muted">${l.length}</span></h2><div class="catlist">${l.map(t => { const i = info(t); return `<div class="catrow"><label class="catchk"><input type="checkbox" data-sel="${esc(t.fichier)}" ${CAT_SEL.has(t.fichier) ? 'checked' : ''} aria-label="Choisir ${esc(t.titre)}"></label>
-          <div class="grow"><div class="cattitle">${esc(t.titre)}${i.max != null ? ` <span class="catmax">/ ${i.max}</span>` : t.nb > 1 ? ` <span class="catmax">${t.nb} items</span>` : ''}${badge([t.groupe])}</div>
+          ${star('s:' + t.fichier)}<div class="grow"><div class="cattitle">${esc(t.titre)}${i.max != null ? ` <span class="catmax">/ ${i.max}</span>` : t.nb > 1 ? ` <span class="catmax">${t.nb} items</span>` : ''}${badge([t.groupe])}</div>
           <div class="catdesc">${esc(i.desc)}</div><div class="cattags">${i.tags.map(x => `<span class="cattag">${esc(x)}</span>`).join('')}</div></div>
           <button class="btn outlined" data-use-s="${esc(t.fichier)}"><span class="ms">person_add</span>Utiliser</button></div>`; }).join('')}</div>`;
       }
     }
-    $('#cbody').innerHTML = h || `<div class="empty">Rien ne correspond à « ${esc(q)} ».</div>`;
+    $('#cbody').innerHTML = h || (vue === 'f' && !q.trim() ? `<div class="empty">Aucun favori pour le moment : cliquez sur l'étoile ☆ d'un bilan ou d'un test pour l'épingler. Vos favoris passent aussi en premier dans chaque liste.</div>` : `<div class="empty">Rien ne correspond à « ${esc(q)} ».</div>`);
     const n = CAT_SEL.size; $('#selbar').hidden = !n; $('#selcount').innerHTML = `<b>${n}</b> test${n > 1 ? 's' : ''} choisi${n > 1 ? 's' : ''}`;
   };
   const gs = fl => fl.map(f => tests.find(t => t.fichier === f)?.groupe).filter(Boolean);
@@ -1901,6 +1944,8 @@ async function viewCatalogue(pid){
   $('#csrc').onclick = e => { const b = e.target.closest('[data-src]'); if (!b) return; src = CAT_SRC = b.dataset.src; draw(); };
   $('#cvue').onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; vue = b.dataset.v; $('#cvue').querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c === b)); draw(); };
   $('#cbody').onclick = e => {
+    const fv = e.target.closest('[data-fav]');
+    if (fv){ const k = fv.dataset.fav; if (FAV.has(k)) FAV.delete(k); else FAV.add(k); favSave(); const y = window.scrollY; draw(); window.scrollTo(0, y); return; }
     const um = e.target.closest('[data-use-m]');
     if (um){ const m = mes.find(x => x.id == um.dataset.useM); return catUtiliser([], {nom: m.nom, modele: m.id, pid, pat}); }
     const ub = e.target.closest('[data-use-b]'), mb = e.target.closest('[data-mod-b]'), us = e.target.closest('[data-use-s]'), ck = e.target.closest('[data-sel]');
@@ -2340,12 +2385,13 @@ async function editKine(k){
 }
 
 $('#helpBtn').innerHTML = HELP_SVG; $('#helpBtn').onclick = showLegend;
-$('#dataBtn').onclick = showData;
+$('#dataBtn').onclick = () => showData();
 $('#logBtn').onclick = () => { if (!$('#dlg').open) showLog(); };
 $('#snack').onclick = () => { $('#snack').style.display = 'none'; if ($('#snack').classList.contains('err') && !$('#dlg').open) showLog(); };
 GD.onLog = (niveau, msg) => logAdd(niveau, msg, 'fichier');
 majBadge(); majAlerteSauv();
 GD.start($('#main')).then(() => { READY = true; route(); });
 </script>
+<script src="js/ergo.js"></script>
 </body>
 </html>

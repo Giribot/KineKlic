@@ -183,7 +183,7 @@ Ouvrez la fiche du patient puis **\[Modifier\]** ou **\[Supprimer\]**. La suppre
 6.  Une **rubrique** : cliquez sur son titre pour la déplier ou la replier (0 / 4 = items remplis sur items).
 7.  **Taux de remplissage** du bilan.
 8.  **Vue Express** : masque les items marqués « Masquer en vue Express ».
-9.  **Enregistrer** (raccourci <span class="kbd">Ctrl</span>+<span class="kbd">S</span>).
+9.  **Enregistrer** (raccourci `Ctrl`+`S`).
 10. **Exporter** : PDF, CSV ou JSON.
 11. **Par chapitre** : avancement de chaque rubrique ; cliquez pour y aller.
 
@@ -222,7 +222,7 @@ Cochez **Vue Express** pour masquer les items marqués « Masquer en vue Express
 
 #### Enregistrer
 
-- Cliquez sur **\[Enregistrer\]** ou appuyez sur <span class="kbd">Ctrl</span>+<span class="kbd">S</span>. Un indicateur à côté du titre signale les modifications non enregistrées.
+- Cliquez sur **\[Enregistrer\]** ou appuyez sur `Ctrl`+`S`. Un indicateur à côté du titre signale les modifications non enregistrées.
 - Le programme refuse (sans rien enregistrer) une date impossible, un EVA hors de 0-10, un testing hors de 0-5, un angle ou une règle hors bornes.
 - Statut : *Brouillon* pendant la saisie, *Terminé* quand le bilan est finalisé.
 
@@ -503,7 +503,7 @@ Pour obtenir un fichier PDF : dans la fenêtre d'impression du navigateur, chois
 | Symptôme                                             | Solution                                                                                                                                 |
 |------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | La page demande toujours de choisir le dossier       | Utilisez Chrome ou Edge, hors navigation privée ; cliquez sur **Choisir le dossier KinéKlic…** et acceptez la modification des fichiers. |
-| « Fichier modifié ailleurs » / enregistrement refusé | Un autre onglet ou un autre PC a modifié `gsaisie.json`. Rechargez la page (<span class="kbd">F5</span>) : rien n'a été écrasé.          |
+| « Fichier modifié ailleurs » / enregistrement refusé | Un autre onglet ou un autre PC a modifié `gsaisie.json`. Rechargez la page (`F5`) : rien n'a été écrasé.          |
 | Message d'erreur à l'écriture                        | Clé débranchée ou disque plein : l'ancienne version est remise en place. Reconnectez, puis recommencez. Voir le **Journal**.             |
 | Un item n'apparaît pas                               | Décochez **Vue Express** ; vérifiez le côté choisi (Bilatéral, Droite, Gauche) ; la section est peut-être repliée.                       |
 | Une valeur disparaît de l'écran                      | Le côté masqué est conservé : repassez en Bilatéral.                                                                                     |
@@ -512,12 +512,28 @@ Pour obtenir un fichier PDF : dans la fenêtre d'impression du navigateur, chois
 
 ### 18. Raccourcis et conseils
 
-- <span class="kbd">Ctrl</span>+<span class="kbd">S</span> : enregistrer le bilan.
-- <span class="kbd">Échap</span> : fermer une photo agrandie ou une fenêtre.
-- Recherche globale en haut : la **clé du PDF** ouvre directement le bilan correspondant.
-- Faites une **sauvegarde complète** avant toute mise à jour de l'application. Pour mettre à jour, remplacez `index.html`, `js/gildas-data.js` (et les dossiers fournis) en conservant `gsaisie.json`, `image/` et `sauvegardes/`.
+#### Au clavier
 
-**KinéKlic est un projet open source, gratuit et sans publicité, développé par Gildas Ribot et Angus.**
+- `Ctrl`+`S` : enregistrer le bilan. `Ctrl`+`Z` / `Ctrl`+`Y` : annuler / rétablir (aussi les boutons « Annuler » et « Rétablir » de la carte « Confort de saisie »).
+- **Testing musculaire** : sur une cotation, tapez `0` à `5` : la valeur est enregistrée et le focus passe à la cotation suivante (gauche, droite, muscle suivant…). `Tab` / `Maj`+`Tab` : suivante / précédente sans valider ; `←` `→` : choisir une valeur sans passer à la suivante.
+- `Entrée` dans un champ chiffré ou de texte court : passe au champ suivant.
+- `F1` (ou « Mode d'emploi ») : ouvre l'aide directement à la rubrique de l'écran affiché.
+- `Échap` : fermer une photo agrandie ou une fenêtre.
+
+#### Confort de saisie (réglages propres à cet ordinateur)
+
+- **Vue compacte du testing** : une ligne par muscle (gauche et droite côte à côte) ; la description reste dans le volet « Description ».
+- **Enregistrement automatique** (désactivé par défaut) : toutes les 60 s s'il y a des modifications, avec l'indication « ✓ Enregistré automatiquement à hh:mm » à côté du titre.
+- **Reprendre où j'en étais** : bouton en haut du bilan, qui revient au dernier champ touché. Sur la fiche du patient, « Reprendre le brouillon » rouvre le dernier bilan non terminé.
+- La rubrique en cours est surlignée dans « Par chapitre » ; cliquez dessus pour y aller.
+- **Favoris** : dans le Catalogue, l'étoile épingle un bilan ou un test (affiché en premier) ; le filtre « ★ Favoris » ne montre qu'eux.
+- **Thème** (bouton lune en haut) : automatique, sombre ou clair. **Mode tactile** (bouton main) : boutons et champs plus grands pour une tablette.
+
+#### Sauvegardes et mises à jour
+
+- Un petit nombre de jours rouge à côté de l'icône « Données » indique l'ancienneté de la dernière sauvegarde complète (conseillée au moins une fois par semaine).
+- Fenêtre « Données » → **Mises à jour** : « Vérifier maintenant » consulte GitHub (un seul petit fichier, aucune donnée de patient) et, si une nouvelle version existe, **vous la propose sans rien installer** : vous choisissez de télécharger, de reporter ou d'ignorer cette version. La vérification automatique au démarrage est **désactivée par défaut**. Cela demande une connexion Internet et un dépôt public ; sinon un message l'indique, et l'application continue de fonctionner normalement hors ligne.
+- Faites une **sauvegarde complète** avant toute mise à jour. Pour mettre à jour, remplacez `index.html`, `aide.html`, `js/`, `img/` et `modeles-a-importer/` en conservant `gsaisie.json`, `image/` et `sauvegardes/`.
 
 ## Utilisation (v6)
 Plus de serveur : ni XAMPP, ni PHP, ni MySQL. Le site est un simple dossier, et les données sont dans un fichier JSON placé dans ce dossier.
@@ -555,6 +571,16 @@ N'utilisez pas la navigation privée, et fermez Chrome avant de retirer la clé.
 3. Remplacez le `gsaisie.json` de la clé par ce fichier.
 
 Variante : `mysql_vers_json.php?modeles=1` produit une base sans kiné ni patient.
+
+## Nouveautés v6.9 – confort de saisie
+
+- **Testing plus rapide** : touches 0 à 5 pour coter et passer à la suivante, Tab / Maj+Tab, vue compacte (une ligne par muscle).
+- **Annuler / rétablir** (Ctrl+Z / Ctrl+Y), indicateur « Enregistré à hh:mm », enregistrement automatique facultatif.
+- **Reprise** : « Reprendre où j'en étais » dans un bilan, « Reprendre le brouillon » sur la fiche patient, rubrique en cours surlignée.
+- **Catalogue** : favoris (étoile) affichés en premier.
+- **Thème** automatique / sombre / clair, **mode tactile**, **aide contextuelle** (F1).
+- **Mises à jour** : vérification facultative sur GitHub (fenêtre « Données »), qui propose la nouvelle version sans rien installer ; désactivée par défaut, nécessite un dépôt public.
+- Rappel de sauvegarde : nombre de jours depuis la dernière sauvegarde complète à côté de l'icône « Données ».
 
 ## Nouveautés v6.5
 - **Les ajouts au modèle commun sont reportés dans les bilans déjà faits** : tests importés (FLACC, EMFG), nouveaux chapitres, groupes ou items apparaissent aussi dans les anciens bilans, avec des cases vides (aucune valeur n'est créée ni modifiée). Les **retraits et modifications** (supprimer, renommer, changer les options) restent protégés : les anciens bilans gardent leur structure d'origine et toutes leurs valeurs.
