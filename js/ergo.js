@@ -106,21 +106,19 @@
     const side = document.querySelector('.side'); if (!side) return;
     const fid = F.id, cleReprise = 'kk_reprise_' + fid;
     // carte « Confort »
-    const auto = LS.get('kk_auto', '0') === '1', comp = LS.get('kk_compact', '0') === '1';
+    const auto = LS.get('kk_auto', '0') === '1';
     const c = document.createElement('div'); c.className = 'card ergo';
     c.innerHTML = `<div class="muted" style="font-weight:500;margin-bottom:6px">Confort de saisie</div>
       <div class="row" style="flex-wrap:nowrap;gap:6px"><button type="button" class="btn outlined" id="ergoUndo" title="Annuler la dernière modification (Ctrl+Z)" disabled><span class="ms">undo</span>Annuler</button>
         <button type="button" class="btn outlined" id="ergoRedo" title="Rétablir (Ctrl+Y)" disabled><span class="ms">redo</span>Rétablir</button></div>
       <label class="row ergochk"><input type="checkbox" id="ergoAuto" ${auto ? 'checked' : ''}> Enregistrement automatique (toutes les 60 s)</label>
-      <label class="row ergochk"><input type="checkbox" id="ergoCompact" ${comp ? 'checked' : ''}> Vue compacte du testing (une ligne par muscle)</label>
       <details class="ergokeys"><summary>Raccourcis clavier</summary><ul>
         <li><b>0 à 5</b> sur une cotation : valide et passe à la suivante</li><li><b>Tab / Maj+Tab</b> : cotation suivante / précédente</li>
         <li><b>←  →</b> : choisir une valeur sans valider</li><li><b>Entrée</b> dans un champ : champ suivant</li>
         <li><b>Ctrl+S</b> enregistrer · <b>Ctrl+Z / Ctrl+Y</b> annuler / rétablir</li><li><b>F1</b> : aide sur cet écran</li></ul></details>`;
     side.insertBefore(c, side.children[2] || null);   // sous la carte « Enregistrer / Exporter »
     $('#ergoUndo').onclick = annuler; $('#ergoRedo').onclick = retablir;
-    const fb = $('#formbody'); fb.classList.toggle('compact', comp);
-    $('#ergoCompact').onchange = e => { LS.set('kk_compact', e.target.checked ? '1' : '0'); fb.classList.toggle('compact', e.target.checked); };
+    const fb = $('#formbody');
     $('#ergoAuto').onchange = e => { LS.set('kk_auto', e.target.checked ? '1' : '0'); armerAuto(); };
     function armerAuto(){
       clearInterval(minuterie); minuterie = null; if (LS.get('kk_auto', '0') !== '1') return;
@@ -150,7 +148,7 @@
 
 
   /* ---------- mise à jour : vérification facultative sur GitHub, jamais d'installation automatique ---------- */
-  const VERSION = '6.10';
+  const VERSION = '6.11';
   const URL_VERSION = 'https://raw.githubusercontent.com/Giribot/KineKlic/main/version.json';
   const URL_ZIP = 'https://github.com/Giribot/KineKlic/archive/refs/heads/main.zip', URL_DEPOT = 'https://github.com/Giribot/KineKlic';
   window.KK_VERSION = VERSION;
