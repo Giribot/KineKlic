@@ -522,7 +522,7 @@ Pour obtenir un fichier PDF : dans la fenêtre d'impression du navigateur, chois
 
 #### Confort de saisie (réglages propres à cet ordinateur)
 
-- **Vue compacte du testing** : une ligne par muscle (gauche et droite côte à côte) ; la description reste dans le volet « Description ».
+- **Testing musculaire** : toujours affiché en vue compacte, une ligne par muscle (gauche et droite côte à côte) ; la description reste dans le volet « Description ».
 - **Enregistrement automatique** (désactivé par défaut) : toutes les 60 s s'il y a des modifications, avec l'indication « ✓ Enregistré automatiquement à hh:mm » à côté du titre.
 - **Reprendre où j'en étais** : bouton en haut du bilan, qui revient au dernier champ touché. Sur la fiche du patient, « Reprendre le brouillon » rouvre le dernier bilan non terminé.
 - La rubrique en cours est surlignée dans « Par chapitre » ; cliquez dessus pour y aller.
@@ -574,7 +574,7 @@ Variante : `mysql_vers_json.php?modeles=1` produit une base sans kiné ni patien
 
 ## Nouveautés v6.9 – confort de saisie
 
-- **Testing plus rapide** : touches 0 à 5 pour coter et passer à la suivante, Tab / Maj+Tab, vue compacte (une ligne par muscle).
+- **Testing plus rapide** : touches 0 à 5 pour coter et passer à la suivante, Tab / Maj+Tab, affichage compact (une ligne par muscle).
 - **Annuler / rétablir** (Ctrl+Z / Ctrl+Y), indicateur « Enregistré à hh:mm », enregistrement automatique facultatif.
 - **Reprise** : « Reprendre où j'en étais » dans un bilan, « Reprendre le brouillon » sur la fiche patient, rubrique en cours surlignée.
 - **Catalogue** : favoris (étoile) affichés en premier.
